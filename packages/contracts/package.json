@@ -1,0 +1,40 @@
+{
+  "name": "@fluidshift/contracts",
+  "version": "0.2.0-alpha.0",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rotorstar/FluidShift.git",
+    "directory": "packages/contracts"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "default": "./dist/runtime.js"
+    },
+    "./qualification": {
+      "types": "./dist/qualification.d.ts",
+      "default": "./dist/qualification.js"
+    }
+  },
+  "dependencies": {
+    "@fluidshift/i18n": "0.2.0-alpha.0",
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  }
+}

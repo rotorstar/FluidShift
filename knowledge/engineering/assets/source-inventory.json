@@ -1,0 +1,3700 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T09:12:47.000Z",
+  "sourceCommit": null,
+  "semantics": "Working-tree source hashes are authoritative. Commit identifies the baseline; knowledge changes may be uncommitted.",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5ae68e20483bd44eed0705265239415e6a7650bc5da1960e4202e3e860c9eef4",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/layout.tsx",
+      "sha256": "b61920771a3e6eda955a84bbaccf3cb240ab76b68f8bb454e4689a5e11e5300f",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/page.tsx",
+      "sha256": "779fb1568e832468a4dcb06136fa3dfc9adea3e78c91ca1d88a9da50127a1e68",
+      "concepts": [
+        "url-routing",
+        "workspace-case",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/acceptance/page.tsx",
+      "sha256": "db763d8c90076c6eaf628b9a8bf497d690c57e9373cf03710b7e3ff392b0dc00",
+      "concepts": [
+        "url-routing",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/authoring/page.tsx",
+      "sha256": "d757f5c6fb66287e176b6af80e40ecf7c0c9f63f33e732d082b11f0684e06d65",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "architecture",
+        "workspace-case",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/behaviors/page.tsx",
+      "sha256": "f6e1852d5b7361c20d3fe907c7ab40ed47fd52c4757755c1fe5c628e9647d43a",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "architecture",
+        "workspace-case",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/components-qa/page.tsx",
+      "sha256": "025af993aef40d051ade22c8f2c2ef6f5abb9ef3d056311caf51b4c7a10d14d5",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "quality-testing",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/effects-qa/page.tsx",
+      "sha256": "c93e2e4ba6ae51afa0d7435463ecbbfe23f8cce490cfe06cc1e4a6290008539f",
+      "concepts": [
+        "url-routing",
+        "rehearsal",
+        "quality-testing",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/flows/page.tsx",
+      "sha256": "7d77dac8952f320739d604702ad4265295a787d1ecbafca6fa9b26fad1443a0b",
+      "concepts": [
+        "url-routing",
+        "perspectives",
+        "studio",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/m7/page.tsx",
+      "sha256": "ef025c2724e3ae5b9d0fad0d3edeb2d7057186db36ed749f1d9e812e7a693e2a",
+      "concepts": [
+        "url-routing",
+        "rehearsal",
+        "quality-testing",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/m8/page.tsx",
+      "sha256": "34dce8f6d5147507fc46e50f18508118600454f33ee081abbb6b764574d65467",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "quality-testing",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/page.tsx",
+      "sha256": "324a28697fba80379562e17a265956738b559428771ff9139cb8bc9a9ae50be9",
+      "concepts": [
+        "url-routing",
+        "user-flows",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/rehearsal/page.tsx",
+      "sha256": "fbad7b58b20288748e9477645ea3c29789392a38b169c994ca24ea131bcfabaa",
+      "concepts": [
+        "url-routing",
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/simulations/[caseId]/page.tsx",
+      "sha256": "d8f67f01288712c97210a8413f6aace4f40f803d29990d8d600d3ccafac01fc3",
+      "concepts": [
+        "url-routing",
+        "simulation-cases"
+      ]
+    },
+    {
+      "path": "apps/studio/app/[locale]/studio/transitions/page.tsx",
+      "sha256": "55b372d14d92ab1b00f22d352837683501946f9a4ead34901ff9ea827f25fcc2",
+      "concepts": [
+        "url-routing",
+        "effects",
+        "studio",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/app/api/authoring/route.ts",
+      "sha256": "ca9f02cd879a7e86bd4604480049aea27352bc16289c69e2040ac85242ce6bd5",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "contracts",
+        "security"
+      ]
+    },
+    {
+      "path": "apps/studio/app/api/design-review/route.ts",
+      "sha256": "18e4410f8f328ed891149c45a713afd4258e7a77cdd6eeb469cdfc7adb1a05bd",
+      "concepts": [
+        "url-routing",
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "apps/studio/app/api/evidence/route.ts",
+      "sha256": "020330802bcde0ca1c1646e34d34a6c5fd1516b2f6c5ef97f438a5f6bbfca49d",
+      "concepts": [
+        "url-routing",
+        "quality-testing",
+        "security"
+      ]
+    },
+    {
+      "path": "apps/studio/app/api/local-project/route.ts",
+      "sha256": "ccc540f157b0fc9305da971b932b664ff4b8212addf8e0eb924d28db7d58ac33",
+      "concepts": [
+        "url-routing",
+        "data-actions",
+        "studio",
+        "security"
+      ]
+    },
+    {
+      "path": "apps/studio/app/api/validate/route.ts",
+      "sha256": "ceb2951257fe6ef58045f4233771bc567b26a7e443d4b957236ebca4494ac4e4",
+      "concepts": [
+        "url-routing",
+        "contracts",
+        "security"
+      ]
+    },
+    {
+      "path": "apps/studio/app/error.tsx",
+      "sha256": "4291d554410a9e3b67ac9df3e057b6f94a1756e0b55c0cc96dc18c34b24ad1d5",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/app/globals.css",
+      "sha256": "7881bfbb2ca43df0141239620ac40dfb137cc91dabe2fc0a2d2782bf8b4bb700",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/app/layout.tsx",
+      "sha256": "44075c83d588cbd9a552af21a97c606ca9c7b40a09949118d7d28fb47f828406",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/app/not-found.tsx",
+      "sha256": "18d95d44ded37f004c7a5a56d0593ce181162d5f60a068fcc62497498311b086",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/app/page.tsx",
+      "sha256": "1d78d6b4eb3aee2f5b2b790e1fbc9ddbcce16d9ecb1a12897f7af6f889546d69",
+      "concepts": [
+        "url-routing",
+        "workspace-case",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/acceptance/page.tsx",
+      "sha256": "49cbeedc702ea89b4da47d514ab9ec84ad03bf8d24616c40124332ce9967016b",
+      "concepts": [
+        "url-routing",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/authoring/page.tsx",
+      "sha256": "6b5df142e9fc32f05abe13f3da03b1611f533632a082e1a5f4fed4c450bddbee",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "architecture",
+        "workspace-case",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/behaviors/page.tsx",
+      "sha256": "4c46605849b3ea0e8a467a051f66e2bbc2a9ca7446a60458ca007a196052f47c",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "architecture",
+        "workspace-case",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/components-qa/page.tsx",
+      "sha256": "9b4196e00c29b1dce1d473e95b682b87c82dc33e3a73ec1298670c513baa014c",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "quality-testing",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/effects-qa/page.tsx",
+      "sha256": "5f93d0f72e89425a7ffc293fefe45519d3cdb4a531cd03d798c40d347441e0d8",
+      "concepts": [
+        "url-routing",
+        "rehearsal",
+        "quality-testing",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/flows/page.tsx",
+      "sha256": "eb2c620a187e6f40455bf979d147d64940b650857435e7ad0e9013747c1ecddf",
+      "concepts": [
+        "url-routing",
+        "perspectives",
+        "studio",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/m7/page.tsx",
+      "sha256": "e94e4f40138bc426a098829109b0413f3a845a34e1bec141dcbdc59d546f37a7",
+      "concepts": [
+        "url-routing",
+        "rehearsal",
+        "quality-testing",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/m7/qualification.css",
+      "sha256": "21c659fa954d7b0db3fc060eb5e169c6806c9ddf2fff0b80def808ac90a232b8",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/m8/page.tsx",
+      "sha256": "0129fa146a79948a8642d8b8df8959676e34987b6daf2d9fa4dda4f33dfe2ba2",
+      "concepts": [
+        "url-routing",
+        "studio",
+        "quality-testing",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/page.tsx",
+      "sha256": "d1c1cbee2856194402a2447d398e31261089b720dd7113fee466b778787e62f6",
+      "concepts": [
+        "url-routing",
+        "user-flows",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/rehearsal/page.tsx",
+      "sha256": "f7984ac361fb073aec7faaf623e06bcae594c4a8ea9eaae5ab1ff0b2cae2cea0",
+      "concepts": [
+        "url-routing",
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/simulations/[caseId]/page.tsx",
+      "sha256": "b0d646ed9e8e615710725b2883e05f9bdfe1f8faf2d8ce6aefcc50ea54fda643",
+      "concepts": [
+        "url-routing",
+        "simulation-cases"
+      ]
+    },
+    {
+      "path": "apps/studio/app/studio/transitions/page.tsx",
+      "sha256": "289b55ef313bba67c636948444df0ef93078bf4287d41fbb5fcd3a19613294c7",
+      "concepts": [
+        "url-routing",
+        "effects",
+        "studio",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/components/acceptance-browser.tsx",
+      "sha256": "09e4e3e7c68ce2303562804685732873566beca2b1cd3b0aaef7005d2816499c",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/components/ai-review-panel.tsx",
+      "sha256": "2b356176d2c5c3c031bd2561bcd2bbe6b40df5eca6ae208c08df02bdac72f6b1",
+      "concepts": [
+        "ai-review",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/components/appearance-provider.module.css",
+      "sha256": "ca0bca1fb5135bae3665dbf97f7c5d19fba0811b147eba3e467c945c27e3c46b",
+      "concepts": [
+        "appearance",
+        "contracts",
+        "rendering"
+      ]
+    },
+    {
+      "path": "apps/studio/components/appearance-provider.tsx",
+      "sha256": "03e77e681772099c973eeb638f892b984a68902988c0f1894d82887c871dd6be",
+      "concepts": [
+        "appearance",
+        "contracts",
+        "rendering"
+      ]
+    },
+    {
+      "path": "apps/studio/components/appearance-storage.ts",
+      "sha256": "2d9c6213f15994277e374c309a16bc65660b6e1cec4a505785e856e92b05b088",
+      "concepts": [
+        "appearance",
+        "contracts",
+        "rendering"
+      ]
+    },
+    {
+      "path": "apps/studio/components/authoring-workshop.module.css",
+      "sha256": "300a8e9e45ca83d00ab077f336644933be8236450101fef6a5a7c64f5ee39d9d",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/authoring-workshop.tsx",
+      "sha256": "d4ac05f66eb584f6931e240ca2c48c0fa52e4c79939cd9c2d742a1b25ca05caa",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/behavior-comparison.module.css",
+      "sha256": "950331e8b11844aeee174fdd35fec7cd6dce28e8cde454e98948df6eb766eef7",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/behavior-comparison.tsx",
+      "sha256": "89562c261a7027adc230659df26983532712a7a4f9bf7763e4ab23b987f859e7",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/diagnostic-locale.ts",
+      "sha256": "d81b3a182e67685194fd8983e0e74fdc21f4e6d142b61c21bcf6c3b6db608ee6",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/effect-lab.tsx",
+      "sha256": "9b4ebc4fffbe510ff155aa605652fc7e3fe3b4aa24cf0806b4b8a18948c5e67a",
+      "concepts": [
+        "effects",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/components/effect-showcase-tour.tsx",
+      "sha256": "763be8d262473d2b3eab7a5b9f26660df61c472c846289bf300648f3888e2912",
+      "concepts": [
+        "effects",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/components/flow-explorer.module.css",
+      "sha256": "9a71ed027724119538cba0a77f27730b8b2ca8e2a5dbedd20ca5f93a15cd614e",
+      "concepts": [
+        "perspectives",
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "apps/studio/components/flow-explorer.tsx",
+      "sha256": "3c6a2aac757f72f42aaf89c32424a8bd512e0f200761e481a6d3aee86e503d45",
+      "concepts": [
+        "perspectives",
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "apps/studio/components/flow-proof-export.tsx",
+      "sha256": "72888a2e78278c2edf29dde2ca957a9661a53b3acff99e92aaf57ba25ea75ba1",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/lifecycle-proof.tsx",
+      "sha256": "16bf2340bd695f58a460de6d04814bc196255564fbc723a2d91a6d9b00a23212",
+      "concepts": [
+        "performance-lifecycle",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/components/local-draft-library.tsx",
+      "sha256": "32f34c06ab4bd206c4b1a1ad64e21cccdc49ef1c9e8d655fc070d42f4bf920fd",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/m7-motion-environment.tsx",
+      "sha256": "da05008398038541528a8c22134ccb60af46951555061687c1b0464daa96b17c",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/m7-surface-qualification.tsx",
+      "sha256": "4dfc376c574d0dc320033db3c1818c04ad24041222e5efb4cbd541d3357c8d33",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/m7-workspace-qualification.tsx",
+      "sha256": "d8c691d22623cc3b274ce443386312d60400c9cb0c2cfa07a9fb66608fd04d01",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/m8-timing.tsx",
+      "sha256": "69e1a198bebb1113604e0a0d6518eb526ed8636b5d12df62de180d8f395328db",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/m8-workspace-qualification.tsx",
+      "sha256": "057e63d087a5b29e881e80129adab57a917beedc8363e14514fa39a798f46b60",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/native-input-observer.tsx",
+      "sha256": "2fb37fe0487e94cf34ea79a8b7efa568b8025b7ca3c8c34af4fd740024ea9368",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/native-proof-export.tsx",
+      "sha256": "7610e149d463860fe94e0a70122534480ccd9fd8475fcf8a1c386b06408fcbf7",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/rehearsal-workshop.css",
+      "sha256": "506c983f7a50eae51b6755faad0ba28464d8781642c13511dcf663cbb0e6c009",
+      "concepts": [
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/components/rehearsal-workshop.tsx",
+      "sha256": "ec934c7b25e87b03003ae4ce255f1fbfc73152ce33f9f7798e7f0a377ef4afc5",
+      "concepts": [
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/components/review-evidence-library.tsx",
+      "sha256": "841bbb821b72166a22a937f9a0747cd5c34aba4b7048526656744ed023989d8e",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/sequence-review.tsx",
+      "sha256": "8b45be1cfd0c39ddcc5a15e4a52da0542b4bda4d541398912c767931004b4d20",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/showcase-cases.module.css",
+      "sha256": "91a6eaf3a292ab29b85e059ad328aabb9595908116983114f6a32bc98364533f",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/showcase-cases.tsx",
+      "sha256": "495ad6c0efd423c0d51cf5bbe2dd386eeedf9a0bef5a765e1ebba4090ca1ff44",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/simulation-showcase.tsx",
+      "sha256": "02b84e6505afeb8eb1ebc8b2067ec326bb757f149da924bdd0b32ec2e605ee57",
+      "concepts": [
+        "simulation-cases",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/components/structural-controls.tsx",
+      "sha256": "5df31570be39a705cea9442782cb8c31011b4878c51ae76d4b92083451700eb7",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/structural-workspace.module.css",
+      "sha256": "d3e3d354925e30fd08da915e1e8bcef0b44610a0a5bf40acd4697dc732a5b9da",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/studio-controls.tsx",
+      "sha256": "c2d662b04f3e327bcd521bd67c350e81d71790e28b76f9fa0cfcc16d0cd66217",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/studio-fluid-surface.tsx",
+      "sha256": "7a3e39cee54ee360a1e70f5c25c7119fcd5fcff5e4f5319fc8b1ca763ff2d224",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/studio-locale.tsx",
+      "sha256": "1c0ed575ed50041094b49047093da796cef273c830e4f8d42a88239702b11b39",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/studio-navigation.module.css",
+      "sha256": "1e1da03e7adb6444a55f4c30797eb579fd45ccf7dd35ea68c00850a08cb716fd",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/studio-navigation.tsx",
+      "sha256": "5172817c36e00f57e37613afa3e8d3c8cd55af2bb4fd9ba8b7e70731116bfc54",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/studio-proof.tsx",
+      "sha256": "c912a98047f8f57539a7045ece6f6cae9269f68ef5b238ed68fb49ce2498fb9d",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/studio-showcase.tsx",
+      "sha256": "b66024effb30a9e8c591b6f07bd486d539e6a6fdd20823a517d182968eca61ba",
+      "concepts": [
+        "workspace-case",
+        "url-routing",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/components/ui-quality.tsx",
+      "sha256": "d0e4db24e403710260bd01d7bef9709ea3d7ddbf05e65b31efbc4cbf3396e9a0",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/components/workspace-intent.tsx",
+      "sha256": "2fe20fd4aa3a8acf44f1ebaf563f690079442c81ec8fd8a3cab2db06538c3ad5",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/components/workspace-page.tsx",
+      "sha256": "82e1e0ea75caae0881aac09001edfdb789f523d7c670e60e1891a7e4d025931d",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/components/workspace-surface.tsx",
+      "sha256": "725444b5a3c4eaf61b0494618fc09c2ae6f71dc08a814feb29367d0aeea0fd79",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/ai-request-status.ts",
+      "sha256": "617f8351ad30778f2364ea8ce3944b867a31b3f4d2d1b0527150170d10c58d56",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/authoring-controller.ts",
+      "sha256": "ddb28ddbac1f3a3d1d545ad12b538da23f8647e3dbb318f01cf1a86724f640b4",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/diagnostic-messages.ts",
+      "sha256": "cd28a11cd0eee500d7df13e9622f2c5e30495e93b30a95058e077f64e6b076be",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/flow-proof.ts",
+      "sha256": "2dbba63a72859f972e77f4bee26ba304173267df81ad831fb62b31c48742309b",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/locale-routing.ts",
+      "sha256": "131918c98dad54f12118445dbb393a6e0d5c49dde5b98e635492d63dab3a974d",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/m7-surface-qualification.ts",
+      "sha256": "dd8cd62d9fe105f3bfa301ee0e7b0260d7367bddeca867d304f1ad61709c4af1",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/m8-native-targets.ts",
+      "sha256": "7b4b55888b373320b4820fa25da9bd8246dc86a2c569450f941b05882b7b3441",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/native-input-observation.ts",
+      "sha256": "60752c26e3b46da1cd0b6998e573dd64890311f9a836f9426aded8dc187e56c3",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/read-workspace.ts",
+      "sha256": "1a1dcea7d3d59ee45d97fe18ebcfe5c1601539fff4e355afbd5d5d6d30ead525",
+      "concepts": [
+        "workspace-case"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/rehearsal-capture.ts",
+      "sha256": "020b6d091ec44ecb47614934d6f147b44e869117909d03e03e06e2c7af2bd054",
+      "concepts": [
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/studio-destinations.ts",
+      "sha256": "a2c3ff94d6d002d70bbe2d71f90dea21f204fd53c93bc48d1ece415dc149daf1",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/studio-messages.ts",
+      "sha256": "4965c59b2fe94cb53e909022e476b89f758cafa5153cba1dca1a41082c600895",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/workspace-intent.ts",
+      "sha256": "acdfa157a9c66c25b7d628af93acd5a742ce3dd9df71e7b6f513fddc669a1e9a",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/workspace-navigation.ts",
+      "sha256": "6a8d8c1a0a8a0ea666f11e472f1e5ec25d55099efe0fe701fa718db9973b34bd",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/lib/workspace-stage.ts",
+      "sha256": "d7ecac35d873b789f4d46c81ca3afc6358aac94e3e15a0008c35a44cb0c78f17",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/next.config.ts",
+      "sha256": "48cf57ff1b8f7a89983217ada416ef1aab3503fdd6521d9b67d71fb654a30dc1",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/package.json",
+      "sha256": "a8d33a7533a3de311850c3ff27c7bb4d26d532f2e7f2e10e99a31aa091c3f6e4",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/proxy.ts",
+      "sha256": "b732bfec50e87fbcacfff8a89fd81f2bf9f99e74adc33feae1b2db48a1a618ad",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "apps/studio/tsconfig.json",
+      "sha256": "2065e0ad016a9a5ce94c63df83a0774c7ea6f939616d450638ebb297a85236e3",
+      "concepts": [
+        "studio",
+        "architecture"
+      ]
+    },
+    {
+      "path": "design-quality.config.json",
+      "sha256": "7cb71eab742ca9d79cfd24417bf532e59dd5426ff74d9248f98f50e6f1d00751",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/acceptance-matrix.md",
+      "sha256": "33c9700d86d876896d3ff5ce8056110909e3c9fd96cacbde271c7ac033f35109",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/acceptance/ledger.json",
+      "sha256": "b7b61d0974394ca497ce6238e1ea52519b92f300571e8169e28cdeb86d71c448",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/acceptance/m8-adoption-2026-11-13.json",
+      "sha256": "99fc655cfdf68b80079885c2f401f194ea6bca8d935e37f4ff62ec1588d56a1f",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/0002-base-ui.md",
+      "sha256": "6ed74588b070c118286bd0de2d08373725eff6ab4c0e397ae8fdfa72bb7e8647",
+      "concepts": [
+        "layout-text-input",
+        "studio"
+      ]
+    },
+    {
+      "path": "docs/decisions/0003-renderer-policy.md",
+      "sha256": "4af429ab4e49d3da46eac097512c0fa3d36f040abb5b608bf8828804a3957fc6",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/0004-typegpu-effects.md",
+      "sha256": "7c1f755a5a715ebf89663840ebd497278948bd01d5df16b56c72fca3dce3bcf0",
+      "concepts": [
+        "gpu-kernels",
+        "effects"
+      ]
+    },
+    {
+      "path": "docs/decisions/0005-design-quality.md",
+      "sha256": "d687543a13cac19e79aafbaa5531286c9c863c1e2c235b9d85097cab24efeeee",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/0006-stageshow.md",
+      "sha256": "187a20320cc48dbb6267d86f597d29d2234c27c4317ed508a43fd3980e8f271a",
+      "concepts": [
+        "rehearsal",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/0007-ui-sdk.md",
+      "sha256": "eca06b79b130f6d5c3a44d30bc5e8863f7067c621a270d763d5e99c4a6cb6ef6",
+      "concepts": [
+        "architecture",
+        "contracts",
+        "core-runtime",
+        "studio",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "docs/decisions/base-ui-scores.json",
+      "sha256": "5ceb9d6fd69fbb30baa11e8edf10bc47d67d1d001cebac60f0ed1468890a8501",
+      "concepts": [
+        "layout-text-input",
+        "studio"
+      ]
+    },
+    {
+      "path": "docs/decisions/m10-sound-scores.json",
+      "sha256": "a11f9afda866527ed0ac6b49e7ebfc64deab07ea33d046654fcf99b8c097a1b8",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/m11-language-scores.json",
+      "sha256": "15b0422e134ae71c83e0981bf474af0be7c64ff692b6f8106c4b54b2cde9d129",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/m7-followup-scores.json",
+      "sha256": "b7b22568ad715d9e452d47df3f446e72f637c9e586869a2184de62b54c115266",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/m7-scores.json",
+      "sha256": "e3eefcfb34e2c60822989ab6a7aebac39de144f16e342d9956827e5c15f8015e",
+      "concepts": [
+        "effects",
+        "rehearsal",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/m9-scores.json",
+      "sha256": "ded57528ef7aba1b931df6b57cbee1e609d48e69bc41fdc93858a11e16473ecb",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/oss-readiness-scores.json",
+      "sha256": "1e8a37c3fdaf978264b8c52c90fcc9d8e545ce24bb931098b840a2105a8af47b",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/showcase-scores.json",
+      "sha256": "1c59590f03fbf0834f12b315fbaeb8212a02423d09ff9043f6e70fcde7defe7e",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/stageshow-scores.json",
+      "sha256": "394bed1c6f77a13ad8aef43351de758a7673b82d9c40f9afa5603077bb12aadd",
+      "concepts": [
+        "rehearsal",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/structural-scores.json",
+      "sha256": "b39f0b4a5be8ba0cf618898694b24d6e4b6cc9b9586d2c9274f4644a15902b05",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/decisions/typegpu-scores.json",
+      "sha256": "21bf48259c35f1b1b6e5667072bc1a0ddc1609d8adfb87c3954b729a883d768f",
+      "concepts": [
+        "gpu-kernels",
+        "effects"
+      ]
+    },
+    {
+      "path": "docs/decisions/ui-sdk-scores.json",
+      "sha256": "0df9e8c27dd0c0bc65e39f0ce63b7b5363850f9e49e0a83cbb31bdb8b24b0fc5",
+      "concepts": [
+        "architecture",
+        "contracts",
+        "core-runtime",
+        "studio",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "docs/feature-status.json",
+      "sha256": "eed7e39abb372de86d00181aeb7e4a2c791d058a1b13b79e7d7a985c6ccee815",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/feature-status.md",
+      "sha256": "7fe251d4f52d1dcdf4c718930126146eeb7c391a5372368b80a3af626ffbf8f3",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/flows/data-adapters.md",
+      "sha256": "a1a0acc22b1a6f982899877a0f7717088504b808139f1aa9f7685f8e0e7cf2b6",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/flows/design-quality.md",
+      "sha256": "fad4aef6ab85b1783dd66c14768b518e9f8f83b7a5befa88a16de21cd78ab035",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/flows/design-rehearsal.md",
+      "sha256": "b1b66d2a0c58504da0e42f4b0ff3ec4e8dd3cecb1ad8eef9f38d0e455fdb7d77",
+      "concepts": [
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "docs/flows/effects.md",
+      "sha256": "6d6873230707c5debc9eefd5244a9c0311e49584ac723e168449e0d1a01bed7b",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/flows/m7-qualification.md",
+      "sha256": "f118dd5310655585565bc862a4db193320e408151debdb09e2381edcdae3cc0d",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/flows/simulation-cases.md",
+      "sha256": "3229380e09d5f1b21d65990ef444db92f4861bba356940abfee47b60eb64b624",
+      "concepts": [
+        "simulation-cases",
+        "studio"
+      ]
+    },
+    {
+      "path": "docs/flows/sound.md",
+      "sha256": "6b96bc01007fb5ac4a47aafca38be8d55c143652cf58166f050a24c51c2f0a51",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/flows/workspace-state.mmd",
+      "sha256": "8a829291a5b34310378ef2d7fa03a4a36c38a59ef2b780b0fd3c71889dd8fd2e",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/flows/workspace.md",
+      "sha256": "00eb0cbce07e24ae2e0cb9cdd467552b43ef2773278b5714631f7a05e9dfb7b9",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/implementation-plan-v1.md",
+      "sha256": "b117d1eebc706813fb12137df5ae6a5dd627a2fe4b0e04a87358c11a35afce14",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/implementation-plan.md",
+      "sha256": "c5a8074d0182bb87de15fcd31795d0f0f82cec01ff265d97a1270fc97da392c6",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/github-readme-plan.md",
+      "sha256": "444ba270e8a44b43cd341e8a60efe2f75e870013d9e6383bec2bed25770f22c5",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/knowledge-plan.md",
+      "sha256": "38ea0089db99cfd3f432b653a91606738d9d7933e9c3d7f2ea4edf92b68e086e",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m1.md",
+      "sha256": "32a013b84cfd2a0eceb46ad72c05abeb1cc6e26af6157172b0dd01321c78efdb",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m10-sound-plan.md",
+      "sha256": "67227f4f184995c666564763cdc6f640f91d9aa1432bd7582edb97093fc3a182",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m11-multilingual-plan.md",
+      "sha256": "85fd1b31c0b636b453b2b554f04e06bbcfde23824b94448e529b418703e89fa5",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m2-plan.md",
+      "sha256": "672a9b2803a0e604e976883a716ba58e1284f58223f6dc5c03c3637fe4be314a",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m2.md",
+      "sha256": "d8a8ddc527c1b471890569e6fca64b58cf85433493b3c2a0ac93daad03ac5a52",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m3-plan.md",
+      "sha256": "0eb264dc404f9103c323167de490d538686bf471d01e7bcc7f93568bafdc3424",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m3-run.json",
+      "sha256": "15767f96905bcc01a3a140b213fca71bc0ed3df26ffff0ba87773c50703fd3b4",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m3.md",
+      "sha256": "5f6cea766797e14dc661920a6327eb2148ecac9a7fcb86b86fe1c4764a3db97d",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m4-plan.md",
+      "sha256": "3113cf0d35b0f0db742408a6e2d09a2b0b744f7e94baac4b8b5cdf49e491e53d",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m4.md",
+      "sha256": "387d70907d24f3514022d73649a88503c17e296102eb870dc790a8e98d2b224b",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m5-plan.md",
+      "sha256": "6fccf29a15e59ea76fe2762517ab2e630b6894ee9ff8fc2f679ad2edd9ebde57",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m5.md",
+      "sha256": "4d9c10a9f71816962f149957160c55e0d3615a26ea64c96d4b3595a4dbdc9338",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m6-execution.md",
+      "sha256": "fd838f6bbf537ba43b5c5adec0ddce6bde6bf6886aec38370820d93e248d3295",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m6-plan.md",
+      "sha256": "c28c8ecf66bb98d4b223e6a0e547be7e4904fd26cadec903a0d7c7d80a05d500",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m6.md",
+      "sha256": "4f44d1dd0fd129ea1474262f08b8bf84412a071c13c7fbd2b7bf7b5ddd91f36f",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m7-followup.md",
+      "sha256": "c2e8630997ac9a1d6b71144906d1d85768386f54ef3bb7da26906a56e621737e",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m7-plan.md",
+      "sha256": "9c73a89f39d3a95e2eeeb89e564d0b5a4d65fcaad62126423ba1cf9bde1bc222",
+      "concepts": [
+        "effects",
+        "rehearsal",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m8-agent-bridge.md",
+      "sha256": "bedfdb625d8fbed3ef39c9329b0a85edb319ee8b075f1ab6175ba210d7f34de5",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m8-authoring.md",
+      "sha256": "5a31242e45643516c371a9e89b0f5b29260d29f555fc4cec4a9887763dadd3e2",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/m8-plan.md",
+      "sha256": "b6fc6f443637674b473d604c2134ccb1e7a8834bdd297be1485f2a7d069035a0",
+      "concepts": [
+        "architecture",
+        "contracts",
+        "core-runtime",
+        "studio",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "docs/milestones/m9-plan.md",
+      "sha256": "2be874d3cf54881a7cc0a150d95530eeef85d4008440f3eb146304cb242cb46d",
+      "concepts": [
+        "perspectives",
+        "appearance",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "docs/milestones/openai-review-execution.md",
+      "sha256": "e9526b1b4713a37496d817e85c13bc790e8cc041cc20748e0541b8b59a7c2570",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/structural-transitions.md",
+      "sha256": "59603b11f8ec5209f18363bb56cd5ec723338fd311e96504b1446d5e797234ea",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/ui-rationale-plan.md",
+      "sha256": "6f1245c2532a8b32a08f3b66b2da397c0d2cff7cec58db57c2db54758e14819d",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/milestones/ui-sdk-evaluation.md",
+      "sha256": "6720994f5451d4b735e0a8c523d1e0a3636cbcf35cae0e46bc43991bc87dff60",
+      "concepts": [
+        "architecture",
+        "contracts",
+        "core-runtime",
+        "studio",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "docs/milestones/workspace-source.json",
+      "sha256": "be2d243c72d852eee8ae58bf30e7ccf2031c94ece10244086a0062d934b36214",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/qa/2026-11-02-m6/lifecycle-100.json",
+      "sha256": "3a169bf76d60cd31d71e85e7a2357eab2723f49fcecfbfac63e862a337736462",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/qa/2026-11-02-openai/brief-injection-v1.json",
+      "sha256": "7a49a0cb9d2c8ff0c773970d735ec5bf6ed9bbfedcd6f458e6efc6f3ce2ffee5",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/qa/2026-11-02-openai/final-layout-matrix.json",
+      "sha256": "cb9ba1593bf54b0cda68e2f8a2f986f0c19782887d1b31ed4cc562666c22a624",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/qa/2026-11-02-openai/secret-boundary.json",
+      "sha256": "7ced9b545d96103e90ff3d310ef4ea0da70426362de136132cb5f26ab1e97aa6",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/qa/2026-11-02-openai/verification.json",
+      "sha256": "14f48528e74c7979ad6a234cb8fe88108ce43222f3048648a8d28f7ade121c25",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/quality/ai-review.md",
+      "sha256": "a40ceabfea83dc5a13a26f7df5ce8daa19c1e5b1c49abe31affbe5745dddb92d",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/quality/fluid-design-workflow.md",
+      "sha256": "df405e9e8feb8fbd94cf17f8f935d60084bf51ac519853d074739a06bd277407",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/readme/assets/m11-workspace-screenshots.json",
+      "sha256": "4ba47adb83205cd480dd64428380acb4d2cc97bb3e00ccb190af2c82b78ae2cd",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/readme/screenshots.json",
+      "sha256": "8edd7207aef45902eba8bd4f89730b4c0ffe16862bdd537cd011894eb28c88c0",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/release/public-source.md",
+      "sha256": "16d918d052b11dedfcba8044008a7f598cf0b6aee28f8afbe70a823e79b74047",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/ai-design-check-evaluation.json",
+      "sha256": "5f125308ba7d68949a5c7f7f483c0e3c900c6879937e5ee64a1e3211538ec081",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/ai-design-check.md",
+      "sha256": "efa39eb74bda6e9b65ce42cf5882f0a7606346e5faec06ccacb7a2362e6d90fa",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/base-ui.md",
+      "sha256": "126079a04a936d432b9c6598baec12252547869c15399bec3423886ffc2c3c1e",
+      "concepts": [
+        "layout-text-input",
+        "studio"
+      ]
+    },
+    {
+      "path": "docs/research/effect-extension.md",
+      "sha256": "31e91dbc23a8b8bc87688e2a2c2094bc730913687308e4f07581a0bfc017cad8",
+      "concepts": [
+        "effects",
+        "rehearsal",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/fluid-ui-rationale.md",
+      "sha256": "8320c10df06c6e5fb610ec9c18928621041b764b2891dbbc59c07aded52c8af8",
+      "concepts": [
+        "why-fluid",
+        "overview",
+        "rendering"
+      ]
+    },
+    {
+      "path": "docs/research/m2-ui.md",
+      "sha256": "381a1397bb268abb891d5a9f0f746e1b3b735ce30fbf57fefe78ec6ad62ea793",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/m7-followup-qualification.md",
+      "sha256": "db323bcc2d651ef5c2a4256f98210802966c4b697d4c0118df6bb5b09cb9e54c",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/provider-apis.md",
+      "sha256": "828841441283f748f2b82860e2fc382bafdb26ac939cd10bb6c7d30716ee0c92",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/sound-feedback.md",
+      "sha256": "ecbaa99e2ff6b73fc03fc6d3bbcd7ba6e6f08243a920361799d00f915272b3fd",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/stageshow-sources.json",
+      "sha256": "0689625be589989248cd6daad8c801280ebcd3336bcb6140d149e3a5d821078e",
+      "concepts": [
+        "rehearsal",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/stageshow.md",
+      "sha256": "c88920cd9a2784d15d6414ca17b370630cd7daf6bdee2539a5354a7c65522e3d",
+      "concepts": [
+        "rehearsal",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "docs/research/typegpu.md",
+      "sha256": "a62cd7c0e86326ddd858ee82b8337e58c270bc416d91cba71ec7d0322a034c2b",
+      "concepts": [
+        "gpu-kernels",
+        "effects"
+      ]
+    },
+    {
+      "path": "docs/research/vercel-ui-sdk.md",
+      "sha256": "196f17f85a37d83a68f95205502865a3570cfd37f84148d76ce1bd4a52d162b6",
+      "concepts": [
+        "architecture",
+        "contracts",
+        "core-runtime",
+        "studio",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "docs/research/vision-abgleich-2026-11-20.md",
+      "sha256": "ff63a0e0afa13b1a9381006c8c069272154cb8d72cfdb5d79957e054cd3adcb8",
+      "concepts": [
+        "release-roadmap",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha256": "cbf1fd39a88b07c140a47558ba262ce5286614f644ed4d9783c103b0c287a7b9",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "font-bake.config.json",
+      "sha256": "27b15e00f2ab68aa35c8cf58ab4f55db66f22b97ecadcee878e4fa750d70ba0a",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "knowledge/editions/engineering.json",
+      "sha256": "b8d107522d4993ccfe9e8f2b303d52d1b40eb8dc9e63f306bf2c0677e673b01d",
+      "concepts": [
+        "knowledge-maintenance",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "knowledge/editions/public.json",
+      "sha256": "0e83e65fb45b2f62212d2fd4860e929435c7c50ff941b85c4bbe4601fe38246c",
+      "concepts": [
+        "knowledge-maintenance",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "abf57d9d57806f90c7dc2caae7030c7fc521a26910cf705c01688816400fbdfc",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "package.json",
+      "sha256": "42ccea35bac0edb2a1b0e209d99785031644dd9953cb214ec578b2119df91d1f",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "packages/cases/package.json",
+      "sha256": "b5dbc1f7d7213f24ac1fbd3f9cdc9bbd07c008ef14d94be320abf0cdbc4757a4",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/authoring.ts",
+      "sha256": "53b315f9cf373fca764c8593735e8d6a589518a8194972db1e4b32d195d1daec",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/fixtures/commerce.json",
+      "sha256": "9ec1009c28ef5cb6d4163b3263d2ed6b38fce2597bc11402d6a46067c796b0e0",
+      "concepts": [
+        "simulation-cases"
+      ]
+    },
+    {
+      "path": "packages/cases/src/fixtures/real-estate.json",
+      "sha256": "aa41fc3e35ead0be61344606007fa6753710ba23bf92ae14000ac68d4d274d74",
+      "concepts": [
+        "simulation-cases"
+      ]
+    },
+    {
+      "path": "packages/cases/src/fixtures/travel.json",
+      "sha256": "46a6543b09f53beec09b3cc73170706813eea171ed986cb209b915dff039f07c",
+      "concepts": [
+        "simulation-cases"
+      ]
+    },
+    {
+      "path": "packages/cases/src/flow-explorer.ts",
+      "sha256": "bd1c0015187dc90b9886e4a869fd9ad46989c7fb7a6810ac2546d80a316d4b46",
+      "concepts": [
+        "perspectives",
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/index.ts",
+      "sha256": "2c9514394175c8b08aa4a1604a3a0aab6901dd23e0cc05efe9a82f7f63e0b245",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/messages.ts",
+      "sha256": "87f0fcfac90aece10e381b4feb42603890870d4ed961fa73160fda02dc893e47",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/simulation-flow.ts",
+      "sha256": "71519afe3570b6aa5f442cc593a23ae2669d485c8553a46295e5367e34279f02",
+      "concepts": [
+        "simulation-cases"
+      ]
+    },
+    {
+      "path": "packages/cases/src/simulation.ts",
+      "sha256": "e36ce3240ed5e69bb4790627dd73585865985adc3524477b251a10cdf2a36fb3",
+      "concepts": [
+        "simulation-cases"
+      ]
+    },
+    {
+      "path": "packages/cases/src/workspace-atlas.ts",
+      "sha256": "bc413357f3e0bf8000fcefede889db4dfde604470c1c5f87bbbc12d112fc1ce8",
+      "concepts": [
+        "perspectives",
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/workspace-compare.ts",
+      "sha256": "b8a17ef976b7d4c1ed90f90e73806608dc50070e052fad0ab2657f860d14da1e",
+      "concepts": [
+        "perspectives",
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/workspace-layout.ts",
+      "sha256": "17c9e70d21fc09de5cd0442641f3b6569149fc7df835a755fcee77382823695c",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/workspace-story.ts",
+      "sha256": "45fdb137927a98b11083d02b18d9882fe4380deb915d1e80ab5d7b88581f7e44",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/src/workspace.ts",
+      "sha256": "8898947016b7caa4c13d7f80ed918dc1c74b2a49e92bdab3fd2072345ff4603a",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cases/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "packages/cli/package.json",
+      "sha256": "88b56faab483a0ece2b748e8e46add881bcf4911abb203da5ca1a27425bc66b1",
+      "concepts": [
+        "development-cli"
+      ]
+    },
+    {
+      "path": "packages/cli/src/index.ts",
+      "sha256": "24ee63c8e6221bba61a4fba0f6ad8095d5be2114a0358ceb29bedf4a0960a82b",
+      "concepts": [
+        "development-cli"
+      ]
+    },
+    {
+      "path": "packages/cli/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "development-cli"
+      ]
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "sha256": "88bce7a4b9a5192df26e6bf0bf4db9b9f21f620280c040972c09615e908d03fa",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/acceptance.ts",
+      "sha256": "fc169cf5d26315f80bda1a768a907196675ce9a618fe76bd29f278bcd869a49c",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/agent.ts",
+      "sha256": "0950118a66fb9c8bf2e2c1958c1d80c0c97471dfcd749086ba410534b95df25e",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/authoring.ts",
+      "sha256": "0fc8ba5584fd749dc5d18b62eb6da7559ac4f9a045ed364dcd30a79f99932829",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/components.ts",
+      "sha256": "978f512b9be95e10ff1b61ada0d182201fd872e12aa4f8fe44a61f59e669e9f0",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/data.ts",
+      "sha256": "f9582829ef9102b36bf0d2ce0ac3be550c2e5e1f7484f585d654e6540b9f6532",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/design-tokens.ts",
+      "sha256": "14582afa48cc74217ca2ad0b7b3c5b447eff37acee09fbe18729ca0f0ff08579",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/development-proposal.ts",
+      "sha256": "cc75fce1edcb2b3c7e1b9a02af7889298cb5c852fe5a156bba91c106e4cef91e",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/effects.ts",
+      "sha256": "7f3a6f057f5ce08b39ddfc8f89ae99ad6894545e478786edabea72107cecf181",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/index.ts",
+      "sha256": "7b9c015bef1ca0918adb633d6fc8e6cd94da6c3ff120b6bd0045820415428dcd",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/input-observation.ts",
+      "sha256": "9278c8419af854cdc784fcd2ddf0e89cd5ea049fd61bf6dfccb34cada424622e",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/lifecycle.ts",
+      "sha256": "5e5b306c921e50f660493320841d921eaa05ecf2eead94ce178a014d1a4651e0",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/load.ts",
+      "sha256": "651bc9ba418f20f11a587eb16be2b12330c5d3952798669f2ed0b56ffdc28567",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/local-project.ts",
+      "sha256": "59491de51b8699d88a3d48cb1ff367741764b9dd745c19f79e60b57d64f1a082",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/m8-qualification.ts",
+      "sha256": "96e702c95577c97f9c3d4f113c76fc8296054480b46d6b75010aabce5662c5f4",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/m8-timing.ts",
+      "sha256": "15f0e80d1ce968ce17f983a79ab3f6af80fb57125abe1e81091d7b18d76344ec",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/motion-geometry.ts",
+      "sha256": "832246e071dafd46f0bc7644683ac2392948243a1ca901e4dd0c87d0fcf51a85",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/motion.ts",
+      "sha256": "55565b9675edb27844efd332a497458e436ba02fcc77e9174fce4ec3384b7188",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/native-targets.ts",
+      "sha256": "5a2ed4b368c139075e9100742016e55a9526fcad85c2580e65860b1621f1111d",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/presentation.ts",
+      "sha256": "8f3448674b995b40d4c620a86932df958639334d006224fd7767b31d67a9126e",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/proof-capture.ts",
+      "sha256": "88b4e5923c1f43c7834d51cb6f882627bc05e086c7db6b45ab25459a274bcbfd",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/qualification.ts",
+      "sha256": "435a1a5a1820eb416b7c01286965f261ac416831cb3e21a6e9d2a5a31f2082d0",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/quality.ts",
+      "sha256": "456ddc825df5ea8278f02228f01ac1a7af7945dfffb4d3771db42b2d7b27e9eb",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/rehearsal.ts",
+      "sha256": "07e8f6a55fed4c8466c6fc16baeefcac96732a6275160d0d0bd0648ea075e104",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/runtime.ts",
+      "sha256": "72b48d0f8d74decef499f8ac60670357063d305d65322df377b6260aa83be3a9",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/sequence-geometry.ts",
+      "sha256": "6f2947e989b1c89445f379b6ddf96fd1dd008e89d81e3210cfc19f394e8a720b",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/sequence.ts",
+      "sha256": "974ec791aad84a212ba54590f9c0e3d37d8d479a4ebc32a7038695079bea76e7",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/surface-qualification.ts",
+      "sha256": "868e09c649e51e921ea7caec7e4a7a5864366500a07a0827121da19e113a96db",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/text-geometry.ts",
+      "sha256": "8929f99e580c1b4bffffc6fa47f0d1e35e0b979f83b5de6c746abcef527a6105",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/theme.ts",
+      "sha256": "03833366198bcbce3802314664d77ea3e3ee31ac86f0061af21dd98b6efdeef2",
+      "concepts": [
+        "appearance",
+        "contracts",
+        "rendering"
+      ]
+    },
+    {
+      "path": "packages/contracts/src/workspace-qualification.ts",
+      "sha256": "a66508b114c0f2e08a1c5fab06f7651c11b54b748f801faa8ecd101c2d4a7ad9",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/contracts/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "contracts",
+        "schema-reference"
+      ]
+    },
+    {
+      "path": "packages/core/package.json",
+      "sha256": "1f556633daaffbe5ee61a6fd89c50bc40a82d2b86f0f1737013036c23e6f0181",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/src/agent-tools.ts",
+      "sha256": "813d746332518db55259b353ad428cce5775a6c70d300c2672404524f0653fae",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/src/agent.ts",
+      "sha256": "1f6100409ed4c07bd933a28026f366c8cbc1aae7dfc974c71dc776ad7cdb6548",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/src/collection.ts",
+      "sha256": "a628eac8012a77c136e3e35957018a542695f346e4c063a94efaac843781e6b8",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/src/data.ts",
+      "sha256": "f66d3174962911a2dd292179285b37791fd3ce1a76460c995c65102f1f27ef17",
+      "concepts": [
+        "data-actions"
+      ]
+    },
+    {
+      "path": "packages/core/src/index.ts",
+      "sha256": "97471cfd4ad49a48638279186763364ddc99fbce8213ded2e483c504495e51f5",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/src/layout.ts",
+      "sha256": "e1d1e2a4137ab593efba713e86f28c6ade966565ae0fa8fcb1f8bdf5ca6e8e2b",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/src/surface-interactions.ts",
+      "sha256": "c77de37c3ad0b5bac37d2e5af5a28a84f3462eb1a3dcd82d1a0b9d9effca84c2",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/effects/package.json",
+      "sha256": "658eac55e8d78bf8bac758216aae54fe50b42489c82264f9fb198df602a5bd4d",
+      "concepts": [
+        "effects"
+      ]
+    },
+    {
+      "path": "packages/effects/src/index.ts",
+      "sha256": "83ac836e4266e173106391634f538772bd44e6aedc84ffd78372f09826d21bce",
+      "concepts": [
+        "effects"
+      ]
+    },
+    {
+      "path": "packages/effects/src/motion-plan.ts",
+      "sha256": "62024d1b1d303234efb7bf67bd14fcd013d5ad5b46eb250ae77437cc5e352abe",
+      "concepts": [
+        "effects"
+      ]
+    },
+    {
+      "path": "packages/effects/src/motion-sampler.ts",
+      "sha256": "b7c8491e88fe792a98c0a77bb01b1fc639fda1dd85ac1d50fcdeb54c5184256d",
+      "concepts": [
+        "effects"
+      ]
+    },
+    {
+      "path": "packages/effects/src/presentation.ts",
+      "sha256": "d240d423ffb3d54a52c1ccb4b6dcbd186705f39871d2bc783bc76b76dc2538b7",
+      "concepts": [
+        "effects"
+      ]
+    },
+    {
+      "path": "packages/effects/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "effects"
+      ]
+    },
+    {
+      "path": "packages/gpu-kernels/package.json",
+      "sha256": "2a1c6a800955b2f088ebe5f3f490cd538948f98d25ad522f9fc7d536ef375a84",
+      "concepts": [
+        "gpu-kernels"
+      ]
+    },
+    {
+      "path": "packages/gpu-kernels/src/coupling.ts",
+      "sha256": "56f1344de18b1d1fd8b22bffaf346582a0a40f0bb52230ffab7e33800954b393",
+      "concepts": [
+        "gpu-kernels"
+      ]
+    },
+    {
+      "path": "packages/gpu-kernels/src/index.ts",
+      "sha256": "819ba3045524faa39c104f1abdc8ba9af3086788a7086bde9afc135e28ed8894",
+      "concepts": [
+        "gpu-kernels"
+      ]
+    },
+    {
+      "path": "packages/gpu-kernels/tsconfig.build.json",
+      "sha256": "1ac4416dc03b88c2662424ef35ca38b6d8d43f8b75e2d1b779b113e039ebcdf6",
+      "concepts": [
+        "gpu-kernels"
+      ]
+    },
+    {
+      "path": "packages/gpu-kernels/vite.config.ts",
+      "sha256": "39ee9c649dba51d17966017e1468ae5dcc138a7701482a65330f429f4a9ccef7",
+      "concepts": [
+        "gpu-kernels"
+      ]
+    },
+    {
+      "path": "packages/i18n/package.json",
+      "sha256": "eb31ebdd70746d6ff9894996aad94c9782397ad3caa48c79da5409fd9b328034",
+      "concepts": [
+        "contracts",
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/i18n/src/host-catalog.ts",
+      "sha256": "68545ca3379598e725d383e442b19feaf624b458ee7fbccf4722f6bd5ba436ae",
+      "concepts": [
+        "contracts",
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/i18n/src/index.ts",
+      "sha256": "a519cc574cced3ca941119884cbdfaf8420bdf9253248ddf838df5f82eead2e3",
+      "concepts": [
+        "contracts",
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/i18n/src/locale.ts",
+      "sha256": "a10cfd95d94e5bb734aa05c209aab1b219a7820166b06736682dc74202ac95aa",
+      "concepts": [
+        "contracts",
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/i18n/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "contracts",
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/intelligence/package.json",
+      "sha256": "8e8a9c612c177870ab5312ee6da3ddfc2df5a9b5b0f4bf36571729e5307ce1e5",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/index.ts",
+      "sha256": "acc0898c828669ef3bb6710cd92af217109895776b463590b7b408f759ca4835",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/recognizer.ts",
+      "sha256": "8f1208601980e3129d1b2767f6d9ebcc1d9bb28fcbd42aa772000ade4bd1b661",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/workspace-intent.ts",
+      "sha256": "eb0633f4ea1739a8cce35399c9b039704b5f523386bba4ff6f9ba8d585837756",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "packages/intelligence/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/react/package.json",
+      "sha256": "e1dff5ac891660a5841bf0b6f9d7e5e240fb20698795d34ef2a024c1d61e5f84",
+      "concepts": [
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/react/src/dom.tsx",
+      "sha256": "ab4adccc70f5b91b5c3a21840abfb611db423ebebf82c18ec5a42c2f4ae7edb4",
+      "concepts": [
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/react/src/index.tsx",
+      "sha256": "4269789074bc09ac3d5a77ac98b471cfb2ec6ec85b4f51902eb1337c1454eda0",
+      "concepts": [
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/react/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/server/package.json",
+      "sha256": "76d9928f5b1dbcb7fb31d9b2cb684da5b4ec3f47c548d302b39557fd03e8852d",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/ai-authoring.ts",
+      "sha256": "d7b1c21fcfc44a8ea3edb0236b86985f604110233bd4a52f8d16d7e4a77205a8",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/ai-review.ts",
+      "sha256": "cca1e9fb967055bf8758255bd9b18b628164544a4e360c6c84c286118a5aabce",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/development-proposal.ts",
+      "sha256": "5650aa1c9d63938c27f60b6b7931092590f62e2ebae1a6f9d4ab028e8ea7bdf0",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/evidence-files.ts",
+      "sha256": "cbae3a741b5686ddac5ba6765f5e39686a81100e4c834bf2bdab8bd9729fd64f",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/index.ts",
+      "sha256": "88effc1f1b3e16f9a3b79060ad50d6faf314d99bf6008976518e7beaf8d38499",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/local-access.ts",
+      "sha256": "9ef3d3566f0766b1cfd0cb02c55ae48c6db7a3bbcbd82ab329c4a760e6c0afd4",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/local-project.ts",
+      "sha256": "a1cb74f4c24c7b13c4f66417cef665055594c51c7136e43c0d8f1705a0662ed4",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/model-registry.ts",
+      "sha256": "2a483483a6c9f945d65f6ac91ce10c89d7e6317ce1135669f507dec60c0632c6",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/openai-review.ts",
+      "sha256": "d55b97b22b04bdcb46f45260c38bd773eabd0a7ff8ed298a6acb7b8fae3e3d64",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/response-language.ts",
+      "sha256": "2123736059060d2989b1a8a786ac8c46f35909d92395e011f3af269c4cf3935c",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/review-access.ts",
+      "sha256": "f4700d06006cf1f57e1a6cc3efc23281068d9d6a82703b63fb19b2bf924163b1",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/src/review-policy.ts",
+      "sha256": "1f77a70f4285193fcc1abb895087926004f30009dd5b3295fd4f1a8f23c8f885",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/server/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "ai-review",
+        "security"
+      ]
+    },
+    {
+      "path": "packages/testing/package.json",
+      "sha256": "26d606eb33cbb6b5e998dd7e40f22dd6759f2d65571fc2e0e1d8516799befd25",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/dom-quality.ts",
+      "sha256": "5e6a1d9f375240c1f1450ce69f63cc8a39bc369ca3104d486b9dc58e75dcb6be",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/index.ts",
+      "sha256": "c819a6ccad7bd7826c5505430034569c8b19b1d4a8eb5a6b7326fb83625647be",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/load.ts",
+      "sha256": "64bc9beb120be713ac10abedebabed686057822a33997b528fc0ad5d06ba6359",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/proof-capture.ts",
+      "sha256": "ffa0422f377f8cdb740a9c589c18adbbbd899073c8ec6f8b2ef84727215593eb",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/quality.ts",
+      "sha256": "458fac5ccaed75ace63faa1d1503ae03182b2bf62f72b1242e28871420fbade3",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/sequence.ts",
+      "sha256": "fa38c334105886d78fbd61c9dbd97070680e08f3045732f2ea5e3e1c39027fce",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/story.ts",
+      "sha256": "0582845f4add746a003503279aba17a9edfbdf27588248f7e27afbd36d9e0e8e",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/src/workspace-qualification.ts",
+      "sha256": "bfce5af22745ae89e78eb45817d8eb62b6280c7fe735fd7047a570c6fa243a71",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/testing/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "quality-testing",
+        "rehearsal"
+      ]
+    },
+    {
+      "path": "packages/webgpu/package.json",
+      "sha256": "d0e7860df6beb011c5870ac23c384c27378e7611fac816931de70b733ba0e195",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/backend-policy.ts",
+      "sha256": "48571d0b431a359a5f03564286019656be235597299fd19f6bf9e8a3d99ca013",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/capabilities.ts",
+      "sha256": "93d9c4534a04a480e0991fb6f46bfeeb9e36a09d4b15149d72842bd9be391109",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/coupling-layer.ts",
+      "sha256": "291592bfe47f2147b974d9e36324a64a0cc11fc9766f1a269dff090b28696fe1",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/effect-layers.ts",
+      "sha256": "f54b6ef10798ff675e54f503b73eb35d514d03f348a69145dc8b0a7b851cac3a",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/focus-ring.ts",
+      "sha256": "69dedaaecb694ae5b33cfe4e6fc9a75dda6667a973b952d387a69f5a80821e85",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/font-assets.ts",
+      "sha256": "278b080796cd166deee947216ecc7fafad1274590a3340416a77c17c6682c19f",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/fonts.ts",
+      "sha256": "a8ebd96ad207ac966511fd0d5792fbf7dd849078bc3dd38c27e1df903cf432ef",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/hit-testing.ts",
+      "sha256": "1b8c572e2048fcb3c63ea18c8f5523b27202be1419269eb08c5650498334f60c",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/index.ts",
+      "sha256": "00731f7030fa2085799d0ab278bdab3980cb3f39b0e979d2cabedd33f110c989",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/motion.ts",
+      "sha256": "9d98195def86dfbaac7678c7bbb2a9fe0dd8d3faeedbf6f6ed41e2c185243bcc",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/privacy.ts",
+      "sha256": "ca16e220d855250ac945c4ab7dd50a7e9629297c59af40f8cac2af6da6195f7c",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/resources.ts",
+      "sha256": "961af3d92a15797996c2adf4347d83bf84dab406df6b5def1b133677a3cae7d1",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/restage.ts",
+      "sha256": "2fa652ebc9f6b237eeb20831c01f353e132ab70f41b2c087a9b6e95d52f6da76",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/selection-visibility.ts",
+      "sha256": "2d5eebb7f0abf689b198505a280b4b1073072e5d104f1de56f84a8bf11b72314",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/text-input.ts",
+      "sha256": "9ded19853a9d3b4b29e1db838e030708b9937c2cd893dceaa2da58acd5d693db",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/text-layout.ts",
+      "sha256": "3df1780b990a4f1f225fdd60681a2e16e871426a0e8b36f80f3672a45d6e457f",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/src/timeline.ts",
+      "sha256": "0c7b26d730ae9d105f745ef2d56c05394b809f24698694d179d47d29a2a26036",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "packages/webgpu/tsconfig.build.json",
+      "sha256": "2f7bfa1698a5359c5cd3b9d2051a50a9b2148b38c12a39e7462d4cfdad7284c0",
+      "concepts": [
+        "rendering",
+        "layout-text-input",
+        "performance-lifecycle"
+      ]
+    },
+    {
+      "path": "scripts/acceptance-source.ts",
+      "sha256": "ccfacae5683db73a20bad76573ab477cf67c779690288a1b5435c400fcb9dc1e",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "scripts/acceptance-validation.ts",
+      "sha256": "daa323ad7ebe91325e00b820567c90675952a0060e44994b87da597e840950c7",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "scripts/ai-design-check.d.ts",
+      "sha256": "070ae4bcd034e22418251f97efb7aa1f6ef21faada6ed4bc0ba70a9e38003216",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/bake-font.mjs",
+      "sha256": "7a2f93222935294ca5294e332feee8edadad3ee3f8fd37c3743739fe0ee9f056",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/build-gpu-kernels.mjs",
+      "sha256": "ac50d89256eb86ea4989de3f57b8a7ab009cb71c7adecd73c7a64949e8bc72fc",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/build-packages.mjs",
+      "sha256": "d6149975adb3e18248ce2f5018942e5492335c1070b3d4b31b927209d29830e0",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/check-acceptance.ts",
+      "sha256": "73dcac5aac731d1c9bf8b87241e0ead21159da38b7329354798f64e9b34dfb0a",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "scripts/check-design.ts",
+      "sha256": "af7c7fa3a9daeb59bbe582783334af014752261a5454ab9c0746defadb599ab7",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/check-mermaid.mjs",
+      "sha256": "40f55b32624d740f2f414c49037b9ad626cc50510c326dcf447201654a38f56c",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/check-plan.mjs",
+      "sha256": "ebf52eb274b3d7bd22833ff0aa921bb2bafc19b770042e142c9f5236727a0f29",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/collect-load.ts",
+      "sha256": "a6c17dc47e2a6504b2a13aaf8f3f9e77ab82b7d3ef92c8733c30dc0a5f1f6fc2",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/design-static.ts",
+      "sha256": "a0a31814a31d36ae251412084d319cefcafd73d351b8b3da9554c5e4f9a2a2c4",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/evaluate-ai-review.ts",
+      "sha256": "3d4694aad5573fddec202c850741fd9f41f847ace77a795a8efc4d3e4211ac94",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/build.ts",
+      "sha256": "410878e17c90ba7a01013512c8316e349615dbd56089798ac53058517f84262b",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/check.ts",
+      "sha256": "ccd8c1f1ac4b32c2425c06a8c5fce7d62890788d9c54dcff92ca82c392fa153c",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/config.ts",
+      "sha256": "b18cbe9f44b2dd5febe7434fa042ad704008c555d1122e38b8033e7c920c8d3c",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/edition-reader.js",
+      "sha256": "c515c9249ef4e05a8b22fda3c18262594b05439fb6bb3bed11b0e30930816a40",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/editions.ts",
+      "sha256": "604e360ddece74f10124a341e80075a6c8babdcdd1ae60fb747c68b9aabae36f",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/export.ts",
+      "sha256": "9e46cf65e3591c5f5a458c3f3a600c6a3fe1e3265c9edc01ceaf47a08fab7dcf",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/files.ts",
+      "sha256": "5d9d92e8f461d03f10413591aac855c404751f3ecf373b7f925ea5bb58da260d",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/format.ts",
+      "sha256": "0cedfdfcbefe9e4945b870a8a3f767ff1a80de7fed60baacde582ae03df0d3e2",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/publish.ts",
+      "sha256": "322b222fc80b30355c29c6a7b7772b08a87844a27538fb3d38942e9e0d209d6d",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/reader.ts",
+      "sha256": "6fb2c17092d7b01b13354f607666c0804656d0ded0e1eb58c6238099dae79b29",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/serve.ts",
+      "sha256": "ee0a987bf3d525b372eab32ccf30a967f869df20b9acad4ec64fbfa7c36f4ae0",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/style.css",
+      "sha256": "632ebd6c018c1365d1f476219206936b6f0411a06378344a6c5b567102c225f3",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/knowledge/sync.ts",
+      "sha256": "bce3570530031db26187b7b38e8d5520c6f8ad48c274227fa6ad0e815a3708be",
+      "concepts": [
+        "knowledge-maintenance"
+      ]
+    },
+    {
+      "path": "scripts/m8-bundle-comparison.mjs",
+      "sha256": "9004d9b2c482102553c6c5b99c59ea4bcaadaad8f2827366dd62563c294ca46f",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/m8-evidence.ts",
+      "sha256": "4c5961a3d9c37663ddc058ed65bf9ce3b4caf7dd1a2bd3265d310d2bb40e2b3a",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/qualify-i18n.mjs",
+      "sha256": "6da918b03a37440abcb8e6e9319961d51e6bbfaf9693a374c0d3959de64ba328",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/qualify-ui-sdk.mjs",
+      "sha256": "fd06df070260b4089f973bfa0dc4dc3521b724772685609bf2107e552674ee96",
+      "concepts": [
+        "architecture",
+        "contracts",
+        "core-runtime",
+        "studio",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "scripts/react-host/assess.ts",
+      "sha256": "e87c70c950a664f31a7d267404cf581b70db319ec72ecb5f465a952398e75738",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/react-host/main.tsx",
+      "sha256": "80a8458e68c68eda2ffe884a9a1adae741f936dcca598d749ab6d7a28ebfdac8",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/react-host/timing.ts",
+      "sha256": "4b6e17268156fb4c1a4bece2490299d98003587be41404b0323eb77d533c38f2",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/release/public-assets.json",
+      "sha256": "23bf4c116bfec2593cbc964950a80f2c99386e4d8f0d2fff0cbd5fc1d3eb6f8d",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/update-feature-docs.ts",
+      "sha256": "43d71fcad285b027605351195f4610f6ee53980b4f578ea5f2e3d2b20c552863",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/verify-public-packages.mjs",
+      "sha256": "1189dc0ca352a834fc7fe2a6b478b6a46959720e751b3e65dade5156fc78101d",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "scripts/verify-react-host.ts",
+      "sha256": "447cecd89816090e1847fca503638a15fd7750590edbcf60db7dbe0e536d5b2e",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "tests/browser/locale-surface/index.html",
+      "sha256": "b67889251d74360cbea8c4a0d5a3d8a4e3b3ca835eb1f783f69ceb71dc28b65b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/browser/locale-surface/qualification.ts",
+      "sha256": "00f34794a559305ac1740ef1d15633dddbe87453c567e56365259fdfa6254a0a",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/e2e/form-review.spec.ts",
+      "sha256": "b37188eaa020b43764bb63d5e989f73d7df796654cdeb16e16f2d8e9e0c1a188",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/e2e/multilingual-books.spec.ts",
+      "sha256": "a63febacf6bd4931ee4aad14ab0ab022b148c217d3d949c6f0898af7c26f99aa",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/e2e/multilingual-diagnostics.spec.ts",
+      "sha256": "a9483a7e09092c022ad583b31e362372708ff5a1cb682e1a1354677b73ad12c8",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/e2e/multilingual-workspace.spec.ts",
+      "sha256": "159b2bee0e44abb0f8e577ad911fe8abaf6dd36f9f3a4ec65690b164da3f6be5",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/e2e/structural-workspace.spec.ts",
+      "sha256": "284c7fbc03d008234f9f5e95e80675b98d83a66d6fc7fb194ffa9c06bcf8fc3b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/e2e/studio-evidence.spec.ts",
+      "sha256": "bfdfc3f366916c5cf7c7d34d48414f66a10c27244a5816a5094f936e3c96dc33",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/e2e/workspace-intent.spec.ts",
+      "sha256": "2f3dd4cde4b7baa07e457090ef75f09bf4ce5214c7770ca4af5adc79ecc2a986",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/evaluations/ai-review-v1.json",
+      "sha256": "8e844a37781f134ffcb75681b9c52775b47d60d0555abd8f9a770c6cb4653e9b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/evaluations/workspace-intent-holdout-v1.json",
+      "sha256": "b1b593b46e525c373a880b3e7c6cc7ccef67b20a132b0db07d581b09c36f9162",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/acceptance.test.ts",
+      "sha256": "bbe2b343365e793e8e64f737edcf96b61a4599b4ea40f22241824c61523bf45c",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/agent-bridge.test.ts",
+      "sha256": "2701b4b3fb2e72f39390e3bb1e7db502b4e5d02d4321b307c857508c2b16ce02",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/agent-callback-boundaries.test.ts",
+      "sha256": "d4af58c9fe1b7a96c5bb27da70dbc993491206515dd61ee805dd073896c404d2",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/ai-authoring.test.ts",
+      "sha256": "838894b67c0c59f48f006195f2b157ca59a9e49a59fe7454b5e7ad37eec597aa",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/ai-review-panel.test.ts",
+      "sha256": "1ad0a3dc7981ccac0ab3ca1eec3978f2ebb97bc135b341f446981a07275d1c85",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/ai-review.test.ts",
+      "sha256": "3597804675415ca748ec12910f099b991cd776ab2b8639d29954e0fa492078e2",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/authoring-case.test.ts",
+      "sha256": "89a65077e17f870df1e3473d6b7645553b4fa1c0e8c1181fefa60e5951366208",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/authoring-controller.test.ts",
+      "sha256": "56207b6eedb2de42de5e40821ebdb0b6897088e48ef37bcd53c418ce693ee2b6",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/authoring-route.test.ts",
+      "sha256": "5a55ddb008ead8e6a564d5e75dc866525e2fca1f9352cecd26e64a4f0ec4d359",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/authoring-workshop.test.ts",
+      "sha256": "16837c7b515918f7017658ccfbc12bdca42124399805f2e001f1e055a75313d5",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/backend-policy.test.ts",
+      "sha256": "ea8f0040ca35ee63ea26e17d2080c9b955b4211d25561548c2e024b3464e25f9",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/base-ui-contracts.test.ts",
+      "sha256": "4fe3c22546c5641122d797f9231393b81ebae4430d198ba06af21c234464d7cd",
+      "concepts": [
+        "layout-text-input",
+        "studio"
+      ]
+    },
+    {
+      "path": "tests/unit/behavior-comparison.test.ts",
+      "sha256": "4cd615796eb38b58d679371d0c9ac9dfe5901bf4d1ffc0329610277f7ca04c76",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/client-import-boundary.test.ts",
+      "sha256": "4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/collection-bridge.test.ts",
+      "sha256": "790d639079bb75535627af58bcc46158473337d04c7b0226dcf00109d919275c",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/collection.test.ts",
+      "sha256": "c7f9d90b76bc7753fd3724c1d3d942a16b010ace917b4c6caf5faa8e19fa5880",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/component-definition.test.ts",
+      "sha256": "4912bd30a3bd28945993aff9b548232d78251ff0c4811a1ae07de37acca52af2",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/core-collection.test.ts",
+      "sha256": "cad37f6299de52a72e90c6d0d35ea859e32bac05f8150548737f591884641c1e",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/coupling-kernel.test.ts",
+      "sha256": "3eac316460286bf593b04f3f138e0b73fbafcbb407fa5b4285e5680c7780df73",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/coupling-layer.test.ts",
+      "sha256": "c48b688dfda3ff080590369a287d9ca41e7fcad3734a1d187f4950323b4beea4",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/data.test.ts",
+      "sha256": "b4234f876c9269f5725872ecbf317a954948146a034759a7343899776ae127ca",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/design-quality.test.ts",
+      "sha256": "ccfe7cd33223400efa90cdc599d3f5e46041fa019a29726f74a876d17e4b51bf",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/development-proposal.test.ts",
+      "sha256": "4d750cd15d45e3cdf335aeab9c535f6c327fdfb14161464149e4c5e5c9baa9b9",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/effect-showcase-tour.test.ts",
+      "sha256": "c2c91deba1624359b733c460fff04827c0e07cfdfc6625e636ef4c246fac6d43",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/effects.test.ts",
+      "sha256": "58a738df71fc4e0c89b01cd8f2cc7f49aecfff874e8d05dff577db24acdeedb8",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/evidence-files.test.ts",
+      "sha256": "c42d21642779c4aa1613a5dcacff205fc9ab38d268ba45962f8174802bbdf469",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/flow-explorer-ui.test.ts",
+      "sha256": "a07c02e1879d5ffe620971b57d1af12c7c824d8e41b35bf2d89985c00d91bbfe",
+      "concepts": [
+        "perspectives",
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "tests/unit/flow-explorer.test.ts",
+      "sha256": "8ac3c687774e712732f4e997cd1c596970c8359a9b8cf2056e4248b0e51f4786",
+      "concepts": [
+        "perspectives",
+        "workspace-case",
+        "user-flows",
+        "url-routing"
+      ]
+    },
+    {
+      "path": "tests/unit/flow-proof-export.test.ts",
+      "sha256": "50e69603b868721df6b698c4ad3149903d27f4447641e45277d5d26301419e10",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/flow-proof.test.ts",
+      "sha256": "e54dc33269b9574cdda3fc601ab98bee6a860a723a0491270e80105095631842",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/focus-ring.test.ts",
+      "sha256": "8a770220c25b37fa0eab0bf2beb84ef7c8c776cf703fd45dbd40298b8e0f35de",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/font-fallback.test.ts",
+      "sha256": "81e707316df4133d60beab55e12e4486e0461a6273d49b2fa2baf31f4b020226",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/glyph-selection-commit.test.ts",
+      "sha256": "a16d8ac2084c63ac78983bfafb440c72d08941ce12b1de9e4109d8c62fff676b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/hit-testing.test.ts",
+      "sha256": "baae431732966864ad6d90364ed26ceaa867063b160c22a56bd06dee989eb313",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/i18n.test.ts",
+      "sha256": "e167634530a73a11095c2ec4f8a2309c40cd57094721af82da95eaf7c7b42777",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/knowledge.test.ts",
+      "sha256": "fac0f748cd803493d1eed496de1a9bbb75bcf17bf2a457f588eea286229b6d9f",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/layout-properties.test.ts",
+      "sha256": "bc6f3254abe8b63484113df4257cc293c1db65d5ab125fdf95f1cee30a7f0948",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/lens-kernel.test.ts",
+      "sha256": "8c2d163d271ad34a3b572fabd19a22b3f73c8769cefb7ba1e2de0bc12369f703",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/load-lifetime.test.ts",
+      "sha256": "e7d81cb4476282ea56d4185b1372c3e175ff4bd895e7bfbe89b79c93b277023c",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/load.test.ts",
+      "sha256": "8ea018ad8e946e9926e44a364c54e0a12443b06cd33c7321a4a3898e979a2574",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/local-project.test.ts",
+      "sha256": "047de94f9105081ea5e0d572e8b8a8c8732bef0ca59934e2808506fbeceec7ac",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/local-review-evidence.test.ts",
+      "sha256": "a5deaeb80fb9ff73d46c1401637b9bec0ebd1e04807921949cba392bc213a1ce",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/locale-hosts.test.ts",
+      "sha256": "f4e6836c1557e3fd3b71f74861b5cebd816379abdfcce4437fb397d1d3672502",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/m11-workspace-locales.test.ts",
+      "sha256": "47138d383a731f36b7e79aaf3a118c388a729668ba4d585b1f7d1eef222cbaf5",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/m7-surface-qualification.test.ts",
+      "sha256": "5285aa15b93886efab4dd871be26eb62acab3201bd5826a30559fff89bc06c9a",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/m8-evidence.test.ts",
+      "sha256": "002a9c44246659bbe2d7f8dfe317e9b828faefd46403b0ad94a1ca8b9f269e54",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/m8-qualification.test.ts",
+      "sha256": "f018b540a155b5f14f9b1ab60a663c5565f70671d9a06c563ea56f9c63fb3292",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/m8-timing.test.ts",
+      "sha256": "a717682649c4e22765584ad48e13453773fdf8460c69179f7cc932a87053fb58",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/motion-correspondence.test.ts",
+      "sha256": "a8a4aeba3f1b717ffa17a9645aee8b973a9907e6a448ca30bd8f5e275c25924d",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/native-input-limit.test.ts",
+      "sha256": "bb2a0e7a3e44fcb1f79da3e87227d8e27f733a6b3ae4533cb26976eb13c54539",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/native-input-observation.test.ts",
+      "sha256": "6c87bc4151adb72e71451196f4da8b3c59339dcc24aecbb22dd9a4b3d9b83da2",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/native-proof-export.test.ts",
+      "sha256": "af15d3c616cfdf246e3e1a98c21144c1dfa578400c5be542c50cbc5ff9caf34b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/presentation.test.ts",
+      "sha256": "5f07c8ca97a8fcd008e377d79064b9323bbb5c8f694a17c46753f850ac3ddf6d",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/proof-capture.test.ts",
+      "sha256": "ea8ea609b543d62e98dfc4785f4e75622473845c70b50eb1a3e4eeb3cea37840",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/react-dom-and-agent-tools.test.ts",
+      "sha256": "a9b5a4c3c9b3c9c8f8c8bc85f1c1c7f09c55003eea0cb04d8d3a7289cb5bf59b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/react-host-timing.test.ts",
+      "sha256": "d861ec067484e73a72e023acb56365789747632d83fbafb06d3f64d143d6b7ea",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/react-recovery-state.test.ts",
+      "sha256": "d0ea310875b2b2078e0b277cc1f504d98321833bc0b5f9dc752e11aa55d328a2",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/rehearsal-capture.test.ts",
+      "sha256": "99fa85ba68297d1f24f61180f705b8d0d696aa336b4261093e8f04658c639362",
+      "concepts": [
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "tests/unit/rehearsal-controls.test.ts",
+      "sha256": "1f01d9278f46db1563398e0e474b3ee0c74677f7d3362563a382c2e63a8e3a8d",
+      "concepts": [
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "tests/unit/rehearsal.test.ts",
+      "sha256": "9720667e1dffc116ace29b466cc4cd2d4ad59b343ef2ea816c242378e6d1d01d",
+      "concepts": [
+        "rehearsal",
+        "studio"
+      ]
+    },
+    {
+      "path": "tests/unit/resolved-layout.test.ts",
+      "sha256": "e84fb3857024d7d2fb12a0037ce600572f70ca258bf65eefa44ab3973cdc9dfa",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/resources.test.ts",
+      "sha256": "e4055e7274accaf72f92ecc793f1d9225b9d54f67f7b5896c7701b7091eb8617",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/runtime-failures.test.ts",
+      "sha256": "bbdad762576abafee474cb51e875a7448855761cc43b38e0da43dbeea15689bd",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/runtime-history-effects.test.ts",
+      "sha256": "4d3968cc0089ef7d48f172a7894a210985fd351deb7e6a7e1416f0060aa87dc2",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/runtime-transactions.test.ts",
+      "sha256": "b8a1bce087ef6c6c3a11b7ecd050c96f4cedcfe74678646e759d0e68675000b6",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/runtime.test.ts",
+      "sha256": "cbe3119be867a46b771941ac684c41055219a3454242fad157e4ab80d4dcd593",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/security-boundaries.test.ts",
+      "sha256": "b79b73c00e9b14b47aba307d688ce463c978318aa6357012446f90d1f87e696b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/selection-visibility.test.ts",
+      "sha256": "667c7314aa66800ab84b803f5262b55546354a2f0232db7d2882712dbc6dac4c",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/sequence.test.ts",
+      "sha256": "7b9095c07e4dfb2f37bbcfac7350713408a919dadec082f078b0e5a0e387ad30",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/showcase-cases.test.ts",
+      "sha256": "3689def77f277fd6446bb4b26e8da56dc44a0152b2394248b872771ad9455d6f",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/simulation.test.ts",
+      "sha256": "b4ee8a5932c2d7ff9124b5a7ece397a8e5e13ac3cb9b7db5af4fbb4326feb261",
+      "concepts": [
+        "simulation-cases",
+        "studio"
+      ]
+    },
+    {
+      "path": "tests/unit/studio-locale.test.ts",
+      "sha256": "49ffd77e9c5609ea15c14d8d3677f0b05e93f102d8443d616de166606efb6841",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/studio-workspace-intent.test.ts",
+      "sha256": "c239f953b9bfcd2a0e55586541307b3aa32e28eef5add4d27e1c42a3dac40a39",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/surface-authority.test.ts",
+      "sha256": "55efc877bf8cc1e80af76b983c5652269bef0f8ee752c024abf813eab070b9b0",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/surface-capabilities.test.ts",
+      "sha256": "269bc96e066688fb8c50261fefb7902802ad21aa1471541bb774499946537f7d",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/surface-lifecycle-policy.test.ts",
+      "sha256": "1c939368af9fa6dc3bab89a71dbf705715810e8a358ac318b0d9883eb15f364e",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/text-input.test.ts",
+      "sha256": "c9b2054146b5097e62ea8b8aceef1e69cf40500fc8721967baefe6dea78d0ac2",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/theme-provider.test.ts",
+      "sha256": "d4b2063ee79aeee8a114452871826a75336453cb6c3a703d03d03a1e49f65ec6",
+      "concepts": [
+        "appearance",
+        "contracts",
+        "rendering"
+      ]
+    },
+    {
+      "path": "tests/unit/theme.test.ts",
+      "sha256": "cb66a70da48678ef3c469daa90e51843316a51d9f9fc10f92b488f56efa276ad",
+      "concepts": [
+        "appearance",
+        "contracts",
+        "rendering"
+      ]
+    },
+    {
+      "path": "tests/unit/ui-quality.test.ts",
+      "sha256": "5613cda84d74110609fe92f452f09e4275388be13a5e2c5507f96186f97bb651",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-collection.test.ts",
+      "sha256": "301852abe65e96d107bf7bf9f030b89b3b37501d15aca31fdf2a92cc957ae8e5",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-coupling.test.ts",
+      "sha256": "75d5dc961ed0e2952ef899eb52cc1b42c330540182fb4b4b38caa0d5ce0b3f35",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-intent-eval.test.ts",
+      "sha256": "e14f67b88e61fff48d2bef2ea78f4af1c9453f05989b6e8dba13e5c3a87a486e",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-intent.test.ts",
+      "sha256": "237e6106a665e3fdebb119b65daab9d82fa6040b8cb81b44d86a584bb92d6a2a",
+      "concepts": [
+        "workspace-case",
+        "state-flows",
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-motion-ink.test.ts",
+      "sha256": "d92007786f0295d61d0e6a6f9ae2bf0cfdc506f8748e76a70f710a9a2f27b350",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-perspectives.test.ts",
+      "sha256": "1ff30df3e936e40ab882f7962553df16387f8cac02d2e052ef5a37cd31238bf0",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-qualification.test.ts",
+      "sha256": "5d3f7947f4f58f64a3aba6aa95e3b5709c70b39c01f55f809fae2c1288e30701",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace-story.test.ts",
+      "sha256": "803fa710e49ccd78bf9987290fe1da110bb359c608f399618a2174c777640c2a",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/workspace.test.ts",
+      "sha256": "7d6cddcaf198f81621fd2e9cce05c39efdf9ba0304c0e4c995337b3b6988f0b8",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "8c749f057b21d1f9289da37cc37afc7067b3884ce4dd629db683afca68509bff",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    },
+    {
+      "path": "vitest.config.ts",
+      "sha256": "64462e7912fbfe3f9afa1d91b7c4a9bedb0860d52f7ff350b4d021773d2d3457",
+      "concepts": [
+        "development-cli",
+        "architecture"
+      ]
+    }
+  ]
+}

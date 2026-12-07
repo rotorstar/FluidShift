@@ -1,0 +1,42 @@
+{
+  "name": "@fluidshift/i18n",
+  "version": "0.2.0-alpha.0",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rotorstar/FluidShift.git",
+    "directory": "packages/i18n"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./locale": {
+      "types": "./dist/locale.d.ts",
+      "default": "./dist/locale.js"
+    },
+    "./host": {
+      "types": "./dist/host-catalog.d.ts",
+      "default": "./dist/host-catalog.js"
+    }
+  },
+  "dependencies": {
+    "intl-messageformat": "12.2.0",
+    "zod": "4.6.7",
+    "@formatjs/icu-messageformat-parser": "3.5.23",
+    "@schummar/icu-type-parser": "1.21.5"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  }
+}

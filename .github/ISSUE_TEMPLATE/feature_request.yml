@@ -1,0 +1,18 @@
+name: Feature request
+description: Propose a new capability, adapter, or API improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What workflow or integration challenge does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the API, contract, or security boundary you have in mind.
+    validations:
+      required: true

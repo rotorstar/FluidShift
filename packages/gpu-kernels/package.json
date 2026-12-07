@@ -1,0 +1,35 @@
+{
+  "name": "@fluidshift/gpu-kernels",
+  "version": "0.2.0-alpha.0",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rotorstar/FluidShift.git",
+    "directory": "packages/gpu-kernels"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "typegpu": "0.12.9",
+    "@typegpu/three": "0.12.2",
+    "@typegpu/gl": "0.12.8",
+    "@typegpu/sdf": "0.12.2",
+    "three": "0.187.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && vite build --config vite.config.ts"
+  }
+}

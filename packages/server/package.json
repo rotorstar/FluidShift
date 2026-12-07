@@ -1,0 +1,27 @@
+{
+  "name": "@fluidshift/server",
+  "version": "0.2.0-alpha.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.106",
+    "@fluidshift/cases": "*",
+    "@fluidshift/contracts": "*",
+    "@fluidshift/core": "*",
+    "ai": "7.0.159",
+    "typescript": "6.0.3",
+    "zod": "4.6.7",
+    "@fluidshift/i18n": "*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  }
+}

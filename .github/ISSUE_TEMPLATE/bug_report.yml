@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible defect in FluidShift packages or Studio.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and the expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Affected package or Studio route
+      placeholder: e.g. @fluidshift/core, @fluidshift/react/dom, /en/studio/flows
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Steps or code snippet using synthetic data (never include credentials or private records).
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Node.js version, OS, browser & GPU backend (WebGPU / WebGL2 / DOM)
+    validations:
+      required: true

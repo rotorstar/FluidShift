@@ -1,0 +1,22 @@
+{
+  "name": "@fluidshift/cli",
+  "version": "0.2.0-alpha.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@fluidshift/contracts": "*",
+    "@fluidshift/testing": "*",
+    "@fluidshift/cases": "*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  }
+}

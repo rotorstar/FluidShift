@@ -1,0 +1,48 @@
+{
+  "name": "@fluidshift/core",
+  "version": "0.2.0-alpha.0",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rotorstar/FluidShift.git",
+    "directory": "packages/core"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./layout": {
+      "types": "./dist/layout.d.ts",
+      "default": "./dist/layout.js"
+    },
+    "./data": {
+      "types": "./dist/data.d.ts",
+      "default": "./dist/data.js"
+    },
+    "./agent-tools": {
+      "types": "./dist/agent-tools.d.ts",
+      "default": "./dist/agent-tools.js"
+    }
+  },
+  "dependencies": {
+    "@fluidshift/contracts": "0.2.0-alpha.0",
+    "@fluidshift/effects": "0.2.0-alpha.0",
+    "@fluidshift/i18n": "0.2.0-alpha.0",
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "xstate": "5.33.3",
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  }
+}

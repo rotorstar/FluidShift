@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Verify, Build & Security Audit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type-check, lint, and unit tests
+        run: npm run check
+
+      - name: Verify architecture plan, flows, acceptance, and knowledge
+        run: |
+          npm run check:plan
+          npm run check:flows
+          npm run check:acceptance
+          npm run knowledge:check
+
+      - name: Build packages, verify tarballs, and build Studio
+        run: |
+          npm run build
+          npm run verify:packages
+
+      - name: Release exporter unit tests
+        run: python3 -B -m unittest discover -s tests/release
+
+      - name: Audit production & dev dependencies
+        run: npm audit --audit-level=high
