@@ -3,9 +3,9 @@ type: "Release Reference"
 title: "Release-, Feature- und AC-Stand"
 description: "Umgesetzter Alpha-Schnitt, offene Produktarbeit und verbindliche Nachweisregeln."
 audience: "engineering"
-tags: ["fluidkit", "release-roadmap"]
+tags: ["fluidshift", "release-roadmap"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
 stale_after: "2026-12-14T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

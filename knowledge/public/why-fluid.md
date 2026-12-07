@@ -3,22 +3,22 @@ type: "User Guide"
 title: "Warum Fluid UI? Nutzen und Grenzen"
 description: "Orientierung, passende Ansichten und verständliche Übergänge; Grafik, Zukunft und Content-Schutz verständlich eingeordnet."
 audience: "public"
-tags: ["fluidkit", "usability", "rationale", "webgpu"]
+tags: ["fluidshift", "usability", "rationale", "webgpu"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Alpha-Stand"}, {"id": "transitions", "resource": "https://idl.uw.edu/papers/animated-transitions", "title": "Forschung zu sinnvoll gestalteten Übergängen"}]
 ---
 
 # Warum Fluid UI?
 
-**FluidKit passt die Oberfläche an das an, was du gerade tun möchtest.** Beim Stöbern helfen einzelne Karten. Sobald du zwei Angebote gegeneinander abwägst, hilft ein Vergleich, in dem jede Eigenschaft in derselben Zeile steht. Die beiden Karten können sich in Vergleichsspalten verwandeln und ihren Inhalt mitnehmen. Den Anstoß kannst du selbst geben. Im Modul-Workspace kann FluidKit ihn auch aus deinem Verhalten ableiten und dir den Wechsel anbieten.
+**FluidShift passt die Oberfläche an das an, was du gerade tun möchtest.** Beim Stöbern helfen einzelne Karten. Sobald du zwei Angebote gegeneinander abwägst, hilft ein Vergleich, in dem jede Eigenschaft in derselben Zeile steht. Die beiden Karten können sich in Vergleichsspalten verwandeln und ihren Inhalt mitnehmen. Den Anstoß kannst du selbst geben. Im Modul-Workspace kann FluidShift ihn auch aus deinem Verhalten ableiten und dir den Wechsel anbieten.
 
 ## Den Vergleich aus deinem Verhalten vorschlagen lassen
 
 1. Schalte im Workspace die **Intent-Assistenz** ein. Beim Öffnen der Seite ist sie aus.
 2. Öffne das Moduldetail von `core`, gehe zur Tabelle zurück und öffne `webgpu`. Wiederhole die beiden Besuche in derselben Reihenfolge. Die Auswahlkästchen dienen der manuellen Mehrfachauswahl.
-3. Öffne die Erklärung beim Vorschlag. Du kannst sehen, aus welchen Detailbesuchen FluidKit auf einen möglichen Vergleich schließt.
+3. Öffne die Erklärung beim Vorschlag. Du kannst sehen, aus welchen Detailbesuchen FluidShift auf einen möglichen Vergleich schließt.
 4. Wähle **Module vergleichen**. Der Workspace verwandelt sich in den Vergleich mit beiden Modulnamen als Spalten. Wenn du nur etwas nachschlagen möchtest, wähle **Verwerfen**. Die Assistenz pausiert ihre Vorschläge für zwei Minuten.
 
 ![Im englischen Workspace bietet die Intent-Assistenz nach wiederholten Besuchen von core und webgpu deren Vergleich an.](assets/workspace-intent-offer-en.png)
@@ -40,7 +40,7 @@ Die Grundlagen heißen unter anderem
 [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/).
 [Kontrollierte Studien zu Datenvisualisierungen](https://idl.uw.edu/papers/animated-transitions)
 zeigen Vorteile sinnvoll gestalteter Übergänge in den untersuchten Aufgaben.
-FluidKit nutzt diese Prinzipien als Gestaltungsgrundlage. Ob deine Arbeit dadurch
+FluidShift nutzt diese Prinzipien als Gestaltungsgrundlage. Ob deine Arbeit dadurch
 schneller oder fehlerärmer wird, muss an konkreten Aufgaben geprüft werden.
 
 ```mermaid
@@ -101,7 +101,7 @@ DOM-Scrapern weniger direkt kopierbares Darstellungs-Markup. Das schützt aber
 keine bereits ausgelieferten Daten: Bilder können aufgenommen, Texte per
 [OCR](https://docs.cloud.google.com/vision/docs/ocr) gelesen und
 [Netzwerkantworten](https://developer.chrome.com/docs/devtools/network/) untersucht werden.
-Eine messbare Schutzwirkung für FluidKit wurde nicht nachgewiesen.
+Eine messbare Schutzwirkung für FluidShift wurde nicht nachgewiesen.
 
 Die Anwendung erschließt Rollen, Labels und Werte absichtlich für assistive
 Werkzeuge. Diese Zugänglichkeit soll erhalten bleiben. Zugriffsschutz und die

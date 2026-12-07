@@ -25,7 +25,7 @@ export async function sourcePaths(root=process.cwd()) {
   return [...new Set([...roots.filter(path => /\.(?:ts|tsx|mjs|js|json|css|html)$/.test(path) && !path.endsWith('next-env.d.ts')), ...documents, 'README.md','package.json','package-lock.json','tsconfig.json','vitest.config.ts','eslint.config.mjs','design-quality.config.json','font-bake.config.json', 'docs/qa/2026-11-02-openai/verification.json','docs/qa/2026-11-02-openai/secret-boundary.json','docs/qa/2026-11-02-openai/brief-injection-v1.json','docs/qa/2026-11-02-openai/final-layout-matrix.json','docs/qa/2026-11-02-m6/lifecycle-100.json'])].sort();
 }
 function metadata(type: string, title: string, description: string, generatedAt: string) {
-  return { type, title, description, audience: 'engineering', tags: ['reference','generated'], status: 'draft', generated: { by: 'process:fluidkit-knowledge-sync', at: generatedAt }, stale_after: '2026-12-02T00:00:00Z', sources: [{ id: 'implementation', resource: 'assets/source-inventory.json', title: 'SHA-gebundenes Quellinventar' }] };
+  return { type, title, description, audience: 'engineering', tags: ['reference','generated'], status: 'draft', generated: { by: 'process:fluidshift-knowledge-sync', at: generatedAt }, stale_after: '2026-12-02T00:00:00Z', sources: [{ id: 'implementation', resource: 'assets/source-inventory.json', title: 'SHA-gebundenes Quellinventar' }] };
 }
 /** Preserve every canonical group, including milestone, global and architecture gates. */
 export function renderAcceptanceSections(criteria: readonly AcceptanceCriterion[], features: Readonly<Record<string, { feature: string }>>) {

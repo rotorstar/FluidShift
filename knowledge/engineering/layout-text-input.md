@@ -3,9 +3,9 @@ type: "Interaction Reference"
 title: "Layout, Typografie, Semantik und Eingabe"
 description: "Gemeinsame Geometrie für GPU-Darstellung, native Bedienung und Messung."
 audience: "engineering"
-tags: ["fluidkit", "layout-text-input"]
+tags: ["fluidshift", "layout-text-input"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-04T03:37:47.180Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-04T03:37:47.180Z"}
 stale_after: "2026-12-04T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}, {"id": "font-preparation", "resource": "assets/font-preparation-manifest.json", "title": "Fontartefakte, Lizenz und Python-Vorbereitung mit Hashes"}]
 ---

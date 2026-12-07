@@ -3,9 +3,9 @@ type: "Data Architecture"
 title: "Daten- und Action-Adapter"
 description: "Herkunft, Abbruch, konkurrierende Abfragen, Cache und Idempotenz."
 audience: "engineering"
-tags: ["fluidkit", "data-actions"]
+tags: ["fluidshift", "data-actions"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T09:42:16.031656Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T09:42:16.031656Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

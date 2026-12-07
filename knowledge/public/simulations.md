@@ -3,9 +3,9 @@ type: "Procedure"
 title: "Praxisfälle simulieren"
 description: "Immobilien, Commerce und Reise mit klar gekennzeichneten Beispieldaten ausprobieren."
 audience: "public"
-tags: ["fluidkit", "simulations"]
+tags: ["fluidshift", "simulations"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T09:48:11.657433Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T09:48:11.657433Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

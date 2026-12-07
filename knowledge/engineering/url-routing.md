@@ -3,9 +3,9 @@ type: "URL Contract"
 title: "URL- und History-Verträge"
 description: "Aktuelle Routen, serialisierte Felder und sichere Wiederherstellung."
 audience: "engineering"
-tags: ["fluidkit", "url-routing"]
+tags: ["fluidshift", "url-routing"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-14T05:55:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-14T05:55:00Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

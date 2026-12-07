@@ -14,7 +14,7 @@ import { EFFECT_LIBRARY } from '@fluidshift/effects';
 const generated='2026-11-02T09:00:00Z';
 const valid='---\ntype: Custom Thing\ntitle: Example\ndescription: Independent fixture\naudience: public\nstatus: draft\ntags: []\ngenerated: {by: "process:test", at: "'+generated+'"}\nstale_after: "2026-12-02T00:00:00+00:00"\nsources: [{id: fact, resource: "urn:fixture:fact"}]\nverified: {by: "human:reviewer", at: "'+generated+'"}\nextra: {future_extension: true}\n---\n\n# Example\n\nA fact.[^fact]\n\n[^fact]: Explicit source.\n';
 
-describe('OKF interoperability and FluidKit publishing boundaries',()=>{
+describe('OKF interoperability and FluidShift publishing boundaries',()=>{
   it('dates the edition from current chapters while preserving historical chapter dates',()=>{
     const old=parseConcept('original.md',valid);
     const current=parseConcept('effects.md',valid.replaceAll(generated,'2026-11-03T22:00:00Z'));

@@ -3,9 +3,9 @@ type: "Privacy Guide"
 title: "Daten, Freigabe und Datenschutz"
 description: "Lokale Daten von bewusst gesendeten AI-Bildern und Exporten unterscheiden."
 audience: "public"
-tags: ["fluidkit", "privacy"]
+tags: ["fluidshift", "privacy"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
 stale_after: "2026-12-04T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

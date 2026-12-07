@@ -25,11 +25,11 @@ FluidShift solves these as **two cleanly decoupled layers**:
 | Capability | Status | Scope & Limits |
 | --- | --- | --- |
 | **Core Statecharts, Atomic Transactions & Redacted Trace** (`@fluidshift/core`) | Working | Strict Zod contracts, XState-backed transitions, immutable snapshots, sensitive-field redaction, zero DOM/GPU dependency. |
-| **Default-Deny `FluidAgentBridge` & Tool Exporter** (`@fluidshift/core`) | Working | Scope/revision/TTL/policy checks, `manual` / `hybrid` / `auto` control modes, active-input protection, idempotent host actions, policy-filtered tool schema export for Vercel AI SDK / AG-UI / MCP. |
-| **React DOM Adapter** (`@fluidshift/react/dom`) | Working | Zero-GPU React bindings with automatic focus/IME protection and `<ViewTransition>` helper. [DOM Quickstart](examples/react-dom-quickstart/src/App.tsx) |
-| **Pluggable Intent Recognizer** (`@fluidshift/intelligence`) | Reference baseline | Generic `IntentRecognizer` interface + one local, zero-API-key comparison heuristic (detects repeated A↔B opens; evaluated on 16 scripted sessions). Not a general ML intent engine. [Evaluation](docs/qa/2026-11-23-intent/evaluation.json) |
+| **Default-Deny `FluidAgentBridge`, Tool Exporter & WebMCP** (`@fluidshift/core`) | Working | Scope/revision/TTL/policy checks, `manual` / `hybrid` / `auto` control modes, active-input protection, idempotent host actions, policy-filtered tool schema export for Vercel AI SDK / AG-UI / MCP, and progressive W3C **WebMCP** (`@fluidshift/core/webmcp` via `document.modelContext.registerTool`). |
+| **React DOM & Intent Hooks** (`@fluidshift/react/dom`, `@fluidshift/react/intent`) | Working | Zero-GPU React bindings with automatic focus/IME protection, `<ViewTransition>` helper, non-blocking ambient intent cues, and 10-second undo feedback loop. [DOM Quickstart](examples/react-dom-quickstart/src/App.tsx) |
+| **Cascaded Neuro-Symbolic Intent Engine** (`@fluidshift/intelligence/{signals,bandit,semantic}`) | Working (Alpha) | Tree-shakeable local-first tiers: Tier 0 deterministic behavioral & kinematic signals (`compare`, filter-thrashing, backtrack friction, ballistic pointer prefetch), Tier 1 seeded online Contextual Bandit interruption gate (`Beta(1,3)` prior, focus/IME guard, zero-network local persistence), Tier 2 bilingual lexical/Model2Vec router + progressive Chrome `LanguageModel` / WebGPU SLM worker cascade (strict Zod allowlist validation), and offline DSPy `GEPA` optimizer script. [Holdout v1](docs/qa/2026-11-23-intent/evaluation.json) · [Holdout v2](tests/evaluations/multi-intent-holdout-v2.json) |
 | **WebGPU / WebGL2 Surface, TypeGPU Shaders & Replay Studio** (`@fluidshift/webgpu`, `apps/studio`) | Experimental Alpha | 6 deterministic transition effects, pause/reverse-scrub replay (v2–v5), live DE/EN/FR switching while paused, native a11y/input bridge, local SQLite drafts & budget-bounded optional OpenAI/Gateway review. |
-| **Predictive Preloading, Personalization & Online Learning** | Planned | Not yet implemented; see [Feature Status](docs/feature-status.md). |
+| **Cloud Personalization & Hosted Model Weights** | Out of core scope | FluidShift stays local-first with zero bundled ML weights; optional Model2Vec vectors, WebGPU SLMs, or cloud escalation are plugged in explicitly by the host app. See [Feature Status](docs/feature-status.md). |
 
 ---
 
@@ -102,8 +102,8 @@ flowchart LR
 
 | Tier | Packages | Purpose |
 | --- | --- | --- |
-| **Public Core** | [`contracts`](packages/contracts), [`core`](packages/core), [`i18n`](packages/i18n), [`intelligence`](packages/intelligence) | Renderer-agnostic schemas, statecharts, `FluidAgentBridge`, tool exporter, ICU formatting, pluggable intent recognizer. Zero DOM/GPU/WASM dependencies. |
-| **Public Adapters & GPU** | [`react`](packages/react), [`effects`](packages/effects), [`gpu-kernels`](packages/gpu-kernels), [`webgpu`](packages/webgpu) | Tree-shakeable React DOM (`./dom`) and WebGPU (`./gpu`) bindings, deterministic motion sampler, TypeGPU SDF/lens/coupling shaders, Three.js surface + native a11y bridge. |
+| **Public Core** | [`contracts`](packages/contracts), [`core`](packages/core), [`i18n`](packages/i18n), [`intelligence`](packages/intelligence) | Renderer-agnostic schemas, statecharts, `FluidAgentBridge`, tool & WebMCP exporters (`./webmcp`), ICU formatting, modular local-first intent tiers (`./signals`, `./bandit`, `./semantic`). Zero DOM/GPU/WASM/ONNX dependencies. |
+| **Public Adapters & GPU** | [`react`](packages/react), [`effects`](packages/effects), [`gpu-kernels`](packages/gpu-kernels), [`webgpu`](packages/webgpu) | Tree-shakeable React DOM (`./dom`), Intent (`./intent`), and WebGPU (`./gpu`) bindings, deterministic motion sampler, TypeGPU SDF/lens/coupling shaders, Three.js surface + native a11y bridge. |
 | **Workspace Lab & Tooling** (`private`) | [`apps/studio`](apps/studio), [`cases`](packages/cases), [`server`](packages/server), [`testing`](packages/testing), [`cli`](packages/cli) | Local visual rehearsal & QA studio, synthetic demo cases, local SQLite project/budget server, verification harness, contract CLI. |
 
 ---

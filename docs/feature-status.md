@@ -1,6 +1,6 @@
 # Feature-Matrix und Task-Abnahme
 
-Stand: 2026-11-23. Aus dem Task-Register generiert; `npm run docs:update` aktualisiert die Matrix und den tatsächlichen Workspace-Stategraph.
+Stand: 2026-12-07. Aus dem Task-Register generiert; `npm run docs:update` aktualisiert die Matrix und den tatsächlichen Workspace-Stategraph.
 
 **Proof** bedeutet für den bezeichneten Showcase umgesetzt und geprüft, keine allgemeine Produktionsfreigabe. **Teilweise** benennt bereits ausführbare Teile und offene Kriterien. M1 wurde visuell bestätigt; M2 erweitert den Showcase; M3 ergänzt TypeGPU und gemeinsame Effektsteuerung in Studio und Showcase. M4 integriert die kombinierte Designprüfung und erweitert Studio-Controls, Schriftrollen und Semantiknachweise. M5 ergänzt den vollständigen AC-Abgleich, reale Lifecycle-Messungen und validierte Daten-/Action-Adapter. M6 liefert einen ersten Story-/Theme-/Frame-Proof und eine getrennte OpenAI-Designanalyse über Vercel AI SDK (T50–T58); vollständige Rehearsal-, Motion-, Token- und AI-Abnahmen bleiben teilweise offen. M7 erweitert drei zusätzliche Effektrezepte und ihre gemeinsame Darstellung; die neuen AC und Nachweise werden separat geführt. M8 übernimmt die hybride UI-SDK-Architektur mit Multipart-Komponenten, gemeinsamer Geometrie und kontrollierter Auswahl (T59–T65); neue Abnahmen werden eigenständig belegt. M9 ergänzt Flow Explorer, Vergleich, Atlas und acht wählbare Farbwelten plus eigene Akzente (T66–T69). T38 ergänzt getrennte Engineering-/Public-Knowledge auf OKF v0.2. RP1 wird fortgeführt.
 

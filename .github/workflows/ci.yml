@@ -19,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js 24
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -45,8 +45,10 @@ jobs:
           npm run build
           npm run verify:packages
 
-      - name: Release exporter unit tests
-        run: python3 -B -m unittest discover -s tests/release
+      - name: Release exporter & GEPA dry-run tests
+        run: |
+          python3 -B -m unittest discover -s tests/release
+          python3 scripts/intelligence/optimize-gepa.py --dry-run
 
       - name: Audit production & dev dependencies
         run: npm audit --audit-level=high

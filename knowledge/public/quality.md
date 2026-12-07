@@ -3,9 +3,9 @@ type: "Procedure"
 title: "Qualität prüfen und Berichte lesen"
 description: "Automatische Befunde von offenen manuellen Abnahmen unterscheiden."
 audience: "public"
-tags: ["fluidkit", "quality"]
+tags: ["fluidshift", "quality"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-13T13:20:40Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-13T13:20:40Z"}
 stale_after: "2026-12-04T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

@@ -20,6 +20,18 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
+    },
+    "./signals": {
+      "types": "./dist/signals/index.d.ts",
+      "default": "./dist/signals/index.js"
+    },
+    "./bandit": {
+      "types": "./dist/bandit/index.d.ts",
+      "default": "./dist/bandit/index.js"
+    },
+    "./semantic": {
+      "types": "./dist/semantic/index.d.ts",
+      "default": "./dist/semantic/index.js"
     }
   },
   "dependencies": {

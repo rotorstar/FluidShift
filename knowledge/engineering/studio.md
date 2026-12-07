@@ -3,9 +3,9 @@ type: "Studio Reference"
 title: "Studio-Oberflächen und Zustandseigentum"
 description: "Freier Showcase, Proofs, AC-Abgleich und getrennte Prüfwerkstatt."
 audience: "engineering"
-tags: ["fluidkit", "studio"]
+tags: ["fluidshift", "studio"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

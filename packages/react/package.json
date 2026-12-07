@@ -25,6 +25,10 @@
       "types": "./dist/dom.d.ts",
       "default": "./dist/dom.js"
     },
+    "./intent": {
+      "types": "./dist/intent.d.ts",
+      "default": "./dist/intent.js"
+    },
     "./gpu": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
@@ -33,7 +37,8 @@
   "dependencies": {
     "@fluidshift/contracts": "0.2.0-alpha.0",
     "@fluidshift/core": "0.2.0-alpha.0",
-    "@fluidshift/i18n": "0.2.0-alpha.0"
+    "@fluidshift/i18n": "0.2.0-alpha.0",
+    "@fluidshift/intelligence": "0.2.0-alpha.0"
   },
   "peerDependencies": {
     "react": "^19.2.9",

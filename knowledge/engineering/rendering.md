@@ -3,9 +3,9 @@ type: "Renderer Reference"
 title: "Rendering, Backends und GPU-Start"
 description: "Tatsächlicher Backendpfad, Präsentation und Screenshot-Zuordnung."
 audience: "engineering"
-tags: ["fluidkit", "rendering"]
+tags: ["fluidshift", "rendering"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-03T22:11:49.933Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-03T22:11:49.933Z"}
 stale_after: "2026-12-03T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

@@ -8,8 +8,8 @@ tags:
   - generated
 status: draft
 generated:
-  by: process:fluidkit-knowledge-sync
-  at: 2026-12-07T09:12:47.000Z
+  by: process:fluidshift-knowledge-sync
+  at: 2026-12-07T10:10:13.000Z
 stale_after: 2026-12-02T00:00:00Z
 sources:
   - id: implementation
@@ -2508,7 +2508,7 @@ Ein ausführbarer Fehlfall weist unbekannte Partreferenzen, fehlende Namen, unzu
 **Offen:** Im öffentlichen Checkout erneut ausführen und den Nachweis an diese Version binden.
 
 - Nachweis: `tests/unit/component-definition.test.ts`, SHA-256 `4912bd30a3bd28945993aff9b548232d78251ff0c4811a1ae07de37acca52af2`
-- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4`
+- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec`
 - Nachweis: `packages/contracts/src/components.ts`, SHA-256 `978f512b9be95e10ff1b61ada0d182201fd872e12aa4f8fe44a61f59e669e9f0`
 
 ### T59-AC04 · partial
@@ -2520,8 +2520,8 @@ Für jeden vorgeschlagenen SDK-Import sind öffentliche API, Version, Lizenz, tr
 **Offen:** Im öffentlichen Checkout erneut ausführen und den Nachweis an diese Version binden.
 
 - Nachweis: `tests/unit/collection.test.ts`, SHA-256 `c7f9d90b76bc7753fd3724c1d3d942a16b010ace917b4c6caf5faa8e19fa5880`
-- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4`
-- Nachweis: `docs/research/vercel-ui-sdk.md`, SHA-256 `196f17f85a37d83a68f95205502865a3570cfd37f84148d76ce1bd4a52d162b6`
+- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec`
+- Nachweis: `docs/research/vercel-ui-sdk.md`, SHA-256 `bb01134348eccf55da4bc47668065e1a0af78d07b3359f4d9ad337fd0a16dc4b`
 - Nachweis: `packages/contracts/src/components.ts`, SHA-256 `978f512b9be95e10ff1b61ada0d182201fd872e12aa4f8fe44a61f59e669e9f0`
 
 ### T59-AC05 · partial
@@ -2533,7 +2533,7 @@ Zod-Schemas sind Quelle der serialisierbaren Types. Kein DOM-, GPU- oder Provide
 **Offen:** Im öffentlichen Checkout erneut ausführen und den Nachweis an diese Version binden.
 
 - Nachweis: `tests/unit/component-definition.test.ts`, SHA-256 `4912bd30a3bd28945993aff9b548232d78251ff0c4811a1ae07de37acca52af2`
-- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4`
+- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec`
 - Nachweis: `packages/contracts/src/components.ts`, SHA-256 `978f512b9be95e10ff1b61ada0d182201fd872e12aa4f8fe44a61f59e669e9f0`
 
 ## T60: Gemeinsames Layout und dargestellte Interaktionsgeometrie
@@ -2880,7 +2880,7 @@ Modellzugriffe verwenden serverseitiges Vercel AI SDK mit Berechtigung, Budget, 
 **Offen:** Im öffentlichen Checkout erneut ausführen und den Nachweis an diese Version binden.
 
 - Nachweis: `tests/unit/ai-authoring.test.ts`, SHA-256 `838894b67c0c59f48f006195f2b157ca59a9e49a59fe7454b5e7ad37eec597aa`
-- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4`
+- Nachweis: `tests/unit/client-import-boundary.test.ts`, SHA-256 `4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec`
 
 ### T64-AC06 · partial
 

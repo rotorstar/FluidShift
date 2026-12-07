@@ -3,9 +3,9 @@ type: "Runtime Reference"
 title: "Core-Runtime und Commitgrenze"
 description: "Eventvalidierung, Statechart-Ausführung, Aktionen und Modiautorität."
 audience: "engineering"
-tags: ["fluidkit", "core-runtime"]
+tags: ["fluidshift", "core-runtime"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-13T12:11:44Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-13T12:11:44Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

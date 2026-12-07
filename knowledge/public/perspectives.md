@@ -3,9 +3,9 @@ type: "User Guide"
 title: "Abläufe verstehen, Module vergleichen und den Workspace erkunden"
 description: "Die neuen Perspektiven Flow Explorer, Vergleich und Atlas gezielt bedienen."
 audience: "public"
-tags: ["fluidkit", "views", "flow", "atlas", "comparison", "m9"]
+tags: ["fluidshift", "views", "flow", "atlas", "comparison", "m9"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-14T06:01:32Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-14T06:01:32Z"}
 stale_after: "2026-12-14T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

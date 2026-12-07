@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:12:47.000Z",
+  "generatedAt": "2026-12-07T10:10:13.000Z",
   "sourceCommit": null,
   "semantics": "Working-tree source hashes are authoritative. Commit identifies the baseline; knowledge changes may be uncommitted.",
   "files": [
     {
       "path": "README.md",
-      "sha256": "5ae68e20483bd44eed0705265239415e6a7650bc5da1960e4202e3e860c9eef4",
+      "sha256": "4475a69e7a54bdc5f05566ade7495bac51113040cc5c48d06b8eae45b3bdd6b2",
       "concepts": [
         "development-cli",
         "architecture"
@@ -884,7 +884,7 @@
     },
     {
       "path": "docs/acceptance/ledger.json",
-      "sha256": "b7b61d0974394ca497ce6238e1ea52519b92f300571e8169e28cdeb86d71c448",
+      "sha256": "8d39009bf2f89f7794cf739fc30e911979872869157eb2b1b9d23e8a3f2dd698",
       "concepts": [
         "quality-testing"
       ]
@@ -1056,7 +1056,7 @@
     },
     {
       "path": "docs/feature-status.md",
-      "sha256": "7fe251d4f52d1dcdf4c718930126146eeb7c391a5372368b80a3af626ffbf8f3",
+      "sha256": "25d18715c63c0c8aa07f8d1b732c3ed70db8ac9fcbf470c1db6c3c71c65c3531",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1064,7 +1064,7 @@
     },
     {
       "path": "docs/flows/data-adapters.md",
-      "sha256": "a1a0acc22b1a6f982899877a0f7717088504b808139f1aa9f7685f8e0e7cf2b6",
+      "sha256": "f5528dd42d9773f5d46fe028e74438db250f53244b760c96c388209311e5088b",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1135,7 +1135,7 @@
     },
     {
       "path": "docs/implementation-plan-v1.md",
-      "sha256": "b117d1eebc706813fb12137df5ae6a5dd627a2fe4b0e04a87358c11a35afce14",
+      "sha256": "54bd75987b47935020e09f20369c0aaede8d90647c7c96c8babb50a1772444f0",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1143,7 +1143,7 @@
     },
     {
       "path": "docs/implementation-plan.md",
-      "sha256": "c5a8074d0182bb87de15fcd31795d0f0f82cec01ff265d97a1270fc97da392c6",
+      "sha256": "92f40421a500263ec4b17bf297358011e48445d1a1f8fb748c41325d7c65214d",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1159,7 +1159,7 @@
     },
     {
       "path": "docs/milestones/knowledge-plan.md",
-      "sha256": "38ea0089db99cfd3f432b653a91606738d9d7933e9c3d7f2ea4edf92b68e086e",
+      "sha256": "4fcff36f3b473fb3f0f26abc79fd83c61a405d8799c4125646cd6bdc0989de17",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1175,7 +1175,7 @@
     },
     {
       "path": "docs/milestones/m10-sound-plan.md",
-      "sha256": "67227f4f184995c666564763cdc6f640f91d9aa1432bd7582edb97093fc3a182",
+      "sha256": "da501dfeb8d67c78513d79321d04ee50e08910cfacc99f3dc213753a0d0d2c9a",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1183,7 +1183,7 @@
     },
     {
       "path": "docs/milestones/m11-multilingual-plan.md",
-      "sha256": "85fd1b31c0b636b453b2b554f04e06bbcfde23824b94448e529b418703e89fa5",
+      "sha256": "25d12c240889742640c10d1227e5ea3b049ba482f20043c7506299becd520de8",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1356,7 +1356,7 @@
     },
     {
       "path": "docs/milestones/ui-rationale-plan.md",
-      "sha256": "6f1245c2532a8b32a08f3b66b2da397c0d2cff7cec58db57c2db54758e14819d",
+      "sha256": "98a177265f7bedf037b1281e44da4756ad66b49e20044258b41b4d5ca2b0c51a",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1375,7 +1375,7 @@
     },
     {
       "path": "docs/milestones/workspace-source.json",
-      "sha256": "be2d243c72d852eee8ae58bf30e7ccf2031c94ece10244086a0062d934b36214",
+      "sha256": "cd8b4b1f034041a97562b296fb97e778c9a210d647e9b15dfe0ec876f4febddb",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1469,7 +1469,7 @@
     },
     {
       "path": "docs/research/ai-design-check.md",
-      "sha256": "efa39eb74bda6e9b65ce42cf5882f0a7606346e5faec06ccacb7a2362e6d90fa",
+      "sha256": "b53a66fed73bba6f263dbdbaebfee7b45e02031682a2c27bea341c5abb5f8580",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1494,7 +1494,7 @@
     },
     {
       "path": "docs/research/fluid-ui-rationale.md",
-      "sha256": "8320c10df06c6e5fb610ec9c18928621041b764b2891dbbc59c07aded52c8af8",
+      "sha256": "3f298821f70b12fa44e68e13c19079d35799b2f15c3f449d8bd17bed2f9e95eb",
       "concepts": [
         "why-fluid",
         "overview",
@@ -1511,7 +1511,7 @@
     },
     {
       "path": "docs/research/m7-followup-qualification.md",
-      "sha256": "db323bcc2d651ef5c2a4256f98210802966c4b697d4c0118df6bb5b09cb9e54c",
+      "sha256": "c9019042150320557b9381c23de0fcf3bafc5b8a14527cc52e477d31536add79",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1551,7 +1551,7 @@
     },
     {
       "path": "docs/research/typegpu.md",
-      "sha256": "a62cd7c0e86326ddd858ee82b8337e58c270bc416d91cba71ec7d0322a034c2b",
+      "sha256": "d3b7e0fc197ad3af758e143986b313fa6b8717eb28cdc99cb2e0533f9ea2c8ed",
       "concepts": [
         "gpu-kernels",
         "effects"
@@ -1559,7 +1559,7 @@
     },
     {
       "path": "docs/research/vercel-ui-sdk.md",
-      "sha256": "196f17f85a37d83a68f95205502865a3570cfd37f84148d76ce1bd4a52d162b6",
+      "sha256": "bb01134348eccf55da4bc47668065e1a0af78d07b3359f4d9ad337fd0a16dc4b",
       "concepts": [
         "architecture",
         "contracts",
@@ -1570,7 +1570,7 @@
     },
     {
       "path": "docs/research/vision-abgleich-2026-11-20.md",
-      "sha256": "ff63a0e0afa13b1a9381006c8c069272154cb8d72cfdb5d79957e054cd3adcb8",
+      "sha256": "1c8ab8fd446e775c86ad9f7bfd893883499a1021d44723c463fe5d045e1b7790",
       "concepts": [
         "release-roadmap",
         "quality-testing"
@@ -1602,7 +1602,7 @@
     },
     {
       "path": "knowledge/editions/public.json",
-      "sha256": "0e83e65fb45b2f62212d2fd4860e929435c7c50ff941b85c4bbe4601fe38246c",
+      "sha256": "5e89b38a4963bde086fd8ca4ab5c72ea5d11600d59e179354aeb657d5ab2abab",
       "concepts": [
         "knowledge-maintenance",
         "url-routing"
@@ -1610,7 +1610,7 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "abf57d9d57806f90c7dc2caae7030c7fc521a26910cf705c01688816400fbdfc",
+      "sha256": "417e602bdb7897e71ef8f397896a4c9fb2b3d39493e443e9e51092dceaaa033f",
       "concepts": [
         "development-cli",
         "architecture"
@@ -2041,7 +2041,7 @@
     },
     {
       "path": "packages/core/package.json",
-      "sha256": "1f556633daaffbe5ee61a6fd89c50bc40a82d2b86f0f1737013036c23e6f0181",
+      "sha256": "c97c05a3df0e0fa270782f0965d2b64d0c1e895f14e029e3ac71b5dc14994d2a",
       "concepts": [
         "core-runtime",
         "state-flows"
@@ -2097,6 +2097,14 @@
     {
       "path": "packages/core/src/surface-interactions.ts",
       "sha256": "c77de37c3ad0b5bac37d2e5af5a28a84f3462eb1a3dcd82d1a0b9d9effca84c2",
+      "concepts": [
+        "core-runtime",
+        "state-flows"
+      ]
+    },
+    {
+      "path": "packages/core/src/webmcp.ts",
+      "sha256": "d1844a13f7063d60d7b7c13be5f689d50d5e4bd4aa68f37d272f77085b1a73aa",
       "concepts": [
         "core-runtime",
         "state-flows"
@@ -2234,7 +2242,43 @@
     },
     {
       "path": "packages/intelligence/package.json",
-      "sha256": "8e8a9c612c177870ab5312ee6da3ddfc2df5a9b5b0f4bf36571729e5307ce1e5",
+      "sha256": "6215f98c89b41667da4f0fc82fbd6231a5f9c6879f47edd409f96a6da77f1d99",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/bandit/contextual-bandit.ts",
+      "sha256": "790f9e3629c74b9b197dadc305967095cfdf433379f10e77e58c5c6b038f5b9c",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/bandit/index.ts",
+      "sha256": "ea4c3a93851cbd90cf99b9d89b7e6728aec575f6a6e5d805f4b2f6616a628395",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/bandit/storage.ts",
+      "sha256": "ed66cc7db59f65e46a9404bffc95f2a830f3d4b01b3a6d2acf46c1718a9bdd41",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "sha256": "d0579c37112dfd79b15b6886c6da3cb9bdcf0f40eeac9f57ae8bdefe785ea8f2",
       "concepts": [
         "architecture",
         "workspace-case",
@@ -2253,6 +2297,87 @@
     {
       "path": "packages/intelligence/src/recognizer.ts",
       "sha256": "8f1208601980e3129d1b2767f6d9ebcc1d9bb28fcbd42aa772000ade4bd1b661",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/semantic/compiled-routing-profile.ts",
+      "sha256": "74b2250b7a90ba8b52722be98ad9e1e93a49d964c4afc3c6132e1465d680fefe",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/semantic/embedding-router.ts",
+      "sha256": "66b36d96cba9623e8587d3f621edd3f3a67b19e8f09d78daa62df2c6a9e2892e",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/semantic/index.ts",
+      "sha256": "9477fa329da8963dd373cb2581acab9675f0547fb3460eaa44070bc0fb9b1dec",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "sha256": "565cf7ec3ac3113cdef1096d109e7dc87024453dda2702365b153259e425d089",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "sha256": "3ece23fbeb5b563bc69ea9c30fdc5e5343318bbaad0066eb9116d094acddeb1a",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/signals/detectors.ts",
+      "sha256": "b8f0d5b2d8cf6030c569ad25159cb68537ea7fd66be9aac5f28f13385c46f02a",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/signals/engine.ts",
+      "sha256": "d7408344ac2686c3b3756d256dfaece51b45de56d3a0cb17340650b1e551479b",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/signals/index.ts",
+      "sha256": "cf8c68ea9c8a907e73a66f9ce22f1bc632632f28480a1be894bbad7ac7b7d581",
+      "concepts": [
+        "architecture",
+        "workspace-case",
+        "release-roadmap"
+      ]
+    },
+    {
+      "path": "packages/intelligence/src/signals/types.ts",
+      "sha256": "cf8a24649f6fae73e69e78b801e46daf252081da2f5fe94cfe6141b76f1e2985",
       "concepts": [
         "architecture",
         "workspace-case",
@@ -2279,7 +2404,7 @@
     },
     {
       "path": "packages/react/package.json",
-      "sha256": "e1dff5ac891660a5841bf0b6f9d7e5e240fb20698795d34ef2a024c1d61e5f84",
+      "sha256": "362711cdb4c2bf03b1a0992aedac57287841fe23c1436c5a0344df0f6cb8cc26",
       "concepts": [
         "react-integration",
         "layout-text-input"
@@ -2296,6 +2421,14 @@
     {
       "path": "packages/react/src/index.tsx",
       "sha256": "4269789074bc09ac3d5a77ac98b471cfb2ec6ec85b4f51902eb1337c1454eda0",
+      "concepts": [
+        "react-integration",
+        "layout-text-input"
+      ]
+    },
+    {
+      "path": "packages/react/src/intent.tsx",
+      "sha256": "d157f3b90e60cf8247f71f2fb78bd493e92c4d858be9350f579732cee25c136d",
       "concepts": [
         "react-integration",
         "layout-text-input"
@@ -2712,7 +2845,7 @@
     },
     {
       "path": "scripts/build-packages.mjs",
-      "sha256": "d6149975adb3e18248ce2f5018942e5492335c1070b3d4b31b927209d29830e0",
+      "sha256": "7dbfc56cee24bf8da15965479b6aa01eda8606aff9552f0e8465ba05f41787ab",
       "concepts": [
         "development-cli",
         "architecture"
@@ -2810,7 +2943,7 @@
     },
     {
       "path": "scripts/knowledge/export.ts",
-      "sha256": "9e46cf65e3591c5f5a458c3f3a600c6a3fe1e3265c9edc01ceaf47a08fab7dcf",
+      "sha256": "6d01c5ae67bdf1280db00fccb857e63966314dc776e76fab082c4d1cd207569f",
       "concepts": [
         "knowledge-maintenance"
       ]
@@ -2838,7 +2971,7 @@
     },
     {
       "path": "scripts/knowledge/reader.ts",
-      "sha256": "6fb2c17092d7b01b13354f607666c0804656d0ded0e1eb58c6238099dae79b29",
+      "sha256": "6e5d0cb0ab6358a4e96330a208a58d38f0e3874ecf2c8cee232f21ffc619cb78",
       "concepts": [
         "knowledge-maintenance"
       ]
@@ -2859,7 +2992,7 @@
     },
     {
       "path": "scripts/knowledge/sync.ts",
-      "sha256": "bce3570530031db26187b7b38e8d5520c6f8ad48c274227fa6ad0e815a3708be",
+      "sha256": "9c835401771cdc5b94cf036c4a5dfcdb4f8231813d2d986d2544915a856afd16",
       "concepts": [
         "knowledge-maintenance"
       ]
@@ -2882,7 +3015,7 @@
     },
     {
       "path": "scripts/qualify-i18n.mjs",
-      "sha256": "6da918b03a37440abcb8e6e9319961d51e6bbfaf9693a374c0d3959de64ba328",
+      "sha256": "1ceb2c62fa6389b44c2027c8b80841a7114e1ddbc8637bc9ddbc931023a8b89c",
       "concepts": [
         "development-cli",
         "architecture"
@@ -2941,7 +3074,7 @@
     },
     {
       "path": "scripts/verify-public-packages.mjs",
-      "sha256": "1189dc0ca352a834fc7fe2a6b478b6a46959720e751b3e65dade5156fc78101d",
+      "sha256": "46666f763fd0ec99fe57179c46fd801cadd2cc34b5aa4535b54d533e2a37d93c",
       "concepts": [
         "development-cli",
         "architecture"
@@ -3023,6 +3156,13 @@
     {
       "path": "tests/evaluations/ai-review-v1.json",
       "sha256": "8e844a37781f134ffcb75681b9c52775b47d60d0555abd8f9a770c6cb4653e9b",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/evaluations/multi-intent-holdout-v2.json",
+      "sha256": "8a99646cef16950d79dcb5a33d2b4e561cd98d79b7bfc7d69e42e454cd5c6676",
       "concepts": [
         "quality-testing"
       ]
@@ -3130,7 +3270,7 @@
     },
     {
       "path": "tests/unit/client-import-boundary.test.ts",
-      "sha256": "4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4",
+      "sha256": "4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec",
       "concepts": [
         "quality-testing"
       ]
@@ -3289,8 +3429,22 @@
       ]
     },
     {
+      "path": "tests/unit/intent-bandit-and-table.test.ts",
+      "sha256": "8db4e516f4848108c5dcf5c02f5e6e5d36bc5c87a5f6a9a384e46d4be8b0a5be",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/intent-signals-properties.test.ts",
+      "sha256": "ac9c4a84d231b07978b11b90a905a274655d984a83f73abe6f59aae4c368ddc9",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
       "path": "tests/unit/knowledge.test.ts",
-      "sha256": "fac0f748cd803493d1eed496de1a9bbb75bcf17bf2a457f588eea286229b6d9f",
+      "sha256": "4eec5f3fcc9bffe417d1575a7e066434db5e6f949717e1a9bc147ef6006c2c61",
       "concepts": [
         "quality-testing"
       ]
@@ -3609,6 +3763,13 @@
     {
       "path": "tests/unit/ui-quality.test.ts",
       "sha256": "5613cda84d74110609fe92f452f09e4275388be13a5e2c5507f96186f97bb651",
+      "concepts": [
+        "quality-testing"
+      ]
+    },
+    {
+      "path": "tests/unit/webmcp-and-semantic-router.test.ts",
+      "sha256": "769cd99c6c3625f3f09c4e55086cf798131f02ef262766ca56079ee9f36f39c1",
       "concepts": [
         "quality-testing"
       ]

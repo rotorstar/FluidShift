@@ -1,4 +1,4 @@
-# M11 · Mehrsprachigkeit für FluidKit und Fluid Studio
+# M11 · Mehrsprachigkeit für FluidShift und Fluid Studio
 
 **Planung vom 20. November 2026, auf Basis von Commit `6b40a702e58a`.** Für den ersten sichtbaren Meilenstein sind **Deutsch, Englisch und Französisch** festgelegt. Der Sprachwechsel erfolgt mitten in der Modulwerkstatt. Ein Nutzer verfolgt dieselbe Tabellenzeile in eine Karte, schaltet die Sprache um und findet dort denselben Dateiwert wieder. Sehende und Screenreader-Nutzer erhalten die Bedienelemente in derselben Sprache.
 

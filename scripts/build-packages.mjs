@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from '
 import { dirname, join, resolve } from 'node:path';
 import './build-gpu-kernels.mjs';
 
-const packages = ['i18n', 'contracts', 'effects', 'core', 'webgpu', 'react', 'intelligence', 'testing', 'cases', 'server', 'cli'];
+const packages = ['i18n', 'contracts', 'effects', 'core', 'intelligence', 'webgpu', 'react', 'testing', 'cases', 'server', 'cli'];
 
 function resolveEsmSpecifier(fileDir, specifier) {
   if (!specifier.startsWith('./') && !specifier.startsWith('../')) return specifier;

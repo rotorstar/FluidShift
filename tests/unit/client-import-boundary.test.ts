@@ -21,7 +21,7 @@ it('keeps all first-party client import paths outside provider, Node and environ
     const text = readFileSync(file, 'utf8'), path = relative(root, file);
     if (/process\s*\.\s*env|dangerouslyAllowBrowser/.test(text)) violations.push(`${path}: client environment access`);
     for (const item of ts.preProcessFile(text, true, true).importedFiles) {
-      if (/^(?:@fluidkit\/server(?:\/|$)|@ai-sdk\/|ai$|openai(?:\/|$)|node:)/.test(item.fileName)) violations.push(`${path}: ${item.fileName}`);
+      if (/^(?:@fluidshift\/server(?:\/|$)|@ai-sdk\/|ai$|openai(?:\/|$)|node:)/.test(item.fileName)) violations.push(`${path}: ${item.fileName}`);
       const target = ts.resolveModuleName(item.fileName, file, options, ts.sys).resolvedModule?.resolvedFileName;
       if (!target) continue;
       const resolved = realpathSync(target);

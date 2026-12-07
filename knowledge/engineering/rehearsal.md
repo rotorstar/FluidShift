@@ -3,9 +3,9 @@ type: "Rehearsal Reference"
 title: "Story, Simulation und Rehearsal"
 description: "Kausale Führung, ausgewählte Canvasframes und ehrliche Abdeckungsgrenzen."
 audience: "engineering"
-tags: ["fluidkit", "rehearsal"]
+tags: ["fluidshift", "rehearsal"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-03T22:11:49.933Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-03T22:11:49.933Z"}
 stale_after: "2026-12-03T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

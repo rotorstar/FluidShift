@@ -3,9 +3,9 @@ type: "Development Guide"
 title: "Entwicklung, Toolchain und CLI"
 description: "Reproduzierbare Befehle, Buildgrenzen und tatsächlich verfügbare CLI-Funktionen."
 audience: "engineering"
-tags: ["fluidkit", "development-cli"]
+tags: ["fluidshift", "development-cli"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T09:42:16.028412Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T09:42:16.028412Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

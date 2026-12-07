@@ -9,8 +9,8 @@ tags:
   - generated
 status: draft
 generated:
-  by: process:fluidkit-knowledge-sync
-  at: 2026-12-07T09:12:47.000Z
+  by: process:fluidshift-knowledge-sync
+  at: 2026-12-07T10:10:13.000Z
 stale_after: 2026-12-02T00:00:00Z
 sources:
   - id: implementation
@@ -443,6 +443,14 @@ Automatisch aus den direkt exportierten Quelldeklarationen ermittelt. Ein Export
 | `resolveSceneLayout` | FunctionDeclaration | `packages/core/src/layout.ts:16` |
 | `defaultViewport` | const | `packages/core/src/surface-interactions.ts:6` |
 | `createSurfaceInteractions` | FunctionDeclaration | `packages/core/src/surface-interactions.ts:11` |
+| `WebMcpToolAnnotations` | InterfaceDeclaration | `packages/core/src/webmcp.ts:6` |
+| `WebMcpToolDefinition` | InterfaceDeclaration | `packages/core/src/webmcp.ts:12` |
+| `WebMcpRegisterToolOptions` | InterfaceDeclaration | `packages/core/src/webmcp.ts:21` |
+| `WebMcpModelContext` | InterfaceDeclaration | `packages/core/src/webmcp.ts:25` |
+| `WebMcpDocumentLike` | InterfaceDeclaration | `packages/core/src/webmcp.ts:29` |
+| `FluidWebMcpHandle` | InterfaceDeclaration | `packages/core/src/webmcp.ts:33` |
+| `RegisterFluidWebMcpOptions` | InterfaceDeclaration | `packages/core/src/webmcp.ts:45` |
+| `registerFluidWebMcpTools` | FunctionDeclaration | `packages/core/src/webmcp.ts:92` |
 | `EFFECT_LIBRARY` | const | `packages/effects/src/index.ts:7` |
 | `effectReference` | FunctionDeclaration | `packages/effects/src/index.ts:15` |
 | `findEffect` | FunctionDeclaration | `packages/effects/src/index.ts:16` |
@@ -493,11 +501,76 @@ Automatisch aus den direkt exportierten Quelldeklarationen ermittelt. Ein Export
 | `LocaleContext` | TypeAliasDeclaration | `packages/i18n/src/locale.ts:18` |
 | `resolveLocaleContext` | FunctionDeclaration | `packages/i18n/src/locale.ts:19` |
 | `formatRegion` | const | `packages/i18n/src/locale.ts:22` |
+| `ContextualBanditOptions` | TypeAliasDeclaration | `packages/intelligence/src/bandit/contextual-bandit.ts:30` |
+| `ContextualBanditGate` | InterfaceDeclaration | `packages/intelligence/src/bandit/contextual-bandit.ts:78` |
+| `createContextualBanditGate` | FunctionDeclaration | `packages/intelligence/src/bandit/contextual-bandit.ts:93` |
+| `KeyValueStoreLike` | InterfaceDeclaration | `packages/intelligence/src/bandit/storage.ts:3` |
+| `createLocalIntentGateStorage` | FunctionDeclaration | `packages/intelligence/src/bandit/storage.ts:14` |
+| `createMemoryIntentGateStorage` | FunctionDeclaration | `packages/intelligence/src/bandit/storage.ts:63` |
+| `InterventionLevelSchema` | const | `packages/intelligence/src/bandit/types.ts:4` |
+| `InterventionLevel` | TypeAliasDeclaration | `packages/intelligence/src/bandit/types.ts:12` |
+| `IntentFeedbackOutcomeSchema` | const | `packages/intelligence/src/bandit/types.ts:14` |
+| `IntentFeedbackOutcome` | TypeAliasDeclaration | `packages/intelligence/src/bandit/types.ts:20` |
+| `BanditArmStateSchema` | const | `packages/intelligence/src/bandit/types.ts:22` |
+| `BanditArmState` | TypeAliasDeclaration | `packages/intelligence/src/bandit/types.ts:29` |
+| `BanditPersistedStateSchema` | const | `packages/intelligence/src/bandit/types.ts:31` |
+| `BanditPersistedState` | TypeAliasDeclaration | `packages/intelligence/src/bandit/types.ts:36` |
+| `GateContext` | InterfaceDeclaration | `packages/intelligence/src/bandit/types.ts:38` |
+| `GateDecision` | InterfaceDeclaration | `packages/intelligence/src/bandit/types.ts:46` |
+| `IntentGateStorage` | InterfaceDeclaration | `packages/intelligence/src/bandit/types.ts:65` |
 | `DecisionProvider` | InterfaceDeclaration | `packages/intelligence/src/index.ts:6` |
 | `IntentObservation` | InterfaceDeclaration | `packages/intelligence/src/recognizer.ts:3` |
 | `IntentSuggestion` | InterfaceDeclaration | `packages/intelligence/src/recognizer.ts:9` |
 | `IntentRecognizer` | InterfaceDeclaration | `packages/intelligence/src/recognizer.ts:22` |
 | `createComparisonIntentRecognizer` | FunctionDeclaration | `packages/intelligence/src/recognizer.ts:33` |
+| `CompiledRoutingProfileSchema` | const | `packages/intelligence/src/semantic/compiled-routing-profile.ts:3` |
+| `CompiledRoutingProfile` | TypeAliasDeclaration | `packages/intelligence/src/semantic/compiled-routing-profile.ts:16` |
+| `DEFAULT_ROUTING_PROFILE` | const | `packages/intelligence/src/semantic/compiled-routing-profile.ts:23` |
+| `StaticEmbeddingProvider` | InterfaceDeclaration | `packages/intelligence/src/semantic/embedding-router.ts:6` |
+| `EmbeddingToolRouter` | InterfaceDeclaration | `packages/intelligence/src/semantic/embedding-router.ts:11` |
+| `cosineSimilarity` | FunctionDeclaration | `packages/intelligence/src/semantic/embedding-router.ts:28` |
+| `createModel2VecStaticProvider` | FunctionDeclaration | `packages/intelligence/src/semantic/embedding-router.ts:50` |
+| `createEmbeddingToolRouter` | FunctionDeclaration | `packages/intelligence/src/semantic/embedding-router.ts:89` |
+| `SemanticRouteSource` | TypeAliasDeclaration | `packages/intelligence/src/semantic/lexical-router.ts:5` |
+| `SemanticRouteMatch` | InterfaceDeclaration | `packages/intelligence/src/semantic/lexical-router.ts:7` |
+| `SemanticRouteResult` | InterfaceDeclaration | `packages/intelligence/src/semantic/lexical-router.ts:15` |
+| `LexicalToolRouter` | InterfaceDeclaration | `packages/intelligence/src/semantic/lexical-router.ts:23` |
+| `normalizeSemanticText` | FunctionDeclaration | `packages/intelligence/src/semantic/lexical-router.ts:27` |
+| `tokenizeSemanticText` | FunctionDeclaration | `packages/intelligence/src/semantic/lexical-router.ts:40` |
+| `createLexicalToolRouter` | FunctionDeclaration | `packages/intelligence/src/semantic/lexical-router.ts:100` |
+| `RawSlmProposal` | TypeAliasDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:14` |
+| `SlmToolProposalAdapter` | InterfaceDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:16` |
+| `BuiltInLanguageModelSession` | InterfaceDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:29` |
+| `BuiltInLanguageModelStatic` | InterfaceDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:34` |
+| `createChromeBuiltInAiAdapter` | FunctionDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:66` |
+| `createWebGpuSlmAdapter` | FunctionDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:116` |
+| `ProgressiveIntentRouter` | InterfaceDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:214` |
+| `createProgressiveIntentRouter` | FunctionDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:228` |
+| `routeMatchToIntentCandidate` | FunctionDeclaration | `packages/intelligence/src/semantic/slm-cascade.ts:352` |
+| `createComparisonDetector` | FunctionDeclaration | `packages/intelligence/src/signals/detectors.ts:22` |
+| `createFilterThrashingDetector` | FunctionDeclaration | `packages/intelligence/src/signals/detectors.ts:73` |
+| `createBacktrackFrictionDetector` | FunctionDeclaration | `packages/intelligence/src/signals/detectors.ts:157` |
+| `PointerTrajectoryDetector` | InterfaceDeclaration | `packages/intelligence/src/signals/detectors.ts:220` |
+| `createPointerTrajectoryDetector` | FunctionDeclaration | `packages/intelligence/src/signals/detectors.ts:265` |
+| `IntentSignalEngine` | InterfaceDeclaration | `packages/intelligence/src/signals/engine.ts:19` |
+| `createIntentSignalEngine` | FunctionDeclaration | `packages/intelligence/src/signals/engine.ts:31` |
+| `SignalKindSchema` | const | `packages/intelligence/src/signals/types.ts:4` |
+| `SignalKind` | TypeAliasDeclaration | `packages/intelligence/src/signals/types.ts:13` |
+| `PointerPointSchema` | const | `packages/intelligence/src/signals/types.ts:15` |
+| `PointerPoint` | TypeAliasDeclaration | `packages/intelligence/src/signals/types.ts:19` |
+| `SignalObservationSchema` | const | `packages/intelligence/src/signals/types.ts:21` |
+| `SignalObservation` | TypeAliasDeclaration | `packages/intelligence/src/signals/types.ts:30` |
+| `SignalObservationInput` | TypeAliasDeclaration | `packages/intelligence/src/signals/types.ts:31` |
+| `PointerTargetBoundsSchema` | const | `packages/intelligence/src/signals/types.ts:33` |
+| `PointerTargetBounds` | TypeAliasDeclaration | `packages/intelligence/src/signals/types.ts:40` |
+| `IntentChannelSchema` | const | `packages/intelligence/src/signals/types.ts:42` |
+| `IntentChannel` | TypeAliasDeclaration | `packages/intelligence/src/signals/types.ts:43` |
+| `SuggestedBridgeAction` | InterfaceDeclaration | `packages/intelligence/src/signals/types.ts:45` |
+| `IntentCandidate` | InterfaceDeclaration | `packages/intelligence/src/signals/types.ts:51` |
+| `SignalDetector` | InterfaceDeclaration | `packages/intelligence/src/signals/types.ts:66` |
+| `SignalTraceEntry` | InterfaceDeclaration | `packages/intelligence/src/signals/types.ts:73` |
+| `clampScore` | FunctionDeclaration | `packages/intelligence/src/signals/types.ts:82` |
+| `buildContextKey` | FunctionDeclaration | `packages/intelligence/src/signals/types.ts:89` |
 | `WorkspaceIntentVisitSchema` | const | `packages/intelligence/src/workspace-intent.ts:10` |
 | `WorkspaceComparisonIntentSchema` | const | `packages/intelligence/src/workspace-intent.ts:11` |
 | `WorkspaceIntentResultSchema` | const | `packages/intelligence/src/workspace-intent.ts:17` |
@@ -516,6 +589,14 @@ Automatisch aus den direkt exportierten Quelldeklarationen ermittelt. Ein Export
 | `FluidContextValue` | TypeAliasDeclaration | `packages/react/src/index.tsx:40` |
 | `useFluid` | FunctionDeclaration | `packages/react/src/index.tsx:48` |
 | `FluidSurface` | FunctionDeclaration | `packages/react/src/index.tsx:62` |
+| `IntentBridgeStep` | InterfaceDeclaration | `packages/react/src/intent.tsx:17` |
+| `FluidIntentCue` | InterfaceDeclaration | `packages/react/src/intent.tsx:24` |
+| `UseFluidIntentEngineOptions` | InterfaceDeclaration | `packages/react/src/intent.tsx:31` |
+| `FluidIntentController` | InterfaceDeclaration | `packages/react/src/intent.tsx:45` |
+| `isHostUserActive` | FunctionDeclaration | `packages/react/src/intent.tsx:60` |
+| `useFluidIntentEngine` | FunctionDeclaration | `packages/react/src/intent.tsx:80` |
+| `FluidIntentProvider` | FunctionDeclaration | `packages/react/src/intent.tsx:291` |
+| `useFluidProactiveCue` | FunctionDeclaration | `packages/react/src/intent.tsx:301` |
 | `AUTHORING_POLICY` | const | `packages/server/src/ai-authoring.ts:10` |
 | `AuthoringDataScopeSchema` | const | `packages/server/src/ai-authoring.ts:26` |
 | `AuthoringDataScope` | TypeAliasDeclaration | `packages/server/src/ai-authoring.ts:27` |
@@ -703,6 +784,10 @@ Automatisch aus den direkt exportierten Quelldeklarationen ermittelt. Ein Export
   "./agent-tools": {
     "types": "./dist/agent-tools.d.ts",
     "default": "./dist/agent-tools.js"
+  },
+  "./webmcp": {
+    "types": "./dist/webmcp.d.ts",
+    "default": "./dist/webmcp.js"
   }
 }
 ```
@@ -755,6 +840,18 @@ Automatisch aus den direkt exportierten Quelldeklarationen ermittelt. Ein Export
   ".": {
     "types": "./dist/index.d.ts",
     "default": "./dist/index.js"
+  },
+  "./signals": {
+    "types": "./dist/signals/index.d.ts",
+    "default": "./dist/signals/index.js"
+  },
+  "./bandit": {
+    "types": "./dist/bandit/index.d.ts",
+    "default": "./dist/bandit/index.js"
+  },
+  "./semantic": {
+    "types": "./dist/semantic/index.d.ts",
+    "default": "./dist/semantic/index.js"
   }
 }
 ```
@@ -770,6 +867,10 @@ Automatisch aus den direkt exportierten Quelldeklarationen ermittelt. Ein Export
   "./dom": {
     "types": "./dist/dom.d.ts",
     "default": "./dist/dom.js"
+  },
+  "./intent": {
+    "types": "./dist/intent.d.ts",
+    "default": "./dist/intent.js"
   },
   "./gpu": {
     "types": "./dist/index.d.ts",
@@ -2741,6 +2842,107 @@ Quelle: `packages/core/src/surface-interactions.ts:11`.
 export function createSurfaceInteractions()
 ```
 
+### WebMcpToolAnnotations
+
+Quelle: `packages/core/src/webmcp.ts:6`.
+
+```typescript
+export interface WebMcpToolAnnotations {
+  readonly readOnlyHint?: boolean;
+  readonly consequentialHint?: boolean;
+  readonly untrustedContentHint?: boolean;
+}
+```
+
+### WebMcpToolDefinition
+
+Quelle: `packages/core/src/webmcp.ts:12`.
+
+```typescript
+export interface WebMcpToolDefinition {
+  readonly name: string;
+  readonly title?: string;
+  readonly description: string;
+  readonly inputSchema: Record<string, unknown>;
+  readonly annotations?: WebMcpToolAnnotations;
+  readonly execute: (input: unknown, context?: { signal?: AbortSignal }) => Promise<string>;
+}
+```
+
+### WebMcpRegisterToolOptions
+
+Quelle: `packages/core/src/webmcp.ts:21`.
+
+```typescript
+export interface WebMcpRegisterToolOptions {
+  readonly signal?: AbortSignal;
+}
+```
+
+### WebMcpModelContext
+
+Quelle: `packages/core/src/webmcp.ts:25`.
+
+```typescript
+export interface WebMcpModelContext {
+  registerTool(tool: WebMcpToolDefinition, options?: WebMcpRegisterToolOptions): Promise<void> | void;
+}
+```
+
+### WebMcpDocumentLike
+
+Quelle: `packages/core/src/webmcp.ts:29`.
+
+```typescript
+export interface WebMcpDocumentLike {
+  readonly modelContext?: WebMcpModelContext;
+}
+```
+
+### FluidWebMcpHandle
+
+Quelle: `packages/core/src/webmcp.ts:33`.
+
+```typescript
+export interface FluidWebMcpHandle {
+  readonly supported: boolean;
+  readonly registeredTools: readonly string[];
+  /**
+   * Re-evaluates the active AgentPolicy: immediately aborts/unregisters previous
+   * WebMCP tools and registers only tools permitted by the current policy.
+   */
+  sync(): Promise<readonly string[]>;
+  /** Unregisters all WebMCP tools owned by this handle via AbortController. */
+  dispose(): void;
+}
+```
+
+### RegisterFluidWebMcpOptions
+
+Quelle: `packages/core/src/webmcp.ts:45`.
+
+```typescript
+export interface RegisterFluidWebMcpOptions {
+  readonly runtime: FluidRuntime;
+  readonly bridge: FluidAgentBridge;
+  readonly scope: AgentScope;
+  readonly getPolicy: () => AgentPolicy | null;
+  readonly actions?: readonly (AgentLocalAction | AgentExternalAction)[];
+  readonly queries?: readonly AgentQuery[];
+  readonly ttlMs?: number;
+  readonly now?: () => number;
+  readonly targetDocument?: WebMcpDocumentLike | null;
+}
+```
+
+### registerFluidWebMcpTools
+
+Quelle: `packages/core/src/webmcp.ts:92`.
+
+```typescript
+export async function registerFluidWebMcpTools(options: RegisterFluidWebMcpOptions): Promise<FluidWebMcpHandle>
+```
+
 ### effectReference
 
 Quelle: `packages/effects/src/index.ts:15`.
@@ -3063,6 +3265,152 @@ Quelle: `packages/i18n/src/locale.ts:19`.
 export function resolveLocaleContext(language: Locale, options: Partial<Pick<LocaleContext, 'formatLocale' | 'timeZone'>> = {}): LocaleContext
 ```
 
+### ContextualBanditOptions
+
+Quelle: `packages/intelligence/src/bandit/contextual-bandit.ts:30`.
+
+```typescript
+export type ContextualBanditOptions = z.input<typeof BanditOptionsSchema> & {
+  storage?: IntentGateStorage;
+};
+```
+
+### ContextualBanditGate
+
+Quelle: `packages/intelligence/src/bandit/contextual-bandit.ts:78`.
+
+```typescript
+export interface ContextualBanditGate {
+  decide(candidate: IntentCandidate, context: GateContext): GateDecision;
+  recordFeedback(contextKey: string, outcome: IntentFeedbackOutcome, at: number): BanditArmState;
+  getArm(contextKey: string): BanditArmState;
+  exportState(): BanditPersistedState;
+  clearState(): void;
+}
+```
+
+### createContextualBanditGate
+
+Quelle: `packages/intelligence/src/bandit/contextual-bandit.ts:93`.
+
+```typescript
+export function createContextualBanditGate(options: ContextualBanditOptions = {}): ContextualBanditGate
+```
+
+### KeyValueStoreLike
+
+Quelle: `packages/intelligence/src/bandit/storage.ts:3`.
+
+```typescript
+export interface KeyValueStoreLike {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+  removeItem(key: string): void;
+}
+```
+
+### createLocalIntentGateStorage
+
+Quelle: `packages/intelligence/src/bandit/storage.ts:14`.
+
+```typescript
+export function createLocalIntentGateStorage(options: {
+  key?: string;
+  store?: KeyValueStoreLike | null;
+} = {}): IntentGateStorage
+```
+
+### createMemoryIntentGateStorage
+
+Quelle: `packages/intelligence/src/bandit/storage.ts:63`.
+
+```typescript
+export function createMemoryIntentGateStorage(): IntentGateStorage
+```
+
+### InterventionLevel
+
+Quelle: `packages/intelligence/src/bandit/types.ts:12`.
+
+```typescript
+export type InterventionLevel = z.infer<typeof InterventionLevelSchema>;
+```
+
+### IntentFeedbackOutcome
+
+Quelle: `packages/intelligence/src/bandit/types.ts:20`.
+
+```typescript
+export type IntentFeedbackOutcome = z.infer<typeof IntentFeedbackOutcomeSchema>;
+```
+
+### BanditArmState
+
+Quelle: `packages/intelligence/src/bandit/types.ts:29`.
+
+```typescript
+export type BanditArmState = z.infer<typeof BanditArmStateSchema>;
+```
+
+### BanditPersistedState
+
+Quelle: `packages/intelligence/src/bandit/types.ts:36`.
+
+```typescript
+export type BanditPersistedState = z.infer<typeof BanditPersistedStateSchema>;
+```
+
+### GateContext
+
+Quelle: `packages/intelligence/src/bandit/types.ts:38`.
+
+```typescript
+export interface GateContext {
+  readonly at: number;
+  readonly controlMode: ControlMode;
+  readonly userActive: boolean;
+  readonly allowAuto?: boolean;
+  readonly explicitUserSubmit?: boolean;
+}
+```
+
+### GateDecision
+
+Quelle: `packages/intelligence/src/bandit/types.ts:46`.
+
+```typescript
+export interface GateDecision {
+  readonly decision: InterventionLevel;
+  readonly reason: string;
+  readonly traceEvent:
+    | 'intent.abstain'
+    | 'intent.prewarm'
+    | 'intent.deferred'
+    | 'intent.cue'
+    | 'intent.proposed'
+    | 'intent.executed'
+    | 'intent.command'
+    | 'intent.disambiguate'
+    | 'intent.suppressed';
+  readonly contextKey: string;
+  readonly candidateScore: number;
+  readonly posteriorMean: number;
+  readonly effectiveUtility: number;
+}
+```
+
+### IntentGateStorage
+
+Quelle: `packages/intelligence/src/bandit/types.ts:65`.
+
+```typescript
+export interface IntentGateStorage {
+  load(): BanditPersistedState | null;
+  save(state: BanditPersistedState): void;
+  clear(): void;
+}
+```
+
 ### DecisionProvider
 
 Quelle: `packages/intelligence/src/index.ts:6`.
@@ -3121,6 +3469,482 @@ export function createComparisonIntentRecognizer(
   allowedTargetIds: readonly string[],
   options: { observationKind?: string; windowMs?: number; topK?: number } = {},
 ): IntentRecognizer<'compare'>
+```
+
+### CompiledRoutingProfile
+
+Quelle: `packages/intelligence/src/semantic/compiled-routing-profile.ts:16`.
+
+```typescript
+export type CompiledRoutingProfile = z.infer<typeof CompiledRoutingProfileSchema>;
+```
+
+### StaticEmbeddingProvider
+
+Quelle: `packages/intelligence/src/semantic/embedding-router.ts:6`.
+
+```typescript
+export interface StaticEmbeddingProvider {
+  readonly id: string;
+  embed(text: string): Promise<Float32Array | readonly number[]> | Float32Array | readonly number[];
+}
+```
+
+### EmbeddingToolRouter
+
+Quelle: `packages/intelligence/src/semantic/embedding-router.ts:11`.
+
+```typescript
+export interface EmbeddingToolRouter {
+  route(query: string, topK?: number): Promise<SemanticRouteResult>;
+}
+```
+
+### cosineSimilarity
+
+Quelle: `packages/intelligence/src/semantic/embedding-router.ts:28`.
+
+```typescript
+export function cosineSimilarity(a: Float32Array, b: Float32Array): number
+```
+
+### createModel2VecStaticProvider
+
+Quelle: `packages/intelligence/src/semantic/embedding-router.ts:50`.
+
+```typescript
+export function createModel2VecStaticProvider(
+  vocabulary: Readonly<Record<string, readonly number[]>>,
+  options: { id?: string; dimensions?: number } = {},
+): StaticEmbeddingProvider
+```
+
+### createEmbeddingToolRouter
+
+Quelle: `packages/intelligence/src/semantic/embedding-router.ts:89`.
+
+```typescript
+export function createEmbeddingToolRouter(
+  tools: readonly AgentToolDescriptor[],
+  provider: StaticEmbeddingProvider,
+  options: { profile?: CompiledRoutingProfile; now?: () => number } = {},
+): EmbeddingToolRouter
+```
+
+### SemanticRouteSource
+
+Quelle: `packages/intelligence/src/semantic/lexical-router.ts:5`.
+
+```typescript
+export type SemanticRouteSource = 'lexical' | 'embedding' | 'built-in-ai' | 'webgpu-slm' | 'cloud';
+```
+
+### SemanticRouteMatch
+
+Quelle: `packages/intelligence/src/semantic/lexical-router.ts:7`.
+
+```typescript
+export interface SemanticRouteMatch {
+  readonly tool: AgentToolDescriptor;
+  readonly score: number;
+  readonly matchedTerms: readonly string[];
+  readonly source: SemanticRouteSource;
+  readonly parameters?: Readonly<Record<string, unknown>>;
+}
+```
+
+### SemanticRouteResult
+
+Quelle: `packages/intelligence/src/semantic/lexical-router.ts:15`.
+
+```typescript
+export interface SemanticRouteResult {
+  readonly matches: readonly SemanticRouteMatch[];
+  readonly top: SemanticRouteMatch | null;
+  readonly ambiguous: boolean;
+  readonly latencyMs: number;
+  readonly rejectedProposals?: number;
+}
+```
+
+### LexicalToolRouter
+
+Quelle: `packages/intelligence/src/semantic/lexical-router.ts:23`.
+
+```typescript
+export interface LexicalToolRouter {
+  route(query: string, topK?: number): SemanticRouteResult;
+}
+```
+
+### normalizeSemanticText
+
+Quelle: `packages/intelligence/src/semantic/lexical-router.ts:27`.
+
+```typescript
+export function normalizeSemanticText(input: string): string
+```
+
+### tokenizeSemanticText
+
+Quelle: `packages/intelligence/src/semantic/lexical-router.ts:40`.
+
+```typescript
+export function tokenizeSemanticText(input: string, synonymLookup: ReadonlyMap<string, string>): string[]
+```
+
+### createLexicalToolRouter
+
+Quelle: `packages/intelligence/src/semantic/lexical-router.ts:100`.
+
+```typescript
+export function createLexicalToolRouter(
+  tools: readonly AgentToolDescriptor[],
+  options: { profile?: CompiledRoutingProfile; now?: () => number } = {},
+): LexicalToolRouter
+```
+
+### RawSlmProposal
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:14`.
+
+```typescript
+export type RawSlmProposal = z.infer<typeof RawSlmProposalSchema>;
+```
+
+### SlmToolProposalAdapter
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:16`.
+
+```typescript
+export interface SlmToolProposalAdapter {
+  readonly id: string;
+  readonly source: Extract<SemanticRouteSource, 'built-in-ai' | 'webgpu-slm' | 'cloud'>;
+  isAvailable(): Promise<boolean> | boolean;
+  propose(request: {
+    readonly query: string;
+    readonly tools: readonly AgentToolDescriptor[];
+    readonly systemPrompt: string;
+    readonly signal: AbortSignal;
+  }): Promise<RawSlmProposal | null>;
+}
+```
+
+### BuiltInLanguageModelSession
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:29`.
+
+```typescript
+export interface BuiltInLanguageModelSession {
+  prompt(input: string, options?: { signal?: AbortSignal; responseConstraint?: Record<string, unknown> }): Promise<string>;
+  destroy?(): void;
+}
+```
+
+### BuiltInLanguageModelStatic
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:34`.
+
+```typescript
+export interface BuiltInLanguageModelStatic {
+  availability?(): Promise<string> | string;
+  create(options?: {
+    systemPrompt?: string;
+    initialPrompts?: ReadonlyArray<{ role: 'system' | 'user' | 'assistant'; content: string }>;
+  }): Promise<BuiltInLanguageModelSession>;
+}
+```
+
+### createChromeBuiltInAiAdapter
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:66`.
+
+```typescript
+export function createChromeBuiltInAiAdapter(options: {
+  languageModel?: BuiltInLanguageModelStatic | null;
+} = {}): SlmToolProposalAdapter
+```
+
+### createWebGpuSlmAdapter
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:116`.
+
+```typescript
+export function createWebGpuSlmAdapter(options: {
+  id?: string;
+  isAvailable?: () => Promise<boolean> | boolean;
+  workerInvoke: (request: {
+    query: string;
+    tools: ReadonlyArray<{ name: string; description: string; inputSchema: Record<string, unknown> }>;
+    systemPrompt: string;
+    signal: AbortSignal;
+  }) => Promise<unknown>;
+  fallbackInvoke?: (request: {
+    query: string;
+    tools: ReadonlyArray<{ name: string; description: string; inputSchema: Record<string, unknown> }>;
+    systemPrompt: string;
+    signal: AbortSignal;
+  }) => Promise<unknown>;
+  getFrameRate?: () => number;
+  minFps?: number;
+}): SlmToolProposalAdapter
+```
+
+### ProgressiveIntentRouter
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:214`.
+
+```typescript
+export interface ProgressiveIntentRouter {
+  route(query: string, topK?: number): Promise<SemanticRouteResult>;
+}
+```
+
+### createProgressiveIntentRouter
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:228`.
+
+```typescript
+export function createProgressiveIntentRouter(options: {
+  readonly tools: readonly AgentToolDescriptor[];
+  readonly profile?: CompiledRoutingProfile;
+  readonly lexical?: LexicalToolRouter;
+  readonly embedding?: EmbeddingToolRouter;
+  readonly builtInAi?: SlmToolProposalAdapter;
+  readonly webGpuSlm?: SlmToolProposalAdapter;
+  readonly cloudEscalation?: SlmToolProposalAdapter;
+  readonly allowCloudEscalation?: boolean;
+  readonly highConfidenceThreshold?: number;
+  readonly budgetMs?: number;
+  readonly now?: () => number;
+}): ProgressiveIntentRouter
+```
+
+### routeMatchToIntentCandidate
+
+Quelle: `packages/intelligence/src/semantic/slm-cascade.ts:352`.
+
+```typescript
+export function routeMatchToIntentCandidate(
+  match: SemanticRouteMatch,
+  at: number,
+  surfaceState?: string,
+): IntentCandidate
+```
+
+### createComparisonDetector
+
+Quelle: `packages/intelligence/src/signals/detectors.ts:22`.
+
+```typescript
+export function createComparisonDetector(
+  allowedTargetIds: readonly string[],
+  options: { windowMs?: number; topK?: number } = {},
+): SignalDetector
+```
+
+### createFilterThrashingDetector
+
+Quelle: `packages/intelligence/src/signals/detectors.ts:73`.
+
+```typescript
+export function createFilterThrashingDetector(
+  options: {
+    windowMs?: number;
+    maxEvents?: number;
+    minChanges?: number;
+    overloadThreshold?: number;
+  } = {},
+): SignalDetector
+```
+
+### createBacktrackFrictionDetector
+
+Quelle: `packages/intelligence/src/signals/detectors.ts:157`.
+
+```typescript
+export function createBacktrackFrictionDetector(
+  options: { windowMs?: number; maxEvents?: number; minEvents?: number } = {},
+): SignalDetector
+```
+
+### PointerTrajectoryDetector
+
+Quelle: `packages/intelligence/src/signals/detectors.ts:220`.
+
+```typescript
+export interface PointerTrajectoryDetector extends SignalDetector {
+  updateTargets(targets: readonly PointerTargetBounds[]): void;
+}
+```
+
+### createPointerTrajectoryDetector
+
+Quelle: `packages/intelligence/src/signals/detectors.ts:265`.
+
+```typescript
+export function createPointerTrajectoryDetector(
+  initialTargets: readonly PointerTargetBounds[],
+  options: {
+    horizonMs?: number;
+    sampleWindowMs?: number;
+    maxSamples?: number;
+    minSpeedPxPerMs?: number;
+    minAlignment?: number;
+    hitSlopPx?: number;
+    reducedData?: boolean;
+    touchDevice?: boolean;
+  } = {},
+): PointerTrajectoryDetector
+```
+
+### IntentSignalEngine
+
+Quelle: `packages/intelligence/src/signals/engine.ts:19`.
+
+```typescript
+export interface IntentSignalEngine {
+  observe(event: SignalObservationInput): readonly IntentCandidate[];
+  read(at: number): readonly IntentCandidate[];
+  getTrace(): readonly SignalTraceEntry[];
+  reset(): void;
+}
+```
+
+### createIntentSignalEngine
+
+Quelle: `packages/intelligence/src/signals/engine.ts:31`.
+
+```typescript
+export function createIntentSignalEngine(options: {
+  detectors: readonly SignalDetector[];
+  maxTraceEntries?: number;
+}): IntentSignalEngine
+```
+
+### SignalKind
+
+Quelle: `packages/intelligence/src/signals/types.ts:13`.
+
+```typescript
+export type SignalKind = z.infer<typeof SignalKindSchema>;
+```
+
+### PointerPoint
+
+Quelle: `packages/intelligence/src/signals/types.ts:19`.
+
+```typescript
+export type PointerPoint = z.infer<typeof PointerPointSchema>;
+```
+
+### SignalObservation
+
+Quelle: `packages/intelligence/src/signals/types.ts:30`.
+
+```typescript
+export type SignalObservation = z.infer<typeof SignalObservationSchema>;
+```
+
+### SignalObservationInput
+
+Quelle: `packages/intelligence/src/signals/types.ts:31`.
+
+```typescript
+export type SignalObservationInput = z.input<typeof SignalObservationSchema>;
+```
+
+### PointerTargetBounds
+
+Quelle: `packages/intelligence/src/signals/types.ts:40`.
+
+```typescript
+export type PointerTargetBounds = z.infer<typeof PointerTargetBoundsSchema>;
+```
+
+### IntentChannel
+
+Quelle: `packages/intelligence/src/signals/types.ts:43`.
+
+```typescript
+export type IntentChannel = z.infer<typeof IntentChannelSchema>;
+```
+
+### SuggestedBridgeAction
+
+Quelle: `packages/intelligence/src/signals/types.ts:45`.
+
+```typescript
+export interface SuggestedBridgeAction {
+  readonly componentId: string;
+  readonly actionId: string;
+  readonly parameters: Readonly<Record<string, unknown>>;
+}
+```
+
+### IntentCandidate
+
+Quelle: `packages/intelligence/src/signals/types.ts:51`.
+
+```typescript
+export interface IntentCandidate {
+  readonly schemaVersion: 1;
+  readonly detectorId: string;
+  readonly intent: string;
+  readonly channel: IntentChannel;
+  readonly targetIds: readonly string[];
+  readonly score: number;
+  readonly contextKey: string;
+  readonly explanation: string;
+  readonly evidenceCount: number;
+  readonly at: number;
+  readonly expiresAt: number | null;
+  readonly suggestedAction?: SuggestedBridgeAction;
+}
+```
+
+### SignalDetector
+
+Quelle: `packages/intelligence/src/signals/types.ts:66`.
+
+```typescript
+export interface SignalDetector {
+  readonly id: string;
+  observe(event: SignalObservation): IntentCandidate | null;
+  read(at: number): IntentCandidate | null;
+  reset(): void;
+}
+```
+
+### SignalTraceEntry
+
+Quelle: `packages/intelligence/src/signals/types.ts:73`.
+
+```typescript
+export interface SignalTraceEntry {
+  readonly at: number;
+  readonly kind: SignalKind;
+  readonly targetId?: string;
+  readonly surfaceState?: string;
+  readonly topIntent: string | null;
+  readonly topScore: number | null;
+}
+```
+
+### clampScore
+
+Quelle: `packages/intelligence/src/signals/types.ts:82`.
+
+```typescript
+export function clampScore(value: number): number
+```
+
+### buildContextKey
+
+Quelle: `packages/intelligence/src/signals/types.ts:89`.
+
+```typescript
+export function buildContextKey(intent: string, surfaceState?: string): string
 ```
 
 ### WorkspaceIntentVisit
@@ -3265,6 +4089,111 @@ Quelle: `packages/react/src/index.tsx:62`.
 
 ```typescript
 export function FluidSurface({ buildId, catalogFingerprint, fontUrl = DEFAULT_PRIMARY_FONT_URL, fallbackFontUrls, onMetrics, onControls, height, motionVersion, deviceLossToken = 0, backendMode = 'webgpu-first', resourceLedger, onError }: { buildId?:string; catalogFingerprint?: (locale: Locale) => string; fontUrl?: string; fallbackFontUrls?: readonly string[]; resourceLedger?: ResourceLedger; onError?: (error:Error)=>void; onMetrics?: (metrics: SurfaceMetrics) => void; onControls?: (controls: SurfacePlaybackControls | null) => void; height?: number; motionVersion?: 1 | 2; deviceLossToken?: number; backendMode?: BackendMode })
+```
+
+### IntentBridgeStep
+
+Quelle: `packages/react/src/intent.tsx:17`.
+
+```typescript
+export interface IntentBridgeStep {
+  readonly componentId: string;
+  readonly actionId: string;
+  readonly parameters: Record<string, unknown>;
+  readonly kind?: 'local' | 'external';
+}
+```
+
+### FluidIntentCue
+
+Quelle: `packages/react/src/intent.tsx:24`.
+
+```typescript
+export interface FluidIntentCue {
+  readonly candidate: IntentCandidate;
+  readonly gate: GateDecision;
+  readonly proposal: AgentProposal | null;
+  readonly alternatives?: readonly IntentCandidate[];
+}
+```
+
+### UseFluidIntentEngineOptions
+
+Quelle: `packages/react/src/intent.tsx:31`.
+
+```typescript
+export interface UseFluidIntentEngineOptions {
+  readonly runtime: FluidRuntime;
+  readonly engine: IntentSignalEngine;
+  readonly bandit: ContextualBanditGate;
+  readonly bridge?: FluidAgentBridge;
+  readonly scope?: AgentScope;
+  readonly getPolicy?: () => AgentPolicy | null;
+  readonly mapCandidateToStep?: (candidate: IntentCandidate) => IntentBridgeStep | null;
+  readonly onPrewarm?: (candidate: IntentCandidate) => void;
+  readonly undoWindowMs?: number;
+  readonly proposalTtlMs?: number;
+  readonly now?: () => number;
+}
+```
+
+### FluidIntentController
+
+Quelle: `packages/react/src/intent.tsx:45`.
+
+```typescript
+export interface FluidIntentController {
+  readonly cue: FluidIntentCue | null;
+  readonly lastDecision: GateDecision | null;
+  readonly userActive: boolean;
+  readonly observe: (event: SignalObservationInput) => Promise<GateDecision | null>;
+  readonly submitCommandCandidate: (
+    candidate: IntentCandidate,
+    alternatives?: readonly IntentCandidate[],
+  ) => Promise<GateDecision>;
+  readonly acceptCue: () => Promise<AgentExecution | AgentProposal | null>;
+  readonly dismissCue: () => void;
+  readonly notifyUndo: () => boolean;
+  readonly resetIntelligence: () => void;
+}
+```
+
+### isHostUserActive
+
+Quelle: `packages/react/src/intent.tsx:60`.
+
+```typescript
+export function isHostUserActive(interaction: InteractionSnapshot): boolean
+```
+
+### useFluidIntentEngine
+
+Quelle: `packages/react/src/intent.tsx:80`.
+
+```typescript
+export function useFluidIntentEngine(options: UseFluidIntentEngineOptions): FluidIntentController
+```
+
+### FluidIntentProvider
+
+Quelle: `packages/react/src/intent.tsx:291`.
+
+```typescript
+export function FluidIntentProvider({
+  controller,
+  children,
+}: {
+  controller: FluidIntentController;
+  children: ReactNode;
+})
+```
+
+### useFluidProactiveCue
+
+Quelle: `packages/react/src/intent.tsx:301`.
+
+```typescript
+export function useFluidProactiveCue(): FluidIntentController
 ```
 
 ### AuthoringDataScope

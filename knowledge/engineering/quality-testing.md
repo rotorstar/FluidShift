@@ -3,9 +3,9 @@ type: "Quality Reference"
 title: "Qualitätsmodell und Teststrategie"
 description: "Logik, Semantik, Pixel, Bewegung und AI werden mit getrennten Nachweisen bewertet."
 audience: "engineering"
-tags: ["fluidkit", "quality-testing"]
+tags: ["fluidshift", "quality-testing"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-13T12:34:16Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-13T12:34:16Z"}
 stale_after: "2026-12-04T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

@@ -3,9 +3,9 @@ type: "Architecture"
 title: "M9: Flow Explorer, Vergleich und Workspace-Atlas"
 description: "Ausführbare lokale Abläufe, Dependency-Vergleich und proportionale Workspace-Projektionen aus tatsächlichen Daten."
 audience: "engineering"
-tags: ["fluidkit", "flows", "mermaid", "workspace", "m9"]
+tags: ["fluidshift", "flows", "mermaid", "workspace", "m9"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-14T06:01:32Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-14T06:01:32Z"}
 stale_after: "2026-12-14T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

@@ -1,4 +1,4 @@
-# FluidKit-Pro v2.5: Komponentenverhalten, Fluid-Darstellung und kontrolliertes UI-Authoring
+# FluidShift v2.5: Komponentenverhalten, Fluid-Darstellung und kontrolliertes UI-Authoring
 
 **Recherche-Stichtag: 31. Oktober 2026. Prüfung durchgeführt am 1. November 2026.**
 
@@ -64,7 +64,7 @@ bleiben unverändert; ein Live-Ergebnis ersetzt die offenen Produktgates nicht.
 
 ### 1.1 Relevante Erkenntnisse
 
-| Thema | Rechercheergebnis | Konsequenz für FluidKit-Pro |
+| Thema | Rechercheergebnis | Konsequenz für FluidShift |
 |---|---|---|
 | Backend transparent wählen | Three.js’ `WebGPURenderer` bevorzugt WebGPU und unterstützt WebGL2 als Fallback. | Öffentliche Renderer-/Backend-Bausteine verwenden; WebGPU zuerst versuchen und das tatsächlich aktive Backend nach Initialisierung ausweisen. Fallback und Diagnosemodus sichtbar kennzeichnen. Quelle: [Three.js r187](https://github.com/mrdoob/three.js/blob/r187/src/renderers/webgpu/WebGPURenderer.js). |
 | GPU-Lebenszyklus | Adapterverfügbarkeit, Geräteverlust, Ressourcen und optionale Features müssen explizit behandelt werden. Browsername allein reicht nicht. | Capability-Prüfung, nachvollziehbare Startfehler, Wiederherstellung aus CPU-seitigem Zustand und vollständiges Disposal. Quelle: [WebGPU-Spezifikation](https://www.w3.org/TR/webgpu/). |
@@ -85,9 +85,9 @@ bleiben unverändert; ein Live-Ergebnis ersetzt die offenen Produktgates nicht.
 
 ### 1.2 Versions- und Kompatibilitätsmatrix
 
-Die Ist-Versionen stammen aus den Lockfiles, nicht aus den zahlreichen `latest`-Angaben in FluidKit-Pro.
+Die Ist-Versionen stammen aus den Lockfiles, nicht aus den zahlreichen `latest`-Angaben in FluidShift.
 
-| Technologie | FluidKit-Pro | FluidUI | Zielbasis aus der Recherche |
+| Technologie | FluidShift | FluidUI | Zielbasis aus der Recherche |
 |---|---:|---:|---|
 | Next.js | 15.3.3 | 15.5.3 | 16.4.3 für Studio und Referenzintegration |
 | React | 19.1.0 | 19.1.1 | Zunächst 19.2.9 wegen Glyph-Peer-Kompatibilität |
@@ -189,9 +189,9 @@ Workspace: Tabelle → numerische Sortierung → Karten → Moduldetail → begr
 
 **Die kombinierte Kernvision ist umsetzbar. Die vorhandenen Projekte bilden dafür jedoch keine nachgewiesen produktionsfähige Grundlage.**
 
-FluidKit-Pro und FluidUI sind unterschiedliche, ergänzbare Modelle:
+FluidShift und FluidUI sind unterschiedliche, ergänzbare Modelle:
 
-| Ebene | FluidKit-Pro | FluidUI |
+| Ebene | FluidShift | FluidUI |
 |---|---|---|
 | Hauptidee | Komponenten verändern ihre visuelle Form | Oberfläche antizipiert Absichten und passt Varianten an |
 | Zentrale Abstraktion | Mesh, geometrischer Zustand, Morphing | Intent, Persona, Variante, Zielgewicht |
@@ -200,7 +200,7 @@ FluidKit-Pro und FluidUI sind unterschiedliche, ergänzbare Modelle:
 | Größte Lücke | Konsistenter UI-, Eingabe- und Zustandsunterbau | Reale Vorhersage-, Daten- und Lernpipeline |
 | Übernahmewert | Produktidee, Komponentenfamilien, Steuerungsmodi | Intent-/Preload-Konzept, Guardrails, Experiment- und Lernvision |
 
-**FluidUI ist kein vollständiger Vorgänger, dessen Funktionen lediglich portiert werden müssen.** Seine prädiktive Ebene fehlt FluidKit-Pro weitgehend; zugleich fehlt FluidUI die angestrebte GPU- und Morphing-Runtime.
+**FluidUI ist kein vollständiger Vorgänger, dessen Funktionen lediglich portiert werden müssen.** Seine prädiktive Ebene fehlt FluidShift weitgehend; zugleich fehlt FluidUI die angestrebte GPU- und Morphing-Runtime.
 
 ### 2.2 Belegte Befunde
 
@@ -220,7 +220,7 @@ FluidKit-Pro und FluidUI sind unterschiedliche, ergänzbare Modelle:
 | Schutzmaßnahmen sind überwiegend beschrieben | Der Chat-Endpunkt übernimmt Requestdaten ohne vollständigen Laufzeitvertrag; zentrale Budgetierung, serverseitiges Rate-Limiting und belastbare Deadline-Steuerung sind nicht umgesetzt. |
 | URL-Flows fehlen als Architekturvertrag | Es gibt Seitenrouten, aber keine systematische Zuordnung zwischen fachlichem Zustand, Deep Links, Zurück/Vorwärts und laufenden Transformationen. |
 
-Beim Audit der ursprünglichen Prototypen konnten deren Tests nicht ausgeführt werden: In FluidKit-Pro fehlten installierte Abhängigkeiten; im FluidUI-Ordner fehlten die benötigten TypeScript-/Jest-Dateien trotz vorhandenem `node_modules`-Verzeichnis. Für diese Ausgangsstände wurden **keine erfolgreichen Builds, GPU-Messungen oder Live-KI-Tests nachgewiesen**. Der neue M1-Workspace besitzt inzwischen bestandene Typecheck-, Lint-, Test- und Build-Prüfungen sowie eine Browserdemonstration; der aktuelle Nachweis steht im [M1-Bericht](milestones/m1.md). Das ersetzt keine vollständige Produktionsabnahme oder GPU-Benchmarkserie.
+Beim Audit der ursprünglichen Prototypen konnten deren Tests nicht ausgeführt werden: In FluidShift fehlten installierte Abhängigkeiten; im FluidUI-Ordner fehlten die benötigten TypeScript-/Jest-Dateien trotz vorhandenem `node_modules`-Verzeichnis. Für diese Ausgangsstände wurden **keine erfolgreichen Builds, GPU-Messungen oder Live-KI-Tests nachgewiesen**. Der neue M1-Workspace besitzt inzwischen bestandene Typecheck-, Lint-, Test- und Build-Prüfungen sowie eine Browserdemonstration; der aktuelle Nachweis steht im [M1-Bericht](milestones/m1.md). Das ersetzt keine vollständige Produktionsabnahme oder GPU-Benchmarkserie.
 
 ### 2.3 Gegenwärtiger Flow und seine Bruchstellen
 

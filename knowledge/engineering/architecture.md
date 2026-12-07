@@ -3,9 +3,9 @@ type: "Architecture"
 title: "Architektur und Paketgrenzen"
 description: "Verantwortlichkeiten, Abhängigkeiten und Grenzen zwischen Runtime, Host und Studio."
 audience: "engineering"
-tags: ["fluidkit", "architecture"]
+tags: ["fluidshift", "architecture"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

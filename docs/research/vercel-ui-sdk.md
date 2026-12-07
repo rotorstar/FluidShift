@@ -1,10 +1,10 @@
-# Vercel UI SDK: Verhaltensbausteine für FluidKit
+# Vercel UI SDK: Verhaltensbausteine für FluidShift
 
 **Recherche: 13. November 2026. Status: geprüfte Empfehlung, keine implementierte SDK-Integration.**
 
 ## Ergebnis
 
-FluidKit sollte die Idee einer frei komponierbaren Verhaltensbibliothek konsequent übernehmen. Der größte Gewinn liegt in einer besseren Definition von Komponenten, Interaktion und Semantik. Ein Agent kann dann neue Oberflächen aus geprüften Fähigkeiten zusammensetzen, während unsere Runtime Daten, Eingabe, Darstellung und Übergänge konsistent hält.
+FluidShift sollte die Idee einer frei komponierbaren Verhaltensbibliothek konsequent übernehmen. Der größte Gewinn liegt in einer besseren Definition von Komponenten, Interaktion und Semantik. Ein Agent kann dann neue Oberflächen aus geprüften Fähigkeiten zusammensetzen, während unsere Runtime Daten, Eingabe, Darstellung und Übergänge konsistent hält.
 
 Empfohlen wird ein **grundlegender Refactor der Component-/Behavior-/Layout-Verträge**, ergänzt um gezielt qualifizierte öffentliche UI-SDK-Bausteine. Eine direkte Nutzung ist im DOM-Studio plausibel; für GPU-Komponenten kommen zuerst weniger DOM-gebundene Selection-/Typeahead-Funktionen infrage. Das gesamte SDK ist kein nachgewiesener WebGPU-Unterbau.
 

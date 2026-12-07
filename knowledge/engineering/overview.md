@@ -3,16 +3,16 @@ type: "Product Model"
 title: "Produktmodell und dokumentierter Stand"
 description: "Vision, Alpha-Implementierung und nachgewiesener Umfang des Frameworks."
 audience: "engineering"
-tags: ["fluidkit", "overview"]
+tags: ["fluidshift", "overview"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
 stale_after: "2026-12-03T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---
 
 # Produktmodell
 
-FluidKit ist ein Entwickler-Framework für zustandsabhängige GPU-Oberflächen. Ein
+FluidShift ist ein Entwickler-Framework für zustandsabhängige GPU-Oberflächen. Ein
 fachlicher Zustand wird als Szene projiziert. Dieselben Modulidentitäten können
 als Tabelle, Karten, Dependency Map oder Detail erscheinen. Eine atomare Änderung
 legt das fachliche Ergebnis fest; eine anschließende Animation stellt den Weg dar.
@@ -33,10 +33,10 @@ Wechsel nachvollziehbar machen; zusätzliche Werkzeuge werden bei Bedarf entfalt
 [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/)
 liefern dafür Grundlagen. Studien zu
 [animierten Datenvisualisierungen](https://idl.uw.edu/papers/animated-transitions)
-stützen geeignete Übergänge in ihrem untersuchten Scope. FluidKit-eigene
+stützen geeignete Übergänge in ihrem untersuchten Scope. FluidShift-eigene
 Zeit-/Fehler-/Lernvorteile bleiben zu messen.
 
-FluidKit kann eine Oberfläche an einen neuen Arbeitsschritt anpassen. Im Workspace liefert dafür auch Verhalten einen Hinweis: Wer dieselben zwei Module wiederholt öffnet, könnte sie vergleichen wollen. Nach ausdrücklicher Aktivierung bietet die lokale Assistenz einen gemeinsamen Vergleich an. Mit der Annahme bleiben beide Modulidentitäten erhalten, während sich die Oberfläche für die neue Aufgabe verwandelt. Die Einzelheiten stehen unter [Workspace-Case](workspace-case.md).
+FluidShift kann eine Oberfläche an einen neuen Arbeitsschritt anpassen. Im Workspace liefert dafür auch Verhalten einen Hinweis: Wer dieselben zwei Module wiederholt öffnet, könnte sie vergleichen wollen. Nach ausdrücklicher Aktivierung bietet die lokale Assistenz einen gemeinsamen Vergleich an. Mit der Annahme bleiben beide Modulidentitäten erhalten, während sich die Oberfläche für die neue Aufgabe verwandelt. Die Einzelheiten stehen unter [Workspace-Case](workspace-case.md).
 
 Die vollständige Einordnung steht in [Warum Fluid UI?](why-fluid.md): Nutzen,
 Usability, Grafiktechnik, Zukunftsperspektive und bewusste Grenzen.

@@ -3,9 +3,9 @@ type: "Architecture Reference"
 title: "Gemeinsame Appearance-Projektion"
 description: "Versionierte Theme-Präferenzen, rollenbasierte Farben, Kontrast und Replay-Provenienz."
 audience: "engineering"
-tags: ["fluidkit", "theme", "contracts", "react"]
+tags: ["fluidshift", "theme", "contracts", "react"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-14T05:54:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-14T05:54:00Z"}
 stale_after: "2026-12-14T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

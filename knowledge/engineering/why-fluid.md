@@ -3,20 +3,20 @@ type: "Design Rationale"
 title: "Warum Fluid UI? Nutzen, Usability und Eignung"
 description: "Vollständige Nutzenargumentation, Primärquellen, GPU-Hebel, Zukunftsoptionen und konstruktive Grenzen."
 audience: "engineering"
-tags: ["fluidkit", "usability", "rationale", "webgpu"]
+tags: ["fluidshift", "usability", "rationale", "webgpu"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Produktstand und Forschung im Quellinventar"}, {"id": "transitions", "resource": "https://idl.uw.edu/papers/animated-transitions", "title": "Heer und Robertson: Animated Transitions in Statistical Data Graphics"}]
 ---
 
 # Warum eine fließende, GPU-gezeichnete Arbeitsoberfläche?
 
-Recherche: **2. November 2026**. Produktbezug: FluidKit Pro Alpha 0.2.0.
+Recherche: **2. November 2026**. Produktbezug: FluidShift Alpha 0.2.0.
 Installiert: Three.js 0.187.0. Keine Abhängigkeit wurde für diese Textarbeit
 aktualisiert. Aktuelle Primärquellen und vorhandene Verträge wurden gemeinsam
 geprüft. Die Grundlagenforschung zur Wahrnehmung ist älter und wird als solche
-benannt; sie bleibt relevant, ohne eine eigene FluidKit-Nutzerstudie zu ersetzen.
+benannt; sie bleibt relevant, ohne eine eigene FluidShift-Nutzerstudie zu ersetzen.
 Der offizielle [npm-`latest`-Tag](https://registry.npmjs.org/three/latest) zeigt zum
 Recherchezeitpunkt ebenfalls Three.js 0.187.0; daraus entsteht kein Upgradeauftrag.
 
@@ -31,14 +31,14 @@ Das Nutzungsmodell funktioniert grundsätzlich auch mit anderen Renderern. Sein
 Wert entsteht aus Identitäten, Informationsarchitektur, Kontrolle und gutem Timing.
 Eine eigene GPU-Szene ist besonders interessant, wenn solche Ansichten eng mit
 komplexer Grafik, gemeinsam choreografierter Bewegung oder Simulation verbunden sind.
-Für FluidKit ist diese Eignung eine begründete Architekturentscheidung; eine
+Für FluidShift ist diese Eignung eine begründete Architekturentscheidung; eine
 allgemeine Überlegenheit gegenüber DOM-UIs wurde nicht gemessen.
 
 Die Darstellung verbindet Usability-Begründung, technische Hebel, konstruktive
 Grenzen und getrennte Zukunftsoptionen. Das [Qualitätsmodell](quality-testing.md)
 trennt fachliche, visuelle, semantische und menschliche Nachweise.
 
-## Usability: Evidenz und Übertragung auf FluidKit
+## Usability: Evidenz und Übertragung auf FluidShift
 
 | Prinzip | Primärbeleg | Unsere Ableitung und Grenze |
 |---|---|---|
@@ -70,7 +70,7 @@ keinen erfolgreichen Arbeitsablauf.
 **WebGPU** spezifiziert Rendering und allgemeine GPU-Berechnung. Für gleichartige
 parallele Aufgaben und komplexe Effekte bietet es passende Ausführungswege. Render
 Bundles ermöglichen wiederverwendbare Renderbefehle und können CPU-Submission
-reduzieren. Das ist ein Optimierungshebel, kein belegter FluidKit-Speedup.
+reduzieren. Das ist ein Optimierungshebel, kein belegter FluidShift-Speedup.
 [Spezifikation](https://www.w3.org/TR/webgpu/),
 [Chrome-Team: Fähigkeiten und Ökosystem](https://web.dev/blog/webgpu-supported-major-browsers).
 

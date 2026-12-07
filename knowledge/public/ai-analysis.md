@@ -3,9 +3,9 @@ type: "Procedure"
 title: "AI-Designanalyse verwenden"
 description: "Ausgewählte Bilder bewusst freigeben, Kritik bewerten und nachvollziehbar exportieren."
 audience: "public"
-tags: ["fluidkit", "ai-analysis"]
+tags: ["fluidshift", "ai-analysis"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T09:48:11.652313Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T09:48:11.652313Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

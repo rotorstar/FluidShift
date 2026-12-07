@@ -84,7 +84,7 @@ für die Diskussion, noch keine Implementierungsfreigabe.
 | Qualifikation · M10-06 | Kurzes subjektives Anhören **55** | Ausschließlich digitale Signaltests **77** | Signaltests, Lifecycle, Hörreview und lastgeprüfte Live-Messung **92** |
 | Dokumentation · M10-07 | README-Ergänzung allein **60** | Separates Audiohandbuch **75** | Gemeinsame Feature-/AC-Matrix und beide OKF mit datierten Nachweisen **97** |
 
-**Technischer Gewinner:** ein kleines optionales `@fluidkit/audio` über der
+**Technischer Gewinner:** ein kleines optionales `@fluidshift/audio` über der
 Web Audio API. Eigene kontrollierte Syntheserezepte und kuratierte kurze Samples
 nutzen denselben Cue-Vertrag. Buffer werden vor ihrer geplanten Nutzung geladen
 oder vorbereitet. Kein zusätzlicher musikalischer Transport, kein GPU-Audio-DSP,

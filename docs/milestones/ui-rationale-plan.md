@@ -1,4 +1,4 @@
-# Nutzenargumentation für FluidKit
+# Nutzenargumentation für FluidShift
 
 Recherche und Planung: 2. November 2026. Auftrag: den Sinn einer fließenden,
 zustandsabhängigen UI erklären und die technischen Möglichkeiten von WebGPU und
@@ -20,7 +20,7 @@ und zukünftige Möglichkeiten werden ausdrücklich unterschieden.
 - U01 Research: Primärquellen zu Objektkontinuität, dosierter Komplexität,
   GPU-Rendering/Compute, Three.js, Browserstand, SEO, Semantik und Extraktion prüfen.
   AC: jede wichtige externe Behauptung hat eine konkrete Quelle und eine Scopegrenze;
-  allgemeine Visualisierungsforschung wird nicht als eigener FluidKit-Erfolg ausgegeben.
+  allgemeine Visualisierungsforschung wird nicht als eigener FluidShift-Erfolg ausgegeben.
 - U02 README: Nutzergewinn vor Technologie beschreiben, passende Aufgaben und Beispiele
   nennen; GPU-Freiheiten und Three.js verständlich erklären. AC: lesbare Benefits,
   konstruktive Grenzen, datierter Browserstand und sichtbarer Recherchelink.

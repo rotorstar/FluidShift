@@ -3,9 +3,9 @@ type: "Troubleshooting"
 title: "Probleme beheben"
 description: "GPU-, URL-, Aufnahme-, Replay- und AI-Meldungen nachvollziehbar bearbeiten."
 audience: "public"
-tags: ["fluidkit", "troubleshooting"]
+tags: ["fluidshift", "troubleshooting"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T09:48:11.651994Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T09:48:11.651994Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

@@ -3,9 +3,9 @@ type: "GPU Reference"
 title: "TypeGPU und Shader-Pfad"
 description: "Qualifizierter SDF-Shader und begrenzter Compute-Readback-Nachweis."
 audience: "engineering"
-tags: ["fluidkit", "gpu-kernels"]
+tags: ["fluidshift", "gpu-kernels"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-03T22:11:49.933Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-03T22:11:49.933Z"}
 stale_after: "2026-12-03T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

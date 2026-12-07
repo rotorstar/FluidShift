@@ -3,9 +3,9 @@ type: "Procedure"
 title: "Effekte wählen und einstellen"
 description: "Sechs Übergänge wählen, Parameter bewusst übernehmen und die neue Effektvorführung bedienen."
 audience: "public"
-tags: ["fluidkit", "effects"]
+tags: ["fluidshift", "effects"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
 stale_after: "2026-12-03T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

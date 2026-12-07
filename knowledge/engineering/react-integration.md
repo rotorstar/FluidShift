@@ -3,9 +3,9 @@ type: "Integration Guide"
 title: "React-Integration"
 description: "Provider, Abonnements, Surface-Aufbau und native Semantikbrücke."
 audience: "engineering"
-tags: ["fluidkit", "react-integration"]
+tags: ["fluidshift", "react-integration"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-13T13:20:40Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-13T13:20:40Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

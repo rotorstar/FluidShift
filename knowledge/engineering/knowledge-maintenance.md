@@ -3,9 +3,9 @@ type: "Knowledge Playbook"
 title: "Knowledgepflege und kontrolliertes Kontextlernen"
 description: "Quellenbindung, Freshness, Feedback und Review nach dem OKF-Prinzip."
 audience: "engineering"
-tags: ["fluidkit", "knowledge-maintenance"]
+tags: ["fluidshift", "knowledge-maintenance"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T10:25:24.633983Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T10:25:24.633983Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}, {"id": "okf", "resource": "https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/62432a095456147ee71e70ac6e4dc0d2dea3ac30/okf/SPEC.md", "title": "OKF v0.2, angefragte Spezifikation"}, {"id": "catalog", "resource": "https://cloud.google.com/blog/products/data-analytics/knowledge-catalog-self-learning-context-enrichment-for-ai-agents?hl=en", "title": "Google Knowledge Catalog: Context Enrichment, Preview"}]
 ---
@@ -20,7 +20,7 @@ eigene Bilder und Fakten; sie benötigt keine Engineering-Dateien.[^implementati
 Die angefragte Google-Spezifikation und ihre heutige kanonische Kopie wurden am
 2. November 2026 identisch gehasht. Die genauen Revisionen stehen in
 `assets/okf-reference.json`. OKF-Konformität bleibt minimal; Titel, Quellenbindung,
-Bildabdeckung und Audiencegrenzen sind zusätzliche FluidKit-Qualitätsregeln.
+Bildabdeckung und Audiencegrenzen sind zusätzliche FluidShift-Qualitätsregeln.
 
 ```mermaid
 flowchart TD
@@ -43,7 +43,7 @@ flowchart TD
    Die maschinelle API-/Schema-Referenz wird aus dem Code erzeugt.
 3. Nutzeranleitungen gegen tatsächliche UI-Bezeichnungen prüfen; bei visuellen
    Änderungen neue Bilder mit Route, Build, Zeitpunkt und Viewport aufnehmen.
-4. `knowledge:check` ausführen. Link-/Bild-/Quellenfehler sind FluidKit-Qualitäts-
+4. `knowledge:check` ausführen. Link-/Bild-/Quellenfehler sind FluidShift-Qualitäts-
    fehler, nicht automatisch allgemeine OKF-Formatfehler.
 5. Nach bewusster Quellenreview `knowledge:sync`, prüfen, bauen und exportieren.
    Human-Verifikation wird nur nach tatsächlicher menschlicher Freigabe eingetragen.
@@ -55,11 +55,11 @@ Human-Verifikation bedeutet nicht, dass die Markdown-Dateien unlesbar sind.
 `stale_after` ist ein Zeitpunkt mit expliziter Zeitzone, kein relativer TTL-Wert.
 
 Der Knowledge-Catalog-Artikel dient als methodische Referenz für Gap-Erkennung,
-zielgruppengerechten Kontext und prüfbare Änderungsvorschläge. FluidKit hat dadurch
+zielgruppengerechten Kontext und prüfbare Änderungsvorschläge. FluidShift hat dadurch
 weder Google-Cloud-Katalogdienste noch ein selbstlernendes Knowledge-Publishing
 implementiert. Ein solches AI-Enrichment würde weiterhin Vercel AI SDK, getrennte
 Rechte, Redaktion und eigene Evaluation benötigen. Anbieterbenchmarks werden
-nicht auf FluidKit übertragen.[^catalog]
+nicht auf FluidShift übertragen.[^catalog]
 
 Der normative Formatvertrag stammt aus der gebundenen OKF-v0.2-Spezifikation.[^okf]
 

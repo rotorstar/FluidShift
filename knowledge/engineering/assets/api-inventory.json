@@ -2516,6 +2516,54 @@
       "kind": "FunctionDeclaration"
     },
     {
+      "name": "WebMcpToolAnnotations",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 6,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "WebMcpToolDefinition",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 12,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "WebMcpRegisterToolOptions",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 21,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "WebMcpModelContext",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 25,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "WebMcpDocumentLike",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 29,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "FluidWebMcpHandle",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 33,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "RegisterFluidWebMcpOptions",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 45,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "registerFluidWebMcpTools",
+      "path": "packages/core/src/webmcp.ts",
+      "line": 92,
+      "kind": "FunctionDeclaration"
+    },
+    {
       "name": "EFFECT_LIBRARY",
       "path": "packages/effects/src/index.ts",
       "line": 7,
@@ -2816,6 +2864,108 @@
       "kind": "const"
     },
     {
+      "name": "ContextualBanditOptions",
+      "path": "packages/intelligence/src/bandit/contextual-bandit.ts",
+      "line": 30,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "ContextualBanditGate",
+      "path": "packages/intelligence/src/bandit/contextual-bandit.ts",
+      "line": 78,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "createContextualBanditGate",
+      "path": "packages/intelligence/src/bandit/contextual-bandit.ts",
+      "line": 93,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "KeyValueStoreLike",
+      "path": "packages/intelligence/src/bandit/storage.ts",
+      "line": 3,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "createLocalIntentGateStorage",
+      "path": "packages/intelligence/src/bandit/storage.ts",
+      "line": 14,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createMemoryIntentGateStorage",
+      "path": "packages/intelligence/src/bandit/storage.ts",
+      "line": 63,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "InterventionLevelSchema",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 4,
+      "kind": "const"
+    },
+    {
+      "name": "InterventionLevel",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 12,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "IntentFeedbackOutcomeSchema",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 14,
+      "kind": "const"
+    },
+    {
+      "name": "IntentFeedbackOutcome",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 20,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "BanditArmStateSchema",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 22,
+      "kind": "const"
+    },
+    {
+      "name": "BanditArmState",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 29,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "BanditPersistedStateSchema",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 31,
+      "kind": "const"
+    },
+    {
+      "name": "BanditPersistedState",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 36,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "GateContext",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 38,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "GateDecision",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 46,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "IntentGateStorage",
+      "path": "packages/intelligence/src/bandit/types.ts",
+      "line": 65,
+      "kind": "InterfaceDeclaration"
+    },
+    {
       "name": "DecisionProvider",
       "path": "packages/intelligence/src/index.ts",
       "line": 6,
@@ -2843,6 +2993,294 @@
       "name": "createComparisonIntentRecognizer",
       "path": "packages/intelligence/src/recognizer.ts",
       "line": 33,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "CompiledRoutingProfileSchema",
+      "path": "packages/intelligence/src/semantic/compiled-routing-profile.ts",
+      "line": 3,
+      "kind": "const"
+    },
+    {
+      "name": "CompiledRoutingProfile",
+      "path": "packages/intelligence/src/semantic/compiled-routing-profile.ts",
+      "line": 16,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "DEFAULT_ROUTING_PROFILE",
+      "path": "packages/intelligence/src/semantic/compiled-routing-profile.ts",
+      "line": 23,
+      "kind": "const"
+    },
+    {
+      "name": "StaticEmbeddingProvider",
+      "path": "packages/intelligence/src/semantic/embedding-router.ts",
+      "line": 6,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "EmbeddingToolRouter",
+      "path": "packages/intelligence/src/semantic/embedding-router.ts",
+      "line": 11,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "cosineSimilarity",
+      "path": "packages/intelligence/src/semantic/embedding-router.ts",
+      "line": 28,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createModel2VecStaticProvider",
+      "path": "packages/intelligence/src/semantic/embedding-router.ts",
+      "line": 50,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createEmbeddingToolRouter",
+      "path": "packages/intelligence/src/semantic/embedding-router.ts",
+      "line": 89,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "SemanticRouteSource",
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "line": 5,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "SemanticRouteMatch",
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "line": 7,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "SemanticRouteResult",
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "line": 15,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "LexicalToolRouter",
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "line": 23,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "normalizeSemanticText",
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "line": 27,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "tokenizeSemanticText",
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "line": 40,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createLexicalToolRouter",
+      "path": "packages/intelligence/src/semantic/lexical-router.ts",
+      "line": 100,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "RawSlmProposal",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 14,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "SlmToolProposalAdapter",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 16,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "BuiltInLanguageModelSession",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 29,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "BuiltInLanguageModelStatic",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 34,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "createChromeBuiltInAiAdapter",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 66,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createWebGpuSlmAdapter",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 116,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "ProgressiveIntentRouter",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 214,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "createProgressiveIntentRouter",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 228,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "routeMatchToIntentCandidate",
+      "path": "packages/intelligence/src/semantic/slm-cascade.ts",
+      "line": 352,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createComparisonDetector",
+      "path": "packages/intelligence/src/signals/detectors.ts",
+      "line": 22,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createFilterThrashingDetector",
+      "path": "packages/intelligence/src/signals/detectors.ts",
+      "line": 73,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "createBacktrackFrictionDetector",
+      "path": "packages/intelligence/src/signals/detectors.ts",
+      "line": 157,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "PointerTrajectoryDetector",
+      "path": "packages/intelligence/src/signals/detectors.ts",
+      "line": 220,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "createPointerTrajectoryDetector",
+      "path": "packages/intelligence/src/signals/detectors.ts",
+      "line": 265,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "IntentSignalEngine",
+      "path": "packages/intelligence/src/signals/engine.ts",
+      "line": 19,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "createIntentSignalEngine",
+      "path": "packages/intelligence/src/signals/engine.ts",
+      "line": 31,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "SignalKindSchema",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 4,
+      "kind": "const"
+    },
+    {
+      "name": "SignalKind",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 13,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "PointerPointSchema",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 15,
+      "kind": "const"
+    },
+    {
+      "name": "PointerPoint",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 19,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "SignalObservationSchema",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 21,
+      "kind": "const"
+    },
+    {
+      "name": "SignalObservation",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 30,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "SignalObservationInput",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 31,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "PointerTargetBoundsSchema",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 33,
+      "kind": "const"
+    },
+    {
+      "name": "PointerTargetBounds",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 40,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "IntentChannelSchema",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 42,
+      "kind": "const"
+    },
+    {
+      "name": "IntentChannel",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 43,
+      "kind": "TypeAliasDeclaration"
+    },
+    {
+      "name": "SuggestedBridgeAction",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 45,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "IntentCandidate",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 51,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "SignalDetector",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 66,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "SignalTraceEntry",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 73,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "clampScore",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 82,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "buildContextKey",
+      "path": "packages/intelligence/src/signals/types.ts",
+      "line": 89,
       "kind": "FunctionDeclaration"
     },
     {
@@ -2951,6 +3389,54 @@
       "name": "FluidSurface",
       "path": "packages/react/src/index.tsx",
       "line": 62,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "IntentBridgeStep",
+      "path": "packages/react/src/intent.tsx",
+      "line": 17,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "FluidIntentCue",
+      "path": "packages/react/src/intent.tsx",
+      "line": 24,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "UseFluidIntentEngineOptions",
+      "path": "packages/react/src/intent.tsx",
+      "line": 31,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "FluidIntentController",
+      "path": "packages/react/src/intent.tsx",
+      "line": 45,
+      "kind": "InterfaceDeclaration"
+    },
+    {
+      "name": "isHostUserActive",
+      "path": "packages/react/src/intent.tsx",
+      "line": 60,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "useFluidIntentEngine",
+      "path": "packages/react/src/intent.tsx",
+      "line": 80,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "FluidIntentProvider",
+      "path": "packages/react/src/intent.tsx",
+      "line": 291,
+      "kind": "FunctionDeclaration"
+    },
+    {
+      "name": "useFluidProactiveCue",
+      "path": "packages/react/src/intent.tsx",
+      "line": 301,
       "kind": "FunctionDeclaration"
     },
     {

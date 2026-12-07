@@ -3,9 +3,9 @@ type: "Glossary"
 title: "Begriffe kurz erklärt"
 description: "Die wichtigsten Wörter im Studio ohne Implementierungswissen verstehen."
 audience: "public"
-tags: ["fluidkit", "glossary"]
+tags: ["fluidshift", "glossary"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T09:48:11.652665Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T09:48:11.652665Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

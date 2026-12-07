@@ -3,9 +3,9 @@ type: "Case Reference"
 title: "Echter Workspace-Case"
 description: "Manifeste, Quellstatistiken, Projektionen und stabile Identitäten."
 audience: "engineering"
-tags: ["fluidkit", "workspace-case"]
+tags: ["fluidshift", "workspace-case"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-23T10:37:01Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

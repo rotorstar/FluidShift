@@ -3,9 +3,9 @@ type: "User Guide"
 title: "Start und Orientierung"
 description: "Fluid Studio öffnen, den GPU-Status erkennen und die passenden Arbeitsbereiche finden."
 audience: "public"
-tags: ["fluidkit", "start"]
+tags: ["fluidshift", "start"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
 stale_after: "2026-12-04T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

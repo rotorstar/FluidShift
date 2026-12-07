@@ -1,4 +1,4 @@
-# TypeGPU für FluidKit Pro
+# TypeGPU für FluidShift
 
 Recherche: 1. November 2026. Veröffentlichungen bis 31. Oktober 2026 wurden anhand
 von npm-Paketmetadaten und offiziellen Quellen geprüft. Ergebnis: TypeGPU ist für

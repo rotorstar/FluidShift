@@ -3,9 +3,9 @@ type: "Contract Reference"
 title: "Verträge und Invarianten"
 description: "Serialisierbare Modelle, Validierungsgrenzen und abgeleitete Types."
 audience: "engineering"
-tags: ["fluidkit", "contracts"]
+tags: ["fluidshift", "contracts"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---
@@ -43,7 +43,7 @@ flowchart LR
 Schemas mit `strictObject` erlauben keine unbekannten Payloadfelder. Das ist ein
 Produktvertrag und darf nicht auf OKF übertragen werden: OKF erlaubt unbekannte
 Konzepttypen und Metadaten. Die Knowledge-Prüfung trennt deshalb allgemeine
-OKF-Konformität und FluidKit-eigene Qualitätsregeln.
+OKF-Konformität und FluidShift-eigene Qualitätsregeln.
 
 Fachstate darf nur JSON-kompatible Werte enthalten. GPUDevice, Mesh, DOM-Elemente,
 Providerclients und AbortController sind Adapter-/Lebenszyklusobjekte. Persistente

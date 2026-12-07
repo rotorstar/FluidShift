@@ -8,8 +8,8 @@ tags:
   - generated
 status: draft
 generated:
-  by: process:fluidkit-knowledge-sync
-  at: 2026-12-07T09:12:47.000Z
+  by: process:fluidshift-knowledge-sync
+  at: 2026-12-07T10:10:13.000Z
 stale_after: 2026-12-02T00:00:00Z
 sources:
   - id: implementation
@@ -2494,6 +2494,144 @@ LocaleContextSchema = z.strictObject({
   }, 'Invalid time zone'),
   direction: z.enum(['ltr', 'rtl']),
 })
+```
+
+## InterventionLevelSchema
+
+Quelle: `packages/intelligence/src/bandit/types.ts:4`.
+
+```typescript
+InterventionLevelSchema = z.enum([
+  'abstain',
+  'prewarm',
+  'ambient',
+  'propose',
+  'auto-execute',
+  'disambiguate',
+])
+```
+
+## IntentFeedbackOutcomeSchema
+
+Quelle: `packages/intelligence/src/bandit/types.ts:14`.
+
+```typescript
+IntentFeedbackOutcomeSchema = z.enum([
+  'accepted',
+  'ignored',
+  'dismissed',
+  'reverted',
+])
+```
+
+## BanditArmStateSchema
+
+Quelle: `packages/intelligence/src/bandit/types.ts:22`.
+
+```typescript
+BanditArmStateSchema = z.strictObject({
+  alpha: z.number().finite().positive(),
+  beta: z.number().finite().positive(),
+  pulls: z.number().int().nonnegative(),
+  cooldownUntil: z.number().finite().nonnegative(),
+  lastUpdatedAt: z.number().finite().nonnegative(),
+})
+```
+
+## BanditPersistedStateSchema
+
+Quelle: `packages/intelligence/src/bandit/types.ts:31`.
+
+```typescript
+BanditPersistedStateSchema = z.strictObject({
+  schemaVersion: z.literal(1),
+  totalPulls: z.number().int().nonnegative(),
+  arms: z.record(z.string(), BanditArmStateSchema),
+})
+```
+
+## CompiledRoutingProfileSchema
+
+Quelle: `packages/intelligence/src/semantic/compiled-routing-profile.ts:3`.
+
+```typescript
+CompiledRoutingProfileSchema = z.strictObject({
+  schemaVersion: z.literal(1),
+  profileVersion: z.string().min(1).max(64),
+  optimizer: z.enum(['handcrafted-baseline', 'dspy-gepa']),
+  systemPrompt: z.string().min(20).max(2000),
+  lexicalWeights: z.strictObject({
+    tokenWeight: z.number().finite().min(0).max(1),
+    trigramWeight: z.number().finite().min(0).max(1),
+    ambiguityGap: z.number().finite().min(0.01).max(0.5),
+  }),
+  bilingualSynonyms: z.record(z.string(), z.array(z.string().min(1)).min(1)),
+})
+```
+
+## SignalKindSchema
+
+Quelle: `packages/intelligence/src/signals/types.ts:4`.
+
+```typescript
+SignalKindSchema = z.enum([
+  'detail.open',
+  'filter.change',
+  'navigation.back',
+  'command.undo',
+  'pointer.sample',
+  'query.submit',
+  'idle.tick',
+])
+```
+
+## PointerPointSchema
+
+Quelle: `packages/intelligence/src/signals/types.ts:15`.
+
+```typescript
+PointerPointSchema = z.strictObject({
+  x: z.number().finite(),
+  y: z.number().finite(),
+})
+```
+
+## SignalObservationSchema
+
+Quelle: `packages/intelligence/src/signals/types.ts:21`.
+
+```typescript
+SignalObservationSchema = z.strictObject({
+  kind: SignalKindSchema,
+  at: z.number().finite().nonnegative(),
+  targetId: IdentifierSchema.optional(),
+  surfaceState: IdentifierSchema.optional(),
+  resultCount: z.number().int().nonnegative().optional(),
+  pointer: PointerPointSchema.optional(),
+  query: z.string().max(500).optional(),
+})
+```
+
+## PointerTargetBoundsSchema
+
+Quelle: `packages/intelligence/src/signals/types.ts:33`.
+
+```typescript
+PointerTargetBoundsSchema = z.strictObject({
+  targetId: IdentifierSchema,
+  x: z.number().finite(),
+  y: z.number().finite(),
+  width: z.number().finite().positive(),
+  height: z.number().finite().positive(),
+})
+```
+
+## IntentChannelSchema
+
+Quelle: `packages/intelligence/src/signals/types.ts:42`.
+
+```typescript
+IntentChannelSchema = z.enum(['behavioral', 'kinematic', 'semantic'])
 ```
 
 ## WorkspaceIntentVisitSchema

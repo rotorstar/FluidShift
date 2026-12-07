@@ -4,16 +4,16 @@ Recherchiert am **4. November 2026**. Gegenstand sind die acht verbleibenden
 M7-Kriterien und die dafür notwendigen Prüfmethoden. Keine neuen Library- oder
 Versionsentscheidungen; kein Dependency-Upgrade aus dieser Recherche.
 
-| Primärquelle / Stand der gelesenen Fassung | Aussage und Folgerung für FluidKit |
+| Primärquelle / Stand der gelesenen Fassung | Aussage und Folgerung für FluidShift |
 |---|---|
 | [W3C UI Events: Composition Events](https://www.w3.org/TR/uievents/#events-compositionevents), Working Draft vom 21. Februar 2026 | Komposition hat eigene Start-/Update-/Endereignisse und steht mit nativer Texteingabe in Verbindung. Manche Eingabesysteme geben Zwischenstände unterschiedlich frei. Eine direkt gesetzte Eingabe oder synthetische Eventfolge prüft den Bridge-Vertrag, aber nicht automatisch einen tatsächlichen IME-Kandidatenprozess. Native Bestätigung/Abbruch separat erfassen. |
 | [WHATWG HTML: Page visibility](https://html.spec.whatwg.org/multipage/interaction.html#page-visibility), Living Standard, aktualisiert 3. November 2026 | Die Dokument-Sichtbarkeit wird vom User Agent bestimmt und mit `visibilitychange` gemeldet. Testberichte müssen den beobachteten Visibility-State enthalten; ein injiziertes Event allein beweist keinen echten Hidden-Zustand. |
-| [WCAG 2.2, 2.3.3 Animation from Interactions](https://www.w3.org/TR/WCAG22/#animation-from-interactions), W3C Recommendation vom 12. Dezember 2024 | Interaktionsbedingte Bewegungsanimation soll abschaltbar sein, sofern sie nicht wesentlich ist. FluidKit behandelt Reduced Motion als funktional vollständigen direkten Zielzustand und prüft zusätzliche Stop-/Pausepfade. Dies ist keine pauschale WCAG-Konformitätserklärung. |
+| [WCAG 2.2, 2.3.3 Animation from Interactions](https://www.w3.org/TR/WCAG22/#animation-from-interactions), W3C Recommendation vom 12. Dezember 2024 | Interaktionsbedingte Bewegungsanimation soll abschaltbar sein, sofern sie nicht wesentlich ist. FluidShift behandelt Reduced Motion als funktional vollständigen direkten Zielzustand und prüft zusätzliche Stop-/Pausepfade. Dies ist keine pauschale WCAG-Konformitätserklärung. |
 | [WebGPU: Device loss](https://www.w3.org/TR/webgpu/#dom-gpudevice-lost), Candidate Recommendation Draft vom 15. September 2026 | Deviceverlust und die Lebensdauer expliziter Ressourcen sind Teil des API-Vertrags. Ein kontrollierter Verlusttest soll die echte Fehler-/Aufräumbehandlung auslösen und den fachlichen Snapshot erhalten. Verwaltete Zähler sind als eigene Allokationen auszuweisen; daraus folgt keine Aussage über gesamten Treiberspeicher. |
 
 Die Unterscheidung zwischen nativer Browser-/OS-Beobachtung, kontrollierter
 Runtime-Prüfung und reiner Simulation ist eine **methodische Ableitung** aus den
-Quellen und den bestehenden FluidKit-Verträgen. Sie verhindert, dass ein leicht
+Quellen und den bestehenden FluidShift-Verträgen. Sie verhindert, dass ein leicht
 automatisierbarer Teilpfad einen fehlenden Eingabe- oder Lifecyclebeleg verdeckt.
 
 Weitere Geräte und Assistenztechnologien bleiben in T06/T07/T29 und

@@ -3,16 +3,16 @@ type: "Release Note"
 title: "Version, Umfang und Grenzen"
 description: "Den aktuellen Alpha-Stand von der langfristigen Produktvision unterscheiden."
 audience: "public"
-tags: ["fluidkit", "version-status"]
+tags: ["fluidshift", "version-status"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-14T06:46:48.647536Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-14T06:46:48.647536Z"}
 stale_after: "2026-12-14T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---
 
 # Dokumentierter Stand
 
-Dieses Handbuch beschreibt FluidKit `0.2.0-alpha.0`, die lokal geprüfte
+Dieses Handbuch beschreibt FluidShift `0.2.0-alpha.0`, die lokal geprüfte
 M7-Erweiterung vom 4. November, den lokal qualifizierten M8-Umfang vom 13. November und die lokal qualifizierte M9-Erweiterung vom 14. November 2026. Die Abbildungen sind echte Aufnahmen mit dokumentiertem
 Datum und Build: die ursprünglichen Bedienbilder stammen vom 2. November,
 die Effektgalerie vom 3. November und die neue Prüfwerkstatt vom 4. November. Ältere Bilder belegen nicht nachträglich

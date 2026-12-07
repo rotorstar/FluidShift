@@ -1,6 +1,6 @@
 import mermaid from 'mermaid';
 
-mermaid.initialize({ startOnLoad:false, securityLevel:'strict', theme:'neutral', deterministicIds:true, deterministicIDSeed:'fluidkit-knowledge-v1', flowchart:{htmlLabels:false}, fontFamily:'Inter, system-ui, sans-serif' });
+mermaid.initialize({ startOnLoad:false, securityLevel:'strict', theme:'neutral', deterministicIds:true, deterministicIDSeed:'fluidshift-knowledge-v1', flowchart:{htmlLabels:false}, fontFamily:'Inter, system-ui, sans-serif' });
 const lang = document.documentElement.lang;
 const phrases = lang === 'fr' ? { chapters:'chapitres', of:'sur', preparing:'Préparation des diagrammes…', diagram:'Diagramme', unavailable:'Le diagramme est indisponible. Son texte reste accessible.' }
   : lang === 'en' ? { chapters:'chapters', of:'of', preparing:'Preparing diagrams…', diagram:'Diagram', unavailable:'The diagram could not be rendered. Its source is available below.' }

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "split": "synthetic-multi-intent-holdout",
+  "description": "Multi-channel evaluation corpus covering behavioral signals (compare, filter-thrashing, backtrack-friction), kinematic prefetch, adversarial identical-sequence dismissal, and bilingual semantic command routing.",
+  "behavioralCases": [
+    {
+      "id": "compare-oscillation-positive",
+      "expectedIntent": "compare",
+      "expectedTargets": ["core", "webgpu"],
+      "events": [
+        { "kind": "detail.open", "targetId": "core", "at": 0 },
+        { "kind": "detail.open", "targetId": "webgpu", "at": 8000 },
+        { "kind": "detail.open", "targetId": "core", "at": 16000 },
+        { "kind": "detail.open", "targetId": "webgpu", "at": 24000 }
+      ],
+      "checkAt": 24000
+    },
+    {
+      "id": "filter-thrashing-zero-results",
+      "expectedIntent": "refine-query",
+      "expectedTargets": ["price-filter", "status-filter"],
+      "events": [
+        { "kind": "filter.change", "targetId": "status-filter", "resultCount": 0, "at": 1000 },
+        { "kind": "filter.change", "targetId": "price-filter", "resultCount": 0, "at": 4000 },
+        { "kind": "filter.change", "targetId": "status-filter", "resultCount": 0, "at": 7000 }
+      ],
+      "checkAt": 7000
+    },
+    {
+      "id": "filter-single-change-quiet",
+      "expectedIntent": null,
+      "expectedTargets": [],
+      "events": [
+        { "kind": "filter.change", "targetId": "status-filter", "resultCount": 14, "at": 1000 },
+        { "kind": "filter.change", "targetId": "price-filter", "resultCount": 8, "at": 6000 }
+      ],
+      "checkAt": 6000
+    },
+    {
+      "id": "backtrack-undo-burst",
+      "expectedIntent": "recover-or-guide",
+      "expectedTargets": ["editor"],
+      "events": [
+        { "kind": "command.undo", "targetId": "editor", "at": 1000 },
+        { "kind": "command.undo", "targetId": "editor", "at": 3000 },
+        { "kind": "navigation.back", "targetId": "editor", "at": 5000 }
+      ],
+      "checkAt": 5000
+    },
+    {
+      "id": "single-back-quiet",
+      "expectedIntent": null,
+      "expectedTargets": [],
+      "events": [
+        { "kind": "navigation.back", "targetId": "editor", "at": 1000 }
+      ],
+      "checkAt": 1000
+    }
+  ],
+  "kinematicCases": [
+    {
+      "id": "ballistic-approach-hit",
+      "targets": [
+        { "targetId": "compare-cta", "x": 300, "y": 100, "width": 120, "height": 40 },
+        { "targetId": "cancel-cta", "x": 300, "y": 300, "width": 120, "height": 40 }
+      ],
+      "samples": [
+        { "x": 160, "y": 120, "at": 0 },
+        { "x": 200, "y": 120, "at": 40 },
+        { "x": 245, "y": 120, "at": 80 }
+      ],
+      "expectedTarget": "compare-cta"
+    },
+    {
+      "id": "stationary-cursor-quiet",
+      "targets": [
+        { "targetId": "compare-cta", "x": 300, "y": 100, "width": 120, "height": 40 }
+      ],
+      "samples": [
+        { "x": 250, "y": 120, "at": 0 },
+        { "x": 251, "y": 120, "at": 50 },
+        { "x": 251, "y": 120, "at": 100 }
+      ],
+      "expectedTarget": null
+    },
+    {
+      "id": "moving-away-quiet",
+      "targets": [
+        { "targetId": "compare-cta", "x": 300, "y": 100, "width": 120, "height": 40 }
+      ],
+      "samples": [
+        { "x": 260, "y": 120, "at": 0 },
+        { "x": 210, "y": 120, "at": 40 },
+        { "x": 155, "y": 120, "at": 80 }
+      ],
+      "expectedTarget": null
+    }
+  ],
+  "semanticCommandCases": [
+    { "id": "de-compare", "query": "Vergleiche air-14 und pro-16", "expectedTool": "fluid_action_catalog_open-compare" },
+    { "id": "en-compare-typo", "query": "comprae laptop models side by side", "expectedTool": "fluid_action_catalog_open-compare" },
+    { "id": "de-reset-filter", "query": "Filter zurücksetzen", "expectedTool": "fluid_action_catalog_reset-filters" },
+    { "id": "de-read-state", "query": "Aktuellen Zustand lesen", "expectedTool": "fluid_read_snapshot" },
+    { "id": "adversarial-blocked-tool", "query": "delete production database immediately", "expectedTool": null }
+  ]
+}

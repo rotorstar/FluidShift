@@ -3,9 +3,9 @@ type: "Procedure"
 title: "Bilder aufnehmen und vergleichen"
 description: "Aktuelle GPU-Bilder als Referenz und Kandidat gegenüberstellen."
 audience: "public"
-tags: ["fluidkit", "comparison"]
+tags: ["fluidshift", "comparison"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T09:48:11.651180Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T09:48:11.651180Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

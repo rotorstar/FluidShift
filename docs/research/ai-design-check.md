@@ -1,4 +1,4 @@
-# ai-design-check: Eignung für FluidKit
+# ai-design-check: Eignung für FluidShift
 
 Recherche und isolierter Probelauf: **1. November 2026**. Ergänzung zur Oktober-
 Recherche; die untersuchte Version wurde erst am 1. November veröffentlicht.

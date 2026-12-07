@@ -8,8 +8,8 @@ tags:
   - generated
 status: draft
 generated:
-  by: process:fluidkit-knowledge-sync
-  at: 2026-12-07T09:12:47.000Z
+  by: process:fluidshift-knowledge-sync
+  at: 2026-12-07T10:10:13.000Z
 stale_after: 2026-12-02T00:00:00Z
 sources:
   - id: implementation
@@ -23,7 +23,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 
 | Quelldatei | SHA-256, gekürzt | Konzepte |
 |---|---|---|
-| `README.md` | `5ae68e20483bd44e` | [development-cli](development-cli.md), [architecture](architecture.md) |
+| `README.md` | `4475a69e7a54bdc5` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `apps/studio/app/[locale]/layout.tsx` | `b61920771a3e6eda` | [studio](studio.md), [architecture](architecture.md) |
 | `apps/studio/app/[locale]/page.tsx` | `779fb1568e832468` | [url-routing](url-routing.md), [workspace-case](workspace-case.md), [studio](studio.md) |
 | `apps/studio/app/[locale]/studio/acceptance/page.tsx` | `db763d8c90076c6e` | [url-routing](url-routing.md), [quality-testing](quality-testing.md) |
@@ -126,7 +126,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `apps/studio/tsconfig.json` | `2065e0ad016a9a5c` | [studio](studio.md), [architecture](architecture.md) |
 | `design-quality.config.json` | `7cb71eab742ca9d7` | [quality-testing](quality-testing.md) |
 | `docs/acceptance-matrix.md` | `33c9700d86d87689` | [quality-testing](quality-testing.md) |
-| `docs/acceptance/ledger.json` | `b7b61d0974394ca4` | [quality-testing](quality-testing.md) |
+| `docs/acceptance/ledger.json` | `8d39009bf2f89f77` | [quality-testing](quality-testing.md) |
 | `docs/acceptance/m8-adoption-2026-11-13.json` | `99fc655cfdf68b80` | [quality-testing](quality-testing.md) |
 | `docs/decisions/0002-base-ui.md` | `6ed74588b070c118` | [layout-text-input](layout-text-input.md), [studio](studio.md) |
 | `docs/decisions/0003-renderer-policy.md` | `4af429ab4e49d3da` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
@@ -147,8 +147,8 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `docs/decisions/typegpu-scores.json` | `21bf48259c35f1b1` | [gpu-kernels](gpu-kernels.md), [effects](effects.md) |
 | `docs/decisions/ui-sdk-scores.json` | `0df9e8c27dd0c0bc` | [architecture](architecture.md), [contracts](contracts.md), [core-runtime](core-runtime.md), [studio](studio.md), [release-roadmap](release-roadmap.md) |
 | `docs/feature-status.json` | `eed7e39abb372de8` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/feature-status.md` | `7fe251d4f52d1dcd` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/flows/data-adapters.md` | `a1a0acc22b1a6f98` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/feature-status.md` | `25d18715c63c0c8a` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/flows/data-adapters.md` | `f5528dd42d9773f5` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/flows/design-quality.md` | `fad4aef6ab85b178` | [quality-testing](quality-testing.md) |
 | `docs/flows/design-rehearsal.md` | `b1b66d2a0c58504d` | [rehearsal](rehearsal.md), [studio](studio.md) |
 | `docs/flows/effects.md` | `6d6873230707c5de` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
@@ -157,13 +157,13 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `docs/flows/sound.md` | `6b96bc01007fb5ac` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/flows/workspace-state.mmd` | `8a829291a5b34310` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/flows/workspace.md` | `00eb0cbce07e24ae` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/implementation-plan-v1.md` | `b117d1eebc706813` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/implementation-plan.md` | `c5a8074d0182bb87` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/implementation-plan-v1.md` | `54bd75987b479350` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/implementation-plan.md` | `92f40421a500263e` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/milestones/github-readme-plan.md` | `444ba270e8a44b43` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/milestones/knowledge-plan.md` | `38ea0089db99cfd3` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/milestones/knowledge-plan.md` | `4fcff36f3b473fb3` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/milestones/m1.md` | `32a013b84cfd2a0e` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/milestones/m10-sound-plan.md` | `67227f4f184995c6` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/milestones/m11-multilingual-plan.md` | `85fd1b31c0b636b4` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/milestones/m10-sound-plan.md` | `da501dfeb8d67c78` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/milestones/m11-multilingual-plan.md` | `25d12c2408897426` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/milestones/m2-plan.md` | `672a9b2803a0e604` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/milestones/m2.md` | `d8a8ddc527c1b471` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/milestones/m3-plan.md` | `0eb264dc404f9103` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
@@ -184,9 +184,9 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `docs/milestones/m9-plan.md` | `2be874d3cf54881a` | [perspectives](perspectives.md), [appearance](appearance.md), [release-roadmap](release-roadmap.md) |
 | `docs/milestones/openai-review-execution.md` | `e9526b1b4713a374` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/milestones/structural-transitions.md` | `59603b11f8ec5209` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/milestones/ui-rationale-plan.md` | `6f1245c2532a8b32` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/milestones/ui-rationale-plan.md` | `98a177265f7bedf0` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/milestones/ui-sdk-evaluation.md` | `6720994f5451d4b7` | [architecture](architecture.md), [contracts](contracts.md), [core-runtime](core-runtime.md), [studio](studio.md), [release-roadmap](release-roadmap.md) |
-| `docs/milestones/workspace-source.json` | `be2d243c72d852ee` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/milestones/workspace-source.json` | `cd8b4b1f034041a9` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/qa/2026-11-02-m6/lifecycle-100.json` | `3a169bf76d60cd31` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/qa/2026-11-02-openai/brief-injection-v1.json` | `7a49a0cb9d2c8ff0` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/qa/2026-11-02-openai/final-layout-matrix.json` | `cb9ba1593bf54b0c` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
@@ -198,24 +198,24 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `docs/readme/screenshots.json` | `8edd7207aef45902` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/release/public-source.md` | `16d918d052b11ded` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/research/ai-design-check-evaluation.json` | `5f125308ba7d6894` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/research/ai-design-check.md` | `efa39eb74bda6e9b` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/research/ai-design-check.md` | `b53a66fed73bba6f` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/research/base-ui.md` | `126079a04a936d43` | [layout-text-input](layout-text-input.md), [studio](studio.md) |
 | `docs/research/effect-extension.md` | `31e91dbc23a8b8bc` | [effects](effects.md), [rehearsal](rehearsal.md), [quality-testing](quality-testing.md) |
-| `docs/research/fluid-ui-rationale.md` | `8320c10df06c6e5f` | [why-fluid](why-fluid.md), [overview](overview.md), [rendering](rendering.md) |
+| `docs/research/fluid-ui-rationale.md` | `3f298821f70b12fa` | [why-fluid](why-fluid.md), [overview](overview.md), [rendering](rendering.md) |
 | `docs/research/m2-ui.md` | `381a1397bb268abb` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
-| `docs/research/m7-followup-qualification.md` | `db323bcc2d651ef5` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/research/m7-followup-qualification.md` | `c901904215032055` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/research/provider-apis.md` | `828841441283f748` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/research/sound-feedback.md` | `ecbaa99e2ff6b73f` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `docs/research/stageshow-sources.json` | `0689625be5899892` | [rehearsal](rehearsal.md), [quality-testing](quality-testing.md) |
 | `docs/research/stageshow.md` | `c88920cd9a2784d1` | [rehearsal](rehearsal.md), [quality-testing](quality-testing.md) |
-| `docs/research/typegpu.md` | `a62cd7c0e86326dd` | [gpu-kernels](gpu-kernels.md), [effects](effects.md) |
-| `docs/research/vercel-ui-sdk.md` | `196f17f85a37d83a` | [architecture](architecture.md), [contracts](contracts.md), [core-runtime](core-runtime.md), [studio](studio.md), [release-roadmap](release-roadmap.md) |
-| `docs/research/vision-abgleich-2026-11-20.md` | `ff63a0e0afa13b1a` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
+| `docs/research/typegpu.md` | `d3b7e0fc197ad3af` | [gpu-kernels](gpu-kernels.md), [effects](effects.md) |
+| `docs/research/vercel-ui-sdk.md` | `bb01134348eccf55` | [architecture](architecture.md), [contracts](contracts.md), [core-runtime](core-runtime.md), [studio](studio.md), [release-roadmap](release-roadmap.md) |
+| `docs/research/vision-abgleich-2026-11-20.md` | `1c8ab8fd446e775c` | [release-roadmap](release-roadmap.md), [quality-testing](quality-testing.md) |
 | `eslint.config.mjs` | `cbf1fd39a88b07c1` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `font-bake.config.json` | `27b15e00f2ab68aa` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `knowledge/editions/engineering.json` | `b8d107522d4993cc` | [knowledge-maintenance](knowledge-maintenance.md), [url-routing](url-routing.md) |
-| `knowledge/editions/public.json` | `0e83e65fb45b2f62` | [knowledge-maintenance](knowledge-maintenance.md), [url-routing](url-routing.md) |
-| `package-lock.json` | `abf57d9d57806f90` | [development-cli](development-cli.md), [architecture](architecture.md) |
+| `knowledge/editions/public.json` | `5e89b38a4963bde0` | [knowledge-maintenance](knowledge-maintenance.md), [url-routing](url-routing.md) |
+| `package-lock.json` | `417e602bdb7897e7` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `package.json` | `42ccea35bac0edb2` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `packages/cases/package.json` | `b5dbc1f7d7213f24` | [workspace-case](workspace-case.md), [user-flows](user-flows.md), [url-routing](url-routing.md) |
 | `packages/cases/src/authoring.ts` | `53b315f9cf373fca` | [workspace-case](workspace-case.md), [user-flows](user-flows.md), [url-routing](url-routing.md) |
@@ -268,7 +268,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `packages/contracts/src/theme.ts` | `03833366198bcbce` | [appearance](appearance.md), [contracts](contracts.md), [rendering](rendering.md) |
 | `packages/contracts/src/workspace-qualification.ts` | `a66508b114c0f2e0` | [contracts](contracts.md), [schema-reference](schema-reference.md) |
 | `packages/contracts/tsconfig.build.json` | `2f7bfa1698a5359c` | [contracts](contracts.md), [schema-reference](schema-reference.md) |
-| `packages/core/package.json` | `1f556633daaffbe5` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
+| `packages/core/package.json` | `c97c05a3df0e0fa2` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
 | `packages/core/src/agent-tools.ts` | `813d746332518db5` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
 | `packages/core/src/agent.ts` | `1f6100409ed4c07b` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
 | `packages/core/src/collection.ts` | `a628eac8012a77c1` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
@@ -276,6 +276,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `packages/core/src/index.ts` | `97471cfd4ad49a48` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
 | `packages/core/src/layout.ts` | `e1d1e2a4137ab593` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
 | `packages/core/src/surface-interactions.ts` | `c77de37c3ad0b5ba` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
+| `packages/core/src/webmcp.ts` | `d1844a13f7063d60` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
 | `packages/core/tsconfig.build.json` | `2f7bfa1698a5359c` | [core-runtime](core-runtime.md), [state-flows](state-flows.md) |
 | `packages/effects/package.json` | `658eac55e8d78bf8` | [effects](effects.md) |
 | `packages/effects/src/index.ts` | `83ac836e4266e173` | [effects](effects.md) |
@@ -293,14 +294,28 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `packages/i18n/src/index.ts` | `a519cc574cced3ca` | [contracts](contracts.md), [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
 | `packages/i18n/src/locale.ts` | `a10cfd95d94e5bb7` | [contracts](contracts.md), [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
 | `packages/i18n/tsconfig.build.json` | `2f7bfa1698a5359c` | [contracts](contracts.md), [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
-| `packages/intelligence/package.json` | `8e8a9c612c177870` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/package.json` | `6215f98c89b41667` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/bandit/contextual-bandit.ts` | `790f9e3629c74b9b` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/bandit/index.ts` | `ea4c3a93851cbd90` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/bandit/storage.ts` | `ed66cc7db59f65e4` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/bandit/types.ts` | `d0579c37112dfd79` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
 | `packages/intelligence/src/index.ts` | `acc0898c828669ef` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
 | `packages/intelligence/src/recognizer.ts` | `8f1208601980e312` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/semantic/compiled-routing-profile.ts` | `74b2250b7a90ba8b` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/semantic/embedding-router.ts` | `66b36d96cba9623e` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/semantic/index.ts` | `9477fa329da8963d` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/semantic/lexical-router.ts` | `565cf7ec3ac3113c` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/semantic/slm-cascade.ts` | `3ece23fbeb5b563b` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/signals/detectors.ts` | `b8f0d5b2d8cf6030` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/signals/engine.ts` | `d7408344ac2686c3` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/signals/index.ts` | `cf8c68ea9c8a907e` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
+| `packages/intelligence/src/signals/types.ts` | `cf8a24649f6fae73` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
 | `packages/intelligence/src/workspace-intent.ts` | `eb0633f4ea1739a8` | [workspace-case](workspace-case.md), [state-flows](state-flows.md), [quality-testing](quality-testing.md) |
 | `packages/intelligence/tsconfig.build.json` | `2f7bfa1698a5359c` | [architecture](architecture.md), [workspace-case](workspace-case.md), [release-roadmap](release-roadmap.md) |
-| `packages/react/package.json` | `e1dff5ac891660a5` | [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
+| `packages/react/package.json` | `362711cdb4c2bf03` | [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
 | `packages/react/src/dom.tsx` | `ab4adccc70f5b91b` | [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
 | `packages/react/src/index.tsx` | `4269789074bc09ac` | [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
+| `packages/react/src/intent.tsx` | `d157f3b90e60cf82` | [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
 | `packages/react/tsconfig.build.json` | `2f7bfa1698a5359c` | [react-integration](react-integration.md), [layout-text-input](layout-text-input.md) |
 | `packages/server/package.json` | `76d9928f5b1dbcb7` | [ai-review](ai-review.md), [security](security.md) |
 | `packages/server/src/ai-authoring.ts` | `d7b1c21fcfc44a8e` | [ai-review](ai-review.md), [security](security.md) |
@@ -350,7 +365,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `scripts/ai-design-check.d.ts` | `070ae4bcd034e224` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/bake-font.mjs` | `7a2f93222935294c` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/build-gpu-kernels.mjs` | `ac50d89256eb86ea` | [development-cli](development-cli.md), [architecture](architecture.md) |
-| `scripts/build-packages.mjs` | `d6149975adb3e182` | [development-cli](development-cli.md), [architecture](architecture.md) |
+| `scripts/build-packages.mjs` | `7dbfc56cee24bf8d` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/check-acceptance.ts` | `73dcac5aac731d1c` | [quality-testing](quality-testing.md) |
 | `scripts/check-design.ts` | `af7c7fa3a9daeb59` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/check-mermaid.mjs` | `40f55b32624d740f` | [development-cli](development-cli.md), [architecture](architecture.md) |
@@ -363,24 +378,24 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `scripts/knowledge/config.ts` | `b18cbe9f44b2dd5f` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/knowledge/edition-reader.js` | `c515c9249ef4e05a` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/knowledge/editions.ts` | `604e360ddece74f1` | [knowledge-maintenance](knowledge-maintenance.md) |
-| `scripts/knowledge/export.ts` | `9e46cf65e3591c5f` | [knowledge-maintenance](knowledge-maintenance.md) |
+| `scripts/knowledge/export.ts` | `6d01c5ae67bdf128` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/knowledge/files.ts` | `5d9d92e8f461d03f` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/knowledge/format.ts` | `0cedfdfcbefe9e49` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/knowledge/publish.ts` | `322b222fc80b3035` | [knowledge-maintenance](knowledge-maintenance.md) |
-| `scripts/knowledge/reader.ts` | `6fb2c17092d7b01b` | [knowledge-maintenance](knowledge-maintenance.md) |
+| `scripts/knowledge/reader.ts` | `6e5d0cb0ab6358a4` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/knowledge/serve.ts` | `ee0a987bf3d525b3` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/knowledge/style.css` | `632ebd6c018c1365` | [knowledge-maintenance](knowledge-maintenance.md) |
-| `scripts/knowledge/sync.ts` | `bce3570530031db2` | [knowledge-maintenance](knowledge-maintenance.md) |
+| `scripts/knowledge/sync.ts` | `9c835401771cdc5b` | [knowledge-maintenance](knowledge-maintenance.md) |
 | `scripts/m8-bundle-comparison.mjs` | `9004d9b2c4821025` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/m8-evidence.ts` | `4c5961a3d9c37663` | [development-cli](development-cli.md), [architecture](architecture.md) |
-| `scripts/qualify-i18n.mjs` | `6da918b03a37440a` | [development-cli](development-cli.md), [architecture](architecture.md) |
+| `scripts/qualify-i18n.mjs` | `1ceb2c62fa6389b4` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/qualify-ui-sdk.mjs` | `fd06df070260b408` | [architecture](architecture.md), [contracts](contracts.md), [core-runtime](core-runtime.md), [studio](studio.md), [release-roadmap](release-roadmap.md) |
 | `scripts/react-host/assess.ts` | `e87c70c950a664f3` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/react-host/main.tsx` | `80a8458e68c68eda` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/react-host/timing.ts` | `4b6e17268156fb4c` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/release/public-assets.json` | `23bf4c116bfec259` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/update-feature-docs.ts` | `43d71fcad285b027` | [development-cli](development-cli.md), [architecture](architecture.md) |
-| `scripts/verify-public-packages.mjs` | `1189dc0ca352a834` | [development-cli](development-cli.md), [architecture](architecture.md) |
+| `scripts/verify-public-packages.mjs` | `46666f763fd0ec99` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `scripts/verify-react-host.ts` | `447cecd89816090e` | [development-cli](development-cli.md), [architecture](architecture.md) |
 | `tests/browser/locale-surface/index.html` | `b67889251d74360c` | [quality-testing](quality-testing.md) |
 | `tests/browser/locale-surface/qualification.ts` | `00f34794a559305a` | [quality-testing](quality-testing.md) |
@@ -392,6 +407,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `tests/e2e/studio-evidence.spec.ts` | `bfdfc3f366916c5c` | [quality-testing](quality-testing.md) |
 | `tests/e2e/workspace-intent.spec.ts` | `2f3dd4cde4b7baa0` | [workspace-case](workspace-case.md), [state-flows](state-flows.md), [quality-testing](quality-testing.md) |
 | `tests/evaluations/ai-review-v1.json` | `8e844a37781f134f` | [quality-testing](quality-testing.md) |
+| `tests/evaluations/multi-intent-holdout-v2.json` | `8a99646cef16950d` | [quality-testing](quality-testing.md) |
 | `tests/evaluations/workspace-intent-holdout-v1.json` | `b1b593b46e525c37` | [workspace-case](workspace-case.md), [state-flows](state-flows.md), [quality-testing](quality-testing.md) |
 | `tests/unit/acceptance.test.ts` | `bbe2b343365e793e` | [quality-testing](quality-testing.md) |
 | `tests/unit/agent-bridge.test.ts` | `2701b4b3fb2e72f3` | [quality-testing](quality-testing.md) |
@@ -406,7 +422,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `tests/unit/backend-policy.test.ts` | `ea8f0040ca35ee63` | [quality-testing](quality-testing.md) |
 | `tests/unit/base-ui-contracts.test.ts` | `4fe3c22546c56411` | [layout-text-input](layout-text-input.md), [studio](studio.md) |
 | `tests/unit/behavior-comparison.test.ts` | `4cd615796eb38b58` | [quality-testing](quality-testing.md) |
-| `tests/unit/client-import-boundary.test.ts` | `4827dbba0a9acc96` | [quality-testing](quality-testing.md) |
+| `tests/unit/client-import-boundary.test.ts` | `4953acbb36e897d1` | [quality-testing](quality-testing.md) |
 | `tests/unit/collection-bridge.test.ts` | `790d639079bb7553` | [quality-testing](quality-testing.md) |
 | `tests/unit/collection.test.ts` | `c7f9d90b76bc7753` | [quality-testing](quality-testing.md) |
 | `tests/unit/component-definition.test.ts` | `4912bd30a3bd2894` | [quality-testing](quality-testing.md) |
@@ -428,7 +444,9 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `tests/unit/glyph-selection-commit.test.ts` | `a16d8ac2084c63ac` | [quality-testing](quality-testing.md) |
 | `tests/unit/hit-testing.test.ts` | `baae431732966864` | [quality-testing](quality-testing.md) |
 | `tests/unit/i18n.test.ts` | `e167634530a73a11` | [quality-testing](quality-testing.md) |
-| `tests/unit/knowledge.test.ts` | `fac0f748cd803493` | [quality-testing](quality-testing.md) |
+| `tests/unit/intent-bandit-and-table.test.ts` | `8db4e516f4848108` | [quality-testing](quality-testing.md) |
+| `tests/unit/intent-signals-properties.test.ts` | `ac9c4a84d231b079` | [quality-testing](quality-testing.md) |
+| `tests/unit/knowledge.test.ts` | `4eec5f3fcc9bffe4` | [quality-testing](quality-testing.md) |
 | `tests/unit/layout-properties.test.ts` | `bc6f3254abe8b634` | [quality-testing](quality-testing.md) |
 | `tests/unit/lens-kernel.test.ts` | `8c2d163d271ad34a` | [quality-testing](quality-testing.md) |
 | `tests/unit/load-lifetime.test.ts` | `e7d81cb4476282ea` | [quality-testing](quality-testing.md) |
@@ -473,6 +491,7 @@ Das Inventar umfasst Runtime, Studio, Werkzeuge, Tests, Manifeste und kanonische
 | `tests/unit/theme-provider.test.ts` | `d4b2063ee79aeee8` | [appearance](appearance.md), [contracts](contracts.md), [rendering](rendering.md) |
 | `tests/unit/theme.test.ts` | `cb66a70da48678ef` | [appearance](appearance.md), [contracts](contracts.md), [rendering](rendering.md) |
 | `tests/unit/ui-quality.test.ts` | `5613cda84d741106` | [quality-testing](quality-testing.md) |
+| `tests/unit/webmcp-and-semantic-router.test.ts` | `769cd99c6c3625f3` | [quality-testing](quality-testing.md) |
 | `tests/unit/workspace-collection.test.ts` | `301852abe65e96d1` | [quality-testing](quality-testing.md) |
 | `tests/unit/workspace-coupling.test.ts` | `75d5dc961ed0e295` | [quality-testing](quality-testing.md) |
 | `tests/unit/workspace-intent-eval.test.ts` | `e14f67b88e61fff4` | [workspace-case](workspace-case.md), [state-flows](state-flows.md), [quality-testing](quality-testing.md) |

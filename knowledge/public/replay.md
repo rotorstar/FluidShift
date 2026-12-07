@@ -3,9 +3,9 @@ type: "Procedure"
 title: "Replay, Pause und Aufzeichnungsdateien"
 description: "Eine Darstellung erneut ansehen und unterschiedliche Exportarten unterscheiden."
 audience: "public"
-tags: ["fluidkit", "replay"]
+tags: ["fluidshift", "replay"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-20T10:36:00Z"}
 stale_after: "2026-12-03T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

@@ -12,7 +12,7 @@ verglichen und per Revision/Hash fixiert. Beide Texte sind am Recherchetag ident
 Die Google-Artikel zu [OKF](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing?hl=en)
 und [Context Enrichment](https://cloud.google.com/blog/products/data-analytics/knowledge-catalog-self-learning-context-enrichment-for-ai-agents?hl=en)
 begründen portable Dateien, progressive Erschließung, Quellenbindung und einen
-geprüften Korrekturkreislauf. Ihre Produktbenchmarks werden nicht FluidKit zugeschrieben.
+geprüften Korrekturkreislauf. Ihre Produktbenchmarks werden nicht FluidShift zugeschrieben.
 
 Zwei eigenständige Bundle-Wurzeln: `knowledge/engineering` und `knowledge/public`.
 Jede hat einen Rootindex mit `okf_version: "0.2"`, datiertes `log.md`, einzelne
@@ -23,7 +23,7 @@ Teil des Auftrags; Vorschau und Exporte bleiben lokal.
 
 `type` bleibt der einzige allgemein verpflichtende Konzeptschlüssel. Zusätzliche
 Anforderungen an Quellen, Titel, Screenshots und Vollständigkeit sind ausdrücklich
-FluidKit-Qualitätsregeln. Unbekannte Typen/Metadaten bleiben zulässig. Fehlende
+FluidShift-Qualitätsregeln. Unbekannte Typen/Metadaten bleiben zulässig. Fehlende
 optionale Trustdaten werden nicht als OKF-Verstoß ausgegeben. Generierung und
 maschinelle Struktur-/Linkprüfung sind getrennt; keine erfundene menschliche Freigabe.
 
@@ -50,7 +50,7 @@ Versionswahl betrifft nur die Knowledge-Werkzeuge, nicht die GPU-/AI-Runtime.
 | K02 Engineering | Architektur, sämtliche Pakete/APIs/Verträge, User-/Daten-/State-/URL-/Fehler-/Lifecycle-Flows, Sicherheit, Entwicklung, Tests, Betrieb und Roadmap | Jede aktuelle Quelldatei, Paketgrenze, Route und exportierte API hat einen belegten Dokumentationsbezug; Ist und Ziel sind getrennt; Mermaid ist syntaktisch geprüft. |
 | K03 Public | aufgabenorientierte Bedienungsanleitung auf Deutsch | Einstieg, Sortierung/Suche, Ansichten, Effekte, Replay, Studio, Vergleich, AI, Qualitätsprüfung, Simulationen, Bedienhilfen und Fehlerfälle mit Voraussetzung, Schritten und Ergebnis erklärt. |
 | K04 Screenshots | echte lokale UI-Aufnahmen und Bildregister | Geöffnete Bilder sind lesbar; tatsächliche Route, Build, Viewport und Zweck erfasst; keine Secrets oder persönlichen Pfade; alle Handbuchbilder vorhanden. |
-| K05 Prüfung | getrennte OKF-Konformität, FluidKit-Qualität, Link-/Asset-/Quellen-/Coverage-Prüfung | Minimaldokumente und unbekannte Erweiterungen bleiben OKF-konform; Defektkontrollen erkennen fehlende Typen, ungültige Zeiten, tote Links, fehlende Bilder, veraltete Quellen und Public-Grenzverletzungen. |
+| K05 Prüfung | getrennte OKF-Konformität, FluidShift-Qualität, Link-/Asset-/Quellen-/Coverage-Prüfung | Minimaldokumente und unbekannte Erweiterungen bleiben OKF-konform; Defektkontrollen erkennen fehlende Typen, ungültige Zeiten, tote Links, fehlende Bilder, veraltete Quellen und Public-Grenzverletzungen. |
 | K06 Lesbare Ausgabe | lokale, durchsuchbare HTML-Bücher und getrennte ZIP-Exporte | Aus demselben Markdown erzeugt; Mermaid lokal gebündelt; keine CDN-Abhängigkeit; Public enthält kein Engineering; Tastatur/kleine Ansicht im Browser geprüft. |
 | K07 Pflege | Source-Fingerprints, Gap-/Reviewflow, Freshness und Aktualisierungsbefehle | Quelländerungen sind sichtbar, Updates erfordern inhaltliche Prüfung; strukturierte Prüfung ist keine Fachfreigabe; Feedback ist nicht automatisch kanonisch. |
 | K08 Konsistenz | README, Feature-Matrix und bestehende AC-Verweise | Befehle reproduzierbar; vorhandene AC bleiben im ursprünglichen Scope; bestehende Evidenzänderungen werden geprüft, keine pauschale Releasefreigabe. |

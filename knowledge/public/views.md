@@ -3,9 +3,9 @@ type: "User Guide"
 title: "Tabelle, Karten, Map, Vergleich und Atlas"
 description: "Die passende Darstellung wählen, ohne den fachlichen Kontext zu verlieren."
 audience: "public"
-tags: ["fluidkit", "views"]
+tags: ["fluidshift", "views"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-14T05:55:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-14T05:55:00Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

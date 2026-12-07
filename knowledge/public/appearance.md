@@ -3,9 +3,9 @@ type: "User Guide"
 title: "Farben und Erscheinungsbild"
 description: "Acht Paletten, eine eigene Akzentfarbe und unveränderte Workspace-Daten."
 audience: "public"
-tags: ["fluidkit", "appearance", "colors"]
+tags: ["fluidshift", "appearance", "colors"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-14T05:54:00Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-14T05:54:00Z"}
 stale_after: "2026-12-14T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand"}]
 ---

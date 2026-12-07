@@ -3,9 +3,9 @@ type: "Lifecycle Reference"
 title: "Ressourcen, Geräteverlust und Performance"
 description: "Eigentümerschaft, Scheduler, Wiederherstellung und ehrliche Messgrenzen."
 audience: "engineering"
-tags: ["fluidkit", "performance-lifecycle"]
+tags: ["fluidshift", "performance-lifecycle"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-13T13:20:40Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-13T13:20:40Z"}
 stale_after: "2026-12-04T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

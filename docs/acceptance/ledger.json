@@ -5654,7 +5654,7 @@
         {
           "path": "tests/unit/client-import-boundary.test.ts",
           "kind": "test",
-          "sha256": "4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4"
+          "sha256": "4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec"
         },
         {
           "path": "packages/contracts/src/components.ts",
@@ -5681,12 +5681,12 @@
         {
           "path": "tests/unit/client-import-boundary.test.ts",
           "kind": "test",
-          "sha256": "4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4"
+          "sha256": "4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec"
         },
         {
           "path": "docs/research/vercel-ui-sdk.md",
           "kind": "document",
-          "sha256": "196f17f85a37d83a68f95205502865a3570cfd37f84148d76ce1bd4a52d162b6"
+          "sha256": "bb01134348eccf55da4bc47668065e1a0af78d07b3359f4d9ad337fd0a16dc4b"
         },
         {
           "path": "packages/contracts/src/components.ts",
@@ -5713,7 +5713,7 @@
         {
           "path": "tests/unit/client-import-boundary.test.ts",
           "kind": "test",
-          "sha256": "4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4"
+          "sha256": "4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec"
         },
         {
           "path": "packages/contracts/src/components.ts",
@@ -6418,7 +6418,7 @@
         {
           "path": "tests/unit/client-import-boundary.test.ts",
           "kind": "test",
-          "sha256": "4827dbba0a9acc9626632803040bffac9e23886b40820615f592ff86ab9c19a4"
+          "sha256": "4953acbb36e897d14b36cfb6b49b10344302a128d4ec37d5ecb37ce5cd2ca6ec"
         }
       ],
       "remaining": "Im öffentlichen Checkout erneut ausführen und den Nachweis an diese Version binden."

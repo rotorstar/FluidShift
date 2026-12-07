@@ -3,9 +3,9 @@ type: "User Guide"
 title: "Tastatur, Eingabe und Bewegung"
 description: "Bedienhilfen nutzen und Grenzen der aktuellen Alpha erkennen."
 audience: "public"
-tags: ["fluidkit", "accessibility"]
+tags: ["fluidshift", "accessibility"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-13T10:46:12Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-13T10:46:12Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

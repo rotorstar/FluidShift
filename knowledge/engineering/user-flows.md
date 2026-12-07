@@ -3,9 +3,9 @@ type: "User Flow"
 title: "Userflows und Autoritätswechsel"
 description: "Nachvollziehbare Nutzerwege durch Workspace, Studio und Review."
 audience: "engineering"
-tags: ["fluidkit", "user-flows"]
+tags: ["fluidshift", "user-flows"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-02T10:36:38.364339Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-02T10:36:38.364339Z"}
 stale_after: "2026-12-02T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---

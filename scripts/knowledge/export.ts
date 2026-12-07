@@ -16,7 +16,7 @@ for(const audience of BUNDLES){
   const expected=files.filter(path=>!['assets/book-build.json','assets/quality-report.json'].includes(path));
   if(JSON.stringify(built.files.map(file=>file.path).sort())!==JSON.stringify(expected))throw new Error('Dateibestand seit HTML-Build geändert.');
   for(const file of built.files)if(digest(await readFile(resolve(root,file.path)))!==file.sha256)throw new Error(`Veraltetes HTML-Bundle: ${file.path}. knowledge:build erneut ausführen.`);
-  const target=resolve('knowledge/exports',`fluidkit-${audience}-okf-0.2.zip`);
+  const target=resolve('knowledge/exports',`fluidshift-${audience}-okf-0.2.zip`);
   // -FS removes obsolete entries; only explicit allowlisted files enter the archive.
   execFileSync('zip',['-q','-X','-FS',target,'-@'],{cwd:root,input:files.join('\n')+'\n'});
   const actual=execFileSync('unzip',['-Z1',target],{encoding:'utf8'}).trim().split('\n').sort();

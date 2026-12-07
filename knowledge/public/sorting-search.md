@@ -3,9 +3,9 @@ type: "Procedure"
 title: "Sortieren, suchen und filtern"
 description: "Tabellenköpfe, lokale Suche und Gruppenfilter sinnvoll kombinieren."
 audience: "public"
-tags: ["fluidkit", "sorting-search"]
+tags: ["fluidshift", "sorting-search"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-13T10:46:12Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-13T10:46:12Z"}
 stale_after: "2026-12-13T00:00:00Z"
 sources: [{"id": "product", "resource": "assets/product-facts.json", "title": "Dokumentierter Produktstand und Screenshotnachweise"}]
 ---

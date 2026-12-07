@@ -8,8 +8,8 @@ tags:
   - generated
 status: draft
 generated:
-  by: process:fluidkit-knowledge-sync
-  at: 2026-12-07T09:12:47.000Z
+  by: process:fluidshift-knowledge-sync
+  at: 2026-12-07T10:10:13.000Z
 stale_after: 2026-12-02T00:00:00Z
 sources:
   - id: implementation

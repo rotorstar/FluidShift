@@ -39,11 +39,22 @@ for (const name of PUBLIC_PACKAGES) {
   console.info(`OK ${manifest.name}@${manifest.version} · ${files.length} files · ${info.size} bytes gzip`);
 }
 
-// Verify zero-GPU isolation of @fluidshift/react/dom
-const domJs = resolve('packages/react/dist/dom.js');
-if (!existsSync(domJs)) throw new Error('packages/react/dist/dom.js missing');
-const domSource = readFileSync(domJs, 'utf8');
-for (const forbidden of ['@fluidshift/webgpu', 'three', 'typegpu', '@pmndrs/glyph', 'yoga-layout']) {
-  if (domSource.includes(forbidden)) throw new Error(`packages/react/dist/dom.js leaked dependency: ${forbidden}`);
+// Verify zero-GPU & zero-ONNX isolation of React DOM/Intent and Intelligence entrypoints
+const isolatedFiles = [
+  'packages/react/dist/dom.js',
+  'packages/react/dist/intent.js',
+  'packages/intelligence/dist/signals/index.js',
+  'packages/intelligence/dist/bandit/index.js',
+  'packages/intelligence/dist/semantic/index.js',
+  'packages/core/dist/webmcp.js',
+];
+const forbiddenDeps = ['@fluidshift/webgpu', 'three', 'typegpu', '@pmndrs/glyph', 'yoga-layout', 'onnxruntime-web', '@huggingface/transformers'];
+for (const relativePath of isolatedFiles) {
+  const absolutePath = resolve(relativePath);
+  if (!existsSync(absolutePath)) throw new Error(`${relativePath} missing`);
+  const source = readFileSync(absolutePath, 'utf8');
+  for (const forbidden of forbiddenDeps) {
+    if (source.includes(forbidden)) throw new Error(`${relativePath} leaked dependency: ${forbidden}`);
+  }
 }
-console.info('Verified 8 Public-Tier packages and zero-WebGPU React DOM isolation.');
+console.info('Verified 8 Public-Tier packages, WebMCP, and zero-WebGPU/zero-ONNX isolation.');

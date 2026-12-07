@@ -1,7 +1,7 @@
 # Daten-, Action- und Simulationsflow
 
-Stand: 1. November 2026. Vertrag: `@fluidkit/core/data`, Provenienz:
-`@fluidkit/contracts`. Provideradapter sind ein getrennter Qualifikationsschritt.
+Stand: 1. November 2026. Vertrag: `@fluidshift/core/data`, Provenienz:
+`@fluidshift/contracts`. Provideradapter sind ein getrennter Qualifikationsschritt.
 
 ```mermaid
 flowchart LR

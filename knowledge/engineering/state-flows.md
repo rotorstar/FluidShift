@@ -3,9 +3,9 @@ type: "State Flow"
 title: "State-, Visual- und Interaktionsflüsse"
 description: "Getrennte Zustandsbesitzer und erlaubte Übergänge einschließlich Fehlern."
 audience: "engineering"
-tags: ["fluidkit", "state-flows"]
+tags: ["fluidshift", "state-flows"]
 status: "draft"
-generated: {"by": "codex/fluidkit-knowledge-v1", "at": "2026-11-04T04:22:42.653Z"}
+generated: {"by": "codex/fluidshift-knowledge-v1", "at": "2026-11-04T04:22:42.653Z"}
 stale_after: "2026-12-04T00:00:00Z"
 sources: [{"id": "implementation", "resource": "assets/source-inventory.json", "title": "Geprüfter Implementierungsstand"}]
 ---
