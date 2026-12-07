@@ -41,9 +41,9 @@
     "@fluidshift/intelligence": "0.2.0-alpha.0"
   },
   "peerDependencies": {
-    "react": "^19.2.9",
-    "react-dom": "^19.2.9",
-    "@fluidshift/webgpu": "0.2.0-alpha.0"
+    "@fluidshift/webgpu": "0.2.0-alpha.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.2.9"
   },
   "peerDependenciesMeta": {
     "@fluidshift/webgpu": {
